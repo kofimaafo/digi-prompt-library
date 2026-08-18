@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digi Prompt Library — 3,000 production-grade prompts</title>
+  <meta name="description" content="A curated library of 3,000 production-grade prompts, organized by category, subcategory, difficulty, and use case." />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLM index (llms.txt)" href="llms.txt" />
+  <link rel="alternate" type="text/plain" title="Full prompt dataset (llms-full.txt)" href="llms-full.txt" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    window.SEO_PAGE = {
+      title: 'Digi Prompt Library — 3,000 production-grade prompts',
+      description: 'Browse 3,000 production-grade prompts across 6 categories (Coding, Writing, Analysis, Learning, Strategy, Communication). Filter by subcategory, difficulty, and use case. Searchable, fast, free.',
+      path: '/',
+      keywords: 'AI prompts, prompt library, prompt engineering, LLM prompts, Digi prompts, ChatGPT prompts, coding prompts, writing prompts, marketing prompts, strategy prompts, 3000 prompts, production-grade prompts',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        'name': 'Digi Prompt Library',
+        'description': 'A curated library of 3,000 production-grade prompts.',
+        'url': 'https://prompts.digitransact.net/',
+        'isPartOf': { '@id': 'https://prompts.digitransact.net/#website' },
+        'about': { '@type': 'Thing', 'name': 'AI prompts' },
+        'mainEntity': {
+          '@type': 'ItemList',
+          'numberOfItems': 3000,
+          'itemListElement': [
+            { '@type': 'ListItem', 'position': 1, 'name': 'Coding & Development', 'url': 'https://prompts.digitransact.net/category.html?cat=Coding+%26+Development' },
+            { '@type': 'ListItem', 'position': 2, 'name': 'Content Creation & Writing', 'url': 'https://prompts.digitransact.net/category.html?cat=Content+Creation+%26+Writing' },
+            { '@type': 'ListItem', 'position': 3, 'name': 'Analysis & Research', 'url': 'https://prompts.digitransact.net/category.html?cat=Analysis+%26+Research' },
+            { '@type': 'ListItem', 'position': 4, 'name': 'Learning & Education', 'url': 'https://prompts.digitransact.net/category.html?cat=Learning+%26+Education' },
+            { '@type': 'ListItem', 'position': 5, 'name': 'Strategy & Planning', 'url': 'https://prompts.digitransact.net/category.html?cat=Strategy+%26+Planning' },
+            { '@type': 'ListItem', 'position': 6, 'name': 'Communication & Interpersonal', 'url': 'https://prompts.digitransact.net/category.html?cat=Communication+%26+Interpersonal' }
+          ]
+        }
+      }
+    };
+  </script>
+  <script src="assets/js/seo-config.js"></script>
+  <script src="assets/js/seo.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/brand/logo.svg" alt="Digi Prompt Library logo" />
+        <span class="brand-text">Digi Prompt Library</span>
+        <span class="brand-tag">v1.0</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="category.html?cat=Coding%20%26%20Development">Categories</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+
+        <span class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> 3,000 curated prompts</span>
+
+        <h1 id="hero-title">3,000 production-grade prompts</h1>
+
+        <p class="lede" id="hero-subtitle">Loading…</p>
+
+        <form class="search" id="global-search" role="search" onsubmit="return false;">
+          <input type="search" id="q" name="q" placeholder="Search prompts, categories, use cases…" autocomplete="off" aria-label="Search prompts" />
+          <select id="diff" aria-label="Filter by difficulty">
+            <option value="">Any difficulty</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+          <button type="submit" id="go">Search</button>
+        </form>
+
+        <div class="stat-row" id="stat-row"></div>
+
+        <div class="built-by">
+          <span>Designed and built by</span>
+          <strong><a href="https://digitransactai.com" target="_blank" rel="noopener" style="background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700">DigiTransact AI</a></strong>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="wrap">
+
+      <img class="aurora" src="assets/brand/aurora.svg" alt="" aria-hidden="true" />
+
+      <section aria-labelledby="cat-section-title">
+        <h2 class="section-title" id="cat-section-title">Browse by category</h2>
+        <div class="cat-grid" id="cat-grid"></div>
+      </section>
+
+      <section aria-labelledby="use-section-title">
+        <h2 class="section-title" id="use-section-title">Browse by use case</h2>
+        <div class="chip-row" id="use-case-chips"></div>
+      </section>
+
+      <section aria-labelledby="diff-section-title">
+        <h2 class="section-title" id="diff-section-title">Difficulty mix</h2>
+        <div class="diff-bars" id="diff-bars"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="credit">
+        <span>Designed and built by</span>
+        <a href="https://digitransactai.com" target="_blank" rel="noopener" class="name">DigiTransact AI</a>
+        &middot; <a href="prompts-index.html" style="color:var(--muted)">All prompts index</a>
+      </p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="wrap" style="padding:24px 0">
+      <h2>3,000 production-grade prompts across 6 categories</h2>
+      <p>This site uses JavaScript to render and search prompts. With JavaScript disabled, you can browse the categories directly:</p>
+      <ul>
+        <li><a href="category.html?cat=Coding+%26+Development">Coding &amp; Development (500 prompts)</a></li>
+        <li><a href="category.html?cat=Content+Creation+%26+Writing">Content Creation &amp; Writing (500 prompts)</a></li>
+        <li><a href="category.html?cat=Analysis+%26+Research">Analysis &amp; Research (500 prompts)</a></li>
+        <li><a href="category.html?cat=Learning+%26+Education">Learning &amp; Education (500 prompts)</a></li>
+        <li><a href="category.html?cat=Strategy+%26+Planning">Strategy &amp; Planning (500 prompts)</a></li>
+        <li><a href="category.html?cat=Communication+%26+Interpersonal">Communication &amp; Interpersonal (500 prompts)</a></li>
+      </ul>
+      <p>See the <a href="about.html">About</a> page for more.</p>
+    </div>
+  </noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/data-summary.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>renderHome();</script>
+</body>
+</html>

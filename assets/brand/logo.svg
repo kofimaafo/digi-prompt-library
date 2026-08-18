@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Digi Prompt Library">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ea8ff"/>
+      <stop offset="60%" stop-color="#9b8bff"/>
+      <stop offset="100%" stop-color="#d57bff"/>
+    </linearGradient>
+    <linearGradient id="g3g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#1a2244"/>
+    </linearGradient>
+    <radialGradient id="g3s" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g3g)"/>
+  <!-- twin stars (Digi = twins) -->
+  <g transform="translate(32 32)">
+    <circle cx="-10" cy="-2" r="9" fill="url(#g3)" opacity="0.95"/>
+    <circle cx="10"  cy="2"  r="9" fill="url(#g3)" opacity="0.95"/>
+    <circle cx="-10" cy="-2" r="3" fill="url(#g3s)"/>
+    <circle cx="10"  cy="2"  r="3" fill="url(#g3s)"/>
+    <!-- orbit -->
+    <ellipse cx="0" cy="0" rx="22" ry="6" fill="none" stroke="#9b8bff" stroke-opacity="0.4" stroke-width="1"/>
+  </g>
+</svg>

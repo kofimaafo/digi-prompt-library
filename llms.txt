@@ -1,0 +1,36 @@
+# Digi Prompt Library
+
+> A curated, fully-crawlable library of 3,000 production-grade AI prompts across 6 categories. Designed and built by DigiTransact AI: https://digitransactai.com. Owned by Isaac Kofi Maafo (https://isaackofimaafo.com) and Daniel Maafo.
+
+This site exposes its content in two machine-readable forms: llms.txt (this file, an index) and llms-full.txt (the full prompt dataset in Markdown).
+
+## Pages
+
+- [https://prompts.digitransact.net/](Home): Landing page with stats, category cards, and global search.
+- [https://prompts.digitransact.net/about.html](About): About this site, technology, attribution, and the people behind it.
+- [https://prompts.digitransact.net/category.html](Categories): Browse prompts by category with subcategory and difficulty filters.
+- [https://prompts.digitransact.net/prompts-index.html](All Prompts Index): A complete crawlable HTML index of every prompt in the library.
+- [https://prompts.digitransact.net/llms-full.txt](Full Prompt Dataset): The full prompt dataset in plain Markdown, one prompt per section, ready for LLM ingestion.
+
+## Categories
+
+- [Coding & Development](https://prompts.digitransact.net/category.html?cat=Coding+%26+Development) (500 prompts): Software engineering prompts: code review, code generation, debugging, documentation, refactoring.
+- [Content Creation & Writing](https://prompts.digitransact.net/category.html?cat=Content+Creation+%26+Writing) (500 prompts): Writing prompts: blog articles, social media, email campaigns, creative writing, copy and sales.
+- [Analysis & Research](https://prompts.digitransact.net/category.html?cat=Analysis+%26+Research) (500 prompts): Analytical prompts: data analysis, document analysis, market research, business analysis, research synthesis.
+- [Learning & Education](https://prompts.digitransact.net/category.html?cat=Learning+%26+Education) (500 prompts): Educational prompts: tutorials and explanations, study guides and quizzes, curriculum and courses, problem solving.
+- [Strategy & Planning](https://prompts.digitransact.net/category.html?cat=Strategy+%26+Planning) (500 prompts): Strategic prompts: business planning, marketing strategy, product strategy, organizational planning, project management.
+- [Communication & Interpersonal](https://prompts.digitransact.net/category.html?cat=Communication+%26+Interpersonal) (500 prompts): Communication prompts: meetings and presentations, difficult conversations, customer communication, internal communication, persuasion.
+
+## Organisation
+
+DigiTransact AI — https://digitransactai.com
+
+Owners:
+- Isaac Kofi Maafo — Managing Partner & CEO — https://isaackofimaafo.com
+- Daniel Maafo — Partner
+
+## Optional
+
+- [Sitemap](https://prompts.digitransact.net/sitemap.xml)
+- [Robots](https://prompts.digitransact.net/robots.txt)
+- [Web manifest](https://prompts.digitransact.net/manifest.webmanifest)

@@ -1,0 +1,17 @@
+{
+  "name": "Digi Prompt Library",
+  "short_name": "Prompt Library",
+  "description": "3,000 production-grade prompts across 6 categories",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07091a",
+  "theme_color": "#07091a",
+  "icons": [
+    {
+      "src": "assets/brand/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

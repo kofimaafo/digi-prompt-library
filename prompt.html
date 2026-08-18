@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt — Digi Prompt Library</title>
+  <meta name="description" content="A production-grade prompt from the Digi Prompt Library. Copy to clipboard and use with any LLM." />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLM index (llms.txt)" href="llms.txt" />
+  <link rel="alternate" type="text/plain" title="Full prompt dataset (llms-full.txt)" href="llms-full.txt" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    window.SEO_PAGE = {
+      title: 'Prompt — Digi Prompt Library',
+      description: 'A production-grade prompt from the Digi Prompt Library. Copy to clipboard and use with any LLM.',
+      path: '/prompt.html',
+      ogType: 'article',
+      keywords: 'AI prompt, prompt template, LLM prompt, production prompt',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        'name': 'Prompt — Digi Prompt Library',
+        'url': 'https://prompts.digitransact.net/prompt.html',
+        'isPartOf': { '@id': 'https://prompts.digitransact.net/#website' },
+        'description': 'A production-grade prompt from the Digi Prompt Library.'
+      }
+    };
+  </script>
+  <script src="assets/js/seo-config.js"></script>
+  <script src="assets/js/seo.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/brand/logo.svg" alt="Digi Prompt Library logo" />
+        <span class="brand-text">Digi Prompt Library</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="category.html">Categories</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="page-head" aria-labelledby="prompt-title">
+      <p class="crumbs" id="crumbs"></p>
+      <h1 id="prompt-title">Prompt</h1>
+      <div class="prompt-meta" id="prompt-meta"></div>
+    </section>
+
+    <section class="prompt-detail" aria-label="Prompt detail">
+      <h2>Prompt text</h2>
+      <pre class="prompt-text" id="prompt-text"></pre>
+
+      <h2>Input required</h2>
+      <p id="prompt-input"></p>
+
+      <div class="prompt-actions">
+        <button id="copy-btn">Copy prompt</button>
+        <a id="back-link" class="ghost" href="index.html">&larr; Back to library</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="related-title">
+      <h2 class="section-title" id="related-title">Related in this category</h2>
+      <ul class="prompt-list" id="related-list"></ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="credit">
+        <span>Designed and built by</span>
+        <a href="https://digitransactai.com" target="_blank" rel="noopener" class="name">DigiTransact AI</a>
+      </p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="wrap" style="padding:24px 0">
+      <h2>Prompt detail</h2>
+      <p>This site renders individual prompts with JavaScript. Browse the category pages directly to view prompts:</p>
+      <ul>
+        <li><a href="category.html?cat=Coding+%26+Development">Coding &amp; Development</a></li>
+        <li><a href="category.html?cat=Content+Creation+%26+Writing">Content Creation &amp; Writing</a></li>
+        <li><a href="category.html?cat=Analysis+%26+Research">Analysis &amp; Research</a></li>
+        <li><a href="category.html?cat=Learning+%26+Education">Learning &amp; Education</a></li>
+        <li><a href="category.html?cat=Strategy+%26+Planning">Strategy &amp; Planning</a></li>
+        <li><a href="category.html?cat=Communication+%26+Interpersonal">Communication &amp; Interpersonal</a></li>
+      </ul>
+    </div>
+  </noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>renderPromptDetail();</script>
+</body>
+</html>

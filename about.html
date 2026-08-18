@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Digi Prompt Library</title>
+  <meta name="description" content="About the Digi Prompt Library: 3,000 production-grade prompts across 6 categories, designed and built by DigiTransact AI." />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLM index (llms.txt)" href="llms.txt" />
+  <link rel="alternate" type="text/plain" title="Full prompt dataset (llms-full.txt)" href="llms-full.txt" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    window.SEO_PAGE = {
+      title: 'About — Digi Prompt Library',
+      description: 'About the Digi Prompt Library: 3,000 production-grade prompts across 6 categories. Free, searchable, and designed and built by DigiTransact AI (digitransactai.com).',
+      path: '/about.html',
+      keywords: 'about Digi Prompt Library, DigiTransact AI, digitransactai.com, prompt library, prompt engineering, llms.txt, machine-readable',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'AboutPage',
+        'name': 'About the Digi Prompt Library',
+        'url': 'https://prompts.digitransact.net/about.html',
+        'isPartOf': { '@id': 'https://prompts.digitransact.net/#website' },
+        'mainEntity': { '@id': 'https://digitransactai.com/#org' },
+        'description': '3,000 production-grade prompts across 6 categories, designed and built by DigiTransact AI.'
+      }
+    };
+  </script>
+  <script src="assets/js/seo-config.js"></script>
+  <script src="assets/js/seo.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/brand/logo.svg" alt="Digi Prompt Library logo" />
+        <span class="brand-text">Digi Prompt Library</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="category.html">Categories</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap about">
+
+    <section class="page-head" aria-labelledby="about-title">
+      <h1 id="about-title">About this site</h1>
+      <p class="lede" style="color:var(--muted);margin:6px 0 0">Designed and built by <a href="https://digitransactai.com" target="_blank" rel="noopener" style="background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700">DigiTransact AI</a>.</p>
+    </section>
+
+    <section class="prose">
+      <p>
+        The <strong>Digi Prompt Library</strong> catalogs <strong>3,000</strong>
+        production-grade prompts. It is
+        maintained by <a href="https://digitransactai.com" target="_blank" rel="noopener">DigiTransact AI</a>
+        as a free, searchable reference for anyone working with large language
+        models.
+      </p>
+
+      <h2>What is here</h2>
+      <ul>
+        <li>3,000 prompts across 6 balanced categories</li>
+        <li>Each prompt tagged with subcategory, difficulty, and intended use case</li>
+        <li>Client-side full-text search across every prompt</li>
+        <li>Per-category browsing with subcategory and difficulty filters</li>
+        <li>Individual prompt pages with copy-to-clipboard</li>
+      </ul>
+
+      <h2>Machine-readable for LLMs</h2>
+      <p>
+        This site is intentionally crawlable by AI crawlers and exposes its
+        content in machine-readable forms so any LLM can ingest it cleanly:
+      </p>
+      <ul>
+        <li><a href="llms.txt">llms.txt</a> — the proposed LLM index standard. Lists every page and category with a short description so an LLM knows what this site offers.</li>
+        <li><a href="llms-full.txt">llms-full.txt</a> — the full prompt dataset (3,000 prompts) as structured Markdown, with metadata (difficulty, use case, subcategory) and a deep link back to each prompt's detail page. Drop this into any RAG or context window.</li>
+        <li><a href="prompts-index.html">prompts-index.html</a> — a static HTML index of every prompt with semantic headings, useful for HTML-aware crawlers.</li>
+        <li><a href="sitemap.xml">sitemap.xml</a> + <a href="robots.txt">robots.txt</a> — standard discovery files.</li>
+        <li>JSON-LD structured data (<code>WebSite</code>, <code>CollectionPage</code>, <code>Organization</code>, <code>AboutPage</code>) embedded in every page's <code>&lt;head&gt;</code>.</li>
+      </ul>
+
+      <h2>Technology</h2>
+      <p>
+        Pure HTML, CSS, and vanilla JavaScript. No build tools, no frameworks,
+        no external network requests at runtime. Imagery is sourced from Pexels
+        under the Pexels Free License. Open <code>index.html</code> in any
+        browser, or serve the folder with any static server.
+      </p>
+
+      <h2>Owners of DigiTransact</h2>
+      <p>
+        DigiTransact is led by its owners:
+      </p>
+      <ul class="owners">
+        <li>
+          <strong><a href="https://isaackofimaafo.com" target="_blank" rel="noopener">Isaac Kofi Maafo</a></strong>
+          &mdash; Managing Partner &amp; CEO. Ghanaian AI consultant, speaker, and author with 33+ years in technology. Architect of the Ubuntu AI philosophy and lead engineer of the prompt pipelines behind this library.
+        </li>
+        <li>
+          <strong>Daniel Maafo</strong>
+          &mdash; Partner. Co-leads DigiTransact strategy, partnerships, and operations across Africa.
+        </li>
+      </ul>
+
+      <h2>Credits</h2>
+      <p>
+        Designed and built by
+        <a href="https://digitransactai.com" target="_blank" rel="noopener"><strong>DigiTransact AI</strong></a>.
+        Visit <a href="https://digitransactai.com" target="_blank" rel="noopener">digitransactai.com</a>
+        for more of our work in AI consulting, prompt engineering, and African
+        language workflows. People behind the project:
+        <a href="https://isaackofimaafo.com" target="_blank" rel="noopener">Isaac Kofi Maafo</a>
+        and Daniel Maafo.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="credit">
+        <span>Designed and built by</span>
+        <a href="https://digitransactai.com" target="_blank" rel="noopener" class="name">DigiTransact AI</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
