@@ -180,6 +180,10 @@ def hub():
 {''.join(groups)}
 </section>
 <section class="cy-section">
+<h2>Go deeper by sector</h2>
+<p>Two professional paths extend the same topics with sector tools. <a href="/agribusiness/">AI for agribusiness</a> covers crop health, farm economics and advisory at scale. <a href="/banking/">AI for banking and mobile money</a> covers fraud triage, affordability and compliance.</p>
+</section>
+<section class="cy-section">
 <h2>How the week is built</h2>
 {flow(["Objective", "Explanation", "Example", "Three prompts", "Assignment", "Three questions", "Recap"])}
 <p>Each day takes 10 to 20 minutes. The prompts are written to be copied into any assistant, with placeholders in curly brackets that you replace with your own facts.</p>

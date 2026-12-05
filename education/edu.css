@@ -44,6 +44,9 @@
 .tool-out h4{margin:0 0 .4rem;font-size:1rem}
 .tool-out pre{margin:.4rem 0;padding:.7rem;background:var(--card);border:1px solid var(--line);border-radius:.4rem;
   overflow-x:auto;font-size:.82rem;line-height:1.45;white-space:pre}
+.tool-out h4[data-tone=ok]{color:var(--cy-ok)}
+.tool-out h4[data-tone=warn]{color:var(--cy-warn)}
+.tool-out h4[data-tone=bad]{color:var(--cy-bad)}
 .tool-out .edu-big{font-size:1.6rem;font-weight:800;letter-spacing:-.02em}
 .tool-out ul{margin:.4rem 0;padding-inline-start:1.1rem}
 .edu-chiprow{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0}
