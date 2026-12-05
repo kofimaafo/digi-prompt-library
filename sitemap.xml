@@ -6526,4 +6526,18 @@
 <!-- End engineering academies -->
   <url><loc>https://digitransact.net/advisor/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://digitransact.net/portfolio/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<!-- Start creative academies -->
+  <url><loc>https://digitransact.net/visual/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/visual/fundamentals/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/visual/prompting/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/visual/production/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/visual/rights/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/visual/studio/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/audio/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/audio/fundamentals/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/audio/transcription/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/audio/voice/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/audio/localisation/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://digitransact.net/audio/studio/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<!-- End creative academies -->
 </urlset>
