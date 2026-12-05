@@ -207,10 +207,11 @@
       return;
     }
     $('assess-error').textContent = '';
+    const res = renderResult(answers);
+    window.__assessLast = res;
     const all = read();
-    all[current.id] = { answers, saved: new Date().toISOString() };
+    all[current.id] = { answers, saved: new Date().toISOString(), score: res.score };
     if (!write(all)) $('assess-error').textContent = 'Result shown, but this browser blocked storage, so it will not be restored later.';
-    window.__assessLast = renderResult(answers);
   });
 
   $('assess-reset').addEventListener('click', () => {

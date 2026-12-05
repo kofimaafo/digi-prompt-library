@@ -1,0 +1,26 @@
+"""Curated video searches by level. We link to a YouTube search, never to a specific video,
+so no title, duration or date is fabricated. Check the channel before relying on content."""
+
+VIDEOS = [
+    ("Level 1", "What cybersecurity protects", "The CIA triad explained by a practitioner, not a vendor.", "CIA triad confidentiality integrity availability explained"),
+    ("Level 1", "Phishing in the real world", "Watch a real message dissected, then compare with your own inbox.", "phishing email analysis walkthrough defender"),
+    ("Level 1", "MFA and passkeys", "Understand why passkeys resist phishing better than SMS codes.", "passkeys vs SMS MFA phishing explained"),
+    ("Level 2", "How machine learning detects threats", "A clear explanation of supervised detection and its limits.", "machine learning threat detection SOC explained"),
+    ("Level 2", "Alert fatigue and false positives", "Why noisy detection fails and how teams tune it.", "alert fatigue false positives SOC tuning"),
+    ("Level 2", "Behaviour analytics", "How user behaviour baselines work in practice.", "UEBA user behaviour analytics explained"),
+    ("Level 3", "Deepfakes and voice cloning", "See how synthetic media is used in fraud, defensively framed.", "deepfake voice cloning fraud awareness training"),
+    ("Level 3", "Adversarial machine learning", "How small input changes fool classifiers.", "adversarial examples machine learning explained"),
+    ("Level 3", "AI-generated phishing", "Why grammar checks no longer work.", "AI generated phishing emails detection"),
+    ("Level 4", "OWASP LLM Top 10", "A walkthrough of the ten risks with examples.", "OWASP top 10 LLM applications explained"),
+    ("Level 4", "Prompt injection", "Direct and indirect injection shown safely.", "prompt injection explained indirect direct"),
+    ("Level 4", "Output handling", "Why model output must be validated before use.", "insecure output handling LLM explained"),
+    ("Level 5", "Agent permissions", "Least privilege for agents that call tools.", "AI agent permissions least privilege security"),
+    ("Level 5", "Model Context Protocol", "What MCP is and where the trust boundary sits.", "model context protocol MCP security explained"),
+    ("Level 5", "Tool poisoning", "Malicious tool descriptions and rug pulls.", "MCP tool poisoning rug pull security"),
+    ("Level 6", "SIEM and detection engineering", "From logs to detections that fire.", "detection engineering SIEM rules tutorial"),
+    ("Level 6", "Incident response", "The first hour of a ransomware incident.", "ransomware incident response first hour walkthrough"),
+    ("Level 6", "Threat hunting", "Turning a hypothesis into a hunt.", "threat hunting hypothesis ATT&CK walkthrough"),
+    ("Level 7", "AI governance", "How boards oversee AI risk.", "AI governance board risk oversight explained"),
+    ("Level 7", "NIST AI RMF", "A practical tour of the framework functions.", "NIST AI risk management framework explained"),
+    ("Level 7", "ISO 27001 and 42001", "What the standards require and what certification means.", "ISO 27001 ISO 42001 AI management system explained"),
+]

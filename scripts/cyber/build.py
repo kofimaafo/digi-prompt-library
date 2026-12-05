@@ -91,6 +91,9 @@ def hub():
   <li><a class="cy-card" href="/ai-cybersecurity/assessment/">{icon("check")}<span class="cy-tag">Assessment</span><strong>Assessment centre</strong><span>Nine self-assessments with a score, priority actions and a printable 30-day plan.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/glossary/">{icon("file")}<span class="cy-tag">Reference</span><strong>Glossary</strong><span>250 terms, each with a plain and a technical definition.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/policy/">{icon("lock")}<span class="cy-tag">Tool</span><strong>Policy generator</strong><span>Twelve editable draft policies, labelled for review.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/projects/">{icon("layers")}<span class="cy-tag">Practice</span><strong>Guided projects</strong><span>Eighteen builds across three tiers, with data, tests and criteria.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/videos/">{icon("radar")}<span class="cy-tag">Watch</span><strong>Video hub</strong><span>Twenty-one topics matched to the levels.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/certificates/">{icon("check")}<span class="cy-tag">Progress</span><strong>Certificates</strong><span>Five local tracks unlocked by lessons and scores.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/level-7/#frameworks">{icon("layers")}<span class="cy-tag">Reference</span><strong>Frameworks in plain English</strong><span>NIST, OWASP, MITRE, ISO and Ghanaian law, each linked to its primary source.</span></a></li>
 </ul>
 </section>
