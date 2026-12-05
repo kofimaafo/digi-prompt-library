@@ -102,6 +102,7 @@ def main():
     <li>Copy the filled prompt into your assistant. Keep the output as a draft, never as a finding.</li>
     <li>Check names, numbers and law against primary sources before you send anything onward.</li>
   </ol>
+  <p class="cy-note">Prefer shortcut style? See the <a href="/ai-cybersecurity/commands/">command templates</a>.</p>
   <p class="cy-note">Related lessons: <a href="/ai-cybersecurity/level-4/#direct-prompt-injection">prompt injection</a>, <a href="/ai-cybersecurity/level-7/#ai-security-policies">AI security policy</a> and <a href="/ai-cybersecurity/level-6/#incident-detection-triage">triage</a>.</p>
 </section>"""
     jsonld = ('{"@context":"https://schema.org","@type":"CollectionPage","name":"Cybersecurity prompt library",'

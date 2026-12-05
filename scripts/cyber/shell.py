@@ -56,7 +56,8 @@ NAV = [
     ("/ai-cybersecurity/prompts/", "Prompts"),
     ("/ai-cybersecurity/tools/", "Tools"),
     ("/ai-cybersecurity/assessment/", "Assess"),
-    ("/ai-cybersecurity/lab/prompt-injection/", "Injection lab"),
+    ("/ai-cybersecurity/glossary/", "Glossary"),
+    ("/ai-cybersecurity/policy/", "Policies"),
 ]
 
 

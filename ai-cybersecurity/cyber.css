@@ -105,6 +105,45 @@ html[data-vc-theme=dark] .cy-toggle .sun{display:none}
 
 
 
+
+
+
+/* Command shortcuts */
+.cmd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:.8rem;margin-block:1rem 2rem;align-items:start}
+.cmd-card textarea{width:100%;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85rem;line-height:1.5;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:.35rem;padding:.7rem;resize:vertical;margin-top:.4rem}
+.cmd-card h3{font-size:1rem;display:flex;gap:.4rem;flex-wrap:wrap;align-items:baseline}
+.cmd-card h3 code{font-size:.95rem;background:color-mix(in srgb,var(--gold) 18%,transparent);padding:.1rem .35rem;border-radius:.25rem}
+
+/* Policy generator */
+.pol-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.8rem;margin:.3rem 0}
+#pol-form input,#pol-form select,#pol-form textarea{width:100%;max-width:100%;padding:.5rem;border:1px solid var(--line);border-radius:.35rem;background:var(--paper);color:var(--ink)}
+#pol-form>label{display:block;margin:.7rem 0 .2rem;font-weight:650}
+.pol-field{border:1px solid var(--line);border-radius:.45rem;padding:.7rem 1rem;margin:.9rem 0;display:grid;gap:.3rem;min-width:0}
+.pol-field legend{font-weight:700;padding:0 .3rem}
+.pol-field label{display:flex;gap:.5rem;align-items:center;font-weight:400;margin:.1rem 0}
+.pol-list{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));margin:.8rem 0}
+.pol-check{display:flex;gap:.6rem;align-items:flex-start;border:1px solid var(--line);border-radius:.45rem;padding:.7rem;background:var(--card);font-weight:400}
+.pol-check span{display:grid;gap:.15rem}
+.pol-check small{color:var(--soft);font-weight:400}
+.pol-card{border:1px solid var(--line);border-radius:.5rem;padding:1rem;margin:.9rem 0;background:var(--card)}
+.pol-card h3{margin-top:0}
+.pol-card textarea{width:100%;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85rem;line-height:1.5;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:.35rem;padding:.7rem;resize:vertical}
+
+/* Glossary */
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:.7rem;margin-block:1rem 2rem;align-items:start}
+.gl-card{border:1px solid var(--line);border-radius:.55rem;background:var(--card);padding:1rem;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.gl-card h3{margin:.1rem 0 .3rem;font-size:1.05rem}
+.gl-card p{margin:.3rem 0;font-size:.93rem;max-width:60ch}
+.gl-simple{font-weight:700}
+.gl-tech{color:var(--soft)}
+.gl-example{font-size:.9rem}
+.gl-links{font-size:.88rem;border-top:1px dashed var(--line);padding-top:.45rem;margin-top:.6rem}
+.gl-alphabet{display:flex;flex-wrap:wrap;gap:.25rem;margin:.4rem 0}
+.gl-letter{min-width:1.7rem;min-height:40px;padding:.2rem .35rem;border:1px solid var(--line);border-radius:.35rem;background:var(--paper);color:var(--ink);font-weight:700}
+.gl-letter[aria-pressed=true]{background:var(--link);color:light-dark(#fff,#08131f);border-color:var(--link)}
+#gl-search{width:100%;max-width:34rem;padding:.55rem;border:1px solid var(--line);border-radius:.35rem;background:var(--paper);color:var(--ink);margin-top:.3rem}
+.gl-card[hidden]{display:none}
+
 /* Assessment centre */
 .assess-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.6rem;margin-top:.9rem}
 .assess-card{display:grid;gap:.35rem;text-align:left;padding:1rem;border:1px solid var(--line);border-radius:.55rem;background:var(--card);color:var(--ink);cursor:pointer}

@@ -89,6 +89,8 @@ def hub():
   <li><a class="cy-card" href="/ai-cybersecurity/prompts/">{icon("file")}<span class="cy-tag">Library</span><strong>Cybersecurity prompt library</strong><span>200 defensive prompts with variables, worked examples and limitations. Copy or customise each one.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/tools/">{icon("terminal")}<span class="cy-tag">Reference</span><strong>Tools academy</strong><span>23 security and AI security tools with setup, exercises and limitations.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/assessment/">{icon("check")}<span class="cy-tag">Assessment</span><strong>Assessment centre</strong><span>Nine self-assessments with a score, priority actions and a printable 30-day plan.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/glossary/">{icon("file")}<span class="cy-tag">Reference</span><strong>Glossary</strong><span>250 terms, each with a plain and a technical definition.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/policy/">{icon("lock")}<span class="cy-tag">Tool</span><strong>Policy generator</strong><span>Twelve editable draft policies, labelled for review.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/level-7/#frameworks">{icon("layers")}<span class="cy-tag">Reference</span><strong>Frameworks in plain English</strong><span>NIST, OWASP, MITRE, ISO and Ghanaian law, each linked to its primary source.</span></a></li>
 </ul>
 </section>
@@ -100,6 +102,8 @@ def hub():
   <li><a class="cy-card" href="https://www.nist.gov/cyberframework" rel="noopener">{icon("network")}<strong>NIST Cybersecurity Framework</strong><span>Used for Level 6.</span></a></li>
   <li><a class="cy-card" href="https://atlas.mitre.org/" rel="noopener">{icon("radar")}<strong>MITRE ATLAS</strong><span>Used for AI threat behaviour.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/assessment/">{icon("check")}<span class="cy-tag">Assessment</span><strong>Assessment centre</strong><span>Nine self-assessments with a score, priority actions and a printable 30-day plan.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/glossary/">{icon("file")}<span class="cy-tag">Reference</span><strong>Glossary</strong><span>250 terms, each with a plain and a technical definition.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/policy/">{icon("lock")}<span class="cy-tag">Tool</span><strong>Policy generator</strong><span>Twelve editable draft policies, labelled for review.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/level-7/#frameworks">{icon("file")}<strong>All nine frameworks</strong><span>Plain-English summaries in Level 7.</span></a></li>
 </ul>
 </section>
