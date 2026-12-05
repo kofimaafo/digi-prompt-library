@@ -11,6 +11,7 @@ import data_prompts8
 import data_prompts9
 import data_prompts10
 import data_prompts11
+import data_prompts12
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "prompts"
@@ -80,7 +81,7 @@ P = [
     ("Deployment security review", "Engineering", "Review this deployment plan for prompt injection, data leakage, tool permissions and logging gaps: {PLAN}", "PLAN"),
 ]
 
-P = P + data_prompts2.P2 + data_prompts3.P3 + data_prompts4.P4 + data_prompts5.P5 + data_prompts6.P6 + data_prompts7.P7 + data_prompts8.P8 + data_prompts9.P9 + data_prompts10.P10 + data_prompts11.P11
+P = P + data_prompts2.P2 + data_prompts3.P3 + data_prompts4.P4 + data_prompts5.P5 + data_prompts6.P6 + data_prompts7.P7 + data_prompts8.P8 + data_prompts9.P9 + data_prompts10.P10 + data_prompts11.P11 + data_prompts12.P12
 
 CATS = []
 for _, c, _, _ in P:
