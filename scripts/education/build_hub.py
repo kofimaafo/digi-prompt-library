@@ -11,7 +11,7 @@ AREAS = [
     ("/country-packs/", "globe", "Localisation", "Country learning packs",
      "Ghana, Nigeria, Kenya, the United Kingdom and the United States, with currency, tax, data, education and payment facts."),
     ("/micro-courses/", "phone", "Seven days each", "Micro-courses",
-     "Twenty-five short professional courses built for a phone. Three written in full, the rest outlined and labelled."),
+     "Twenty-five short professional courses built for a phone, each with seven days of lessons, prompts, assignments and checks."),
     ("/ai-cybersecurity/", "shield", "Existing", "AI Cybersecurity Academy",
      "Seven levels, 98 lessons and five labs. Unchanged by this release."),
     ("/vibe-coding/", "bot", "Existing", "Vibe Coding Academy",
@@ -23,7 +23,7 @@ AREAS = [
 STATUS = [
     ("Local AI and open-weight models academy", "Built", "6 modules, 26 lessons, 3 tools"),
     ("Country learning packs", "Built", "5 packs with official sources"),
-    ("Seven-day micro-courses", "Part built", "25 outlines, 3 written in full"),
+    ("Seven-day micro-courses", "Built", "25 courses, seven days each, written in full"),
     ("Visual and video production academy", "Not started", "Next phase"),
     ("Voice, music and audio localisation academy", "Not started", "Next phase"),
     ("Industry paths: agribusiness, banking, supply chain, media, executive", "Not started", "Next phase"),

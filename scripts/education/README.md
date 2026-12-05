@@ -22,7 +22,7 @@ Run from the repository root. Every page is written as `index.html`, so URLs sta
 - Calculators label every assumption and never fetch live prices or exchange rates.
 - Commands in the deployment generator follow the official documentation for Ollama,
   Open WebUI, llama.cpp and vLLM. Users are told to check the installed version.
-- Micro-courses are either written in full or labelled as outlines. No filler lessons.
+- All 25 micro-courses are written in full. The builder still supports outline-only entries for future additions.
 - Certificates and progress records are local and are not accredited.
 
 ## Adding a country

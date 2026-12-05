@@ -3,6 +3,11 @@ from pathlib import Path
 from shell import *
 import data_micro
 import data_micro2
+import data_micro3
+import data_micro4
+import data_micro5
+import data_micro6
+import data_micro7
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "micro-courses"
@@ -10,6 +15,13 @@ OUT.mkdir(exist_ok=True)
 
 OUTLINES = data_micro.OUTLINES
 FULL = {c["id"]: c for c in (data_micro.TRADERS, data_micro2.TEACHERS, data_micro2.CYBER)}
+for _m in (data_micro3, data_micro4, data_micro5, data_micro6, data_micro7):
+    for _c in _m.COURSES:
+        assert _c["id"] not in FULL, _c["id"]
+        FULL[_c["id"]] = _c
+for _cid, _c in FULL.items():
+    assert _cid in [o[0] for o in data_micro.OUTLINES], _cid
+    assert len(_c["days"]) == 7, (_cid, len(_c["days"]))
 CATS = [
     ("business", "Business and entrepreneurship"),
     ("education", "Education"),
@@ -158,11 +170,11 @@ def hub():
 <section class="cy-section">
 {strip([("phone", "25 courses", "Seven days each, written for a phone"),
         ("clock", "10 to 20 minutes a day", "Short enough for a lunch break"),
-        ("check-circle", f"{len(ready)} written in full", "Lesson text, prompts and checks"),
+        ("check-circle", f"{len(ready)} of 25 written in full", "Lesson text, prompts and checks"),
         ("globe", "Free, no registration", "Progress stays in your browser")])}
 <p class="cy-lede">Each course runs for seven days. Every day has one objective, one example, three copy-ready prompts, one assignment and three questions. Read on the site, or print the week and work offline.</p>
-{callout("Written in full, or honestly labelled",
-         "Three courses are complete. The rest show their seven-day structure and are marked as outlines until the lesson text exists. Nothing is padded to look finished.", "warn")}
+{callout("All twenty-five are written",
+         "Every course has seven days of lesson text, three prompts, an assignment and three questions. Nothing is padded, and every prompt is meant to be copied and edited.", "ok")}
 </section>
 <section class="cy-section">
 {''.join(groups)}
