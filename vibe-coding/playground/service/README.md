@@ -8,52 +8,56 @@ Live AI is **off by default**. Simulation mode needs no configuration, no accoun
 
 The browser sends nothing until the learner selects **Live AI** and confirms a dialog naming the four files.
 
-## Required environment variables
+## Provider
+
+DeepSeek, model `deepseek-flash`, at `https://api.deepseek.com/chat/completions` in OpenAI-compatible JSON mode. The function reuses the site's existing `TUTOR_API_KEY` credentials, so no second copy of the secret is stored. Set `VCP_PROVIDER_KEY` only if the playground should be billed separately from the tutor.
+
+## Environment variables
 
 | Variable | Purpose |
 |---|---|
 | `VCP_ENABLED` | Must be exactly `true`. Any other value disables the route. |
-| `VCP_ORIGIN` | Exact HTTPS origin allowed to call the function, for example `https://digitransact.net`. |
-| `VCP_PROVIDER` | `openai` or `groq`. |
-| `VCP_PROVIDER_KEY` | Provider API key. Server-side only. |
-| `VCP_MODEL` | Provider model identifier. |
-| `VCP_DB_HOST` | Turso host, `*.turso.io`. Holds the atomic budget counter. |
-| `VCP_DB_TOKEN` | Turso token for the budget counter only. |
+| `VCP_ORIGIN` | Exact HTTPS origin allowed to call the function, `https://digitransact.net`. |
+| `VCP_PROVIDER` | `deepseek`. Falls back to the site's `TUTOR_API_URL` host when unset. |
+| `VCP_MODEL` | Falls back to `TUTOR_MODEL` (`deepseek-flash`). |
+| `VCP_PROVIDER_KEY` | Optional. Falls back to `TUTOR_API_KEY`. Server-side only. |
 | `VCP_IP_SECRET` | At least 32 characters. Hashes the requester IP; the raw IP is not stored. |
 | `VCP_INPUT_USD_MICROS_PER_MTOK` | Input price in millionths of a US dollar per million tokens. |
 | `VCP_OUTPUT_USD_MICROS_PER_MTOK` | Output price, same unit. |
-| `VCP_LIFETIME_USD_MICROS` | Hard lifetime spend cap, same unit. |
+| `VCP_DAILY_USD_MICROS` | Daily spend ceiling across all users. |
+| `VCP_DAILY_REQUESTS_PER_IP` | Daily request ceiling per hashed IP. Default 8. |
 
-If any value is missing or malformed the function returns `503` and the browser keeps live mode disabled. Prices are never hard-coded or guessed; read them from the provider's current price list when you fill them in.
+Prices are not hard-coded. The deployed values follow the DeepSeek published peak rate (input $0.30, output $1.20 per million tokens) and must be revised when the provider changes its price list. If any value is missing or malformed the function returns `503` and the browser keeps live mode disabled.
 
-## Budget table
+## Usage controls
 
-Create the counter table before enabling the route:
+Two counters live in the Netlify Blobs store `vcp-budget`, keyed by UTC date:
 
-```sh
-turso db shell <database> < netlify/vcp/budget.sql
-```
+- `spend/<date>` holds reserved micro-dollars for the day.
+- `ip/<hmac>/<date>` holds the request count for that hashed address.
 
-Each request reserves its worst-case cost before calling the provider, so the spend cap holds even across concurrent requests. `netlify/vcp/budget_test.py` exercises the reservation logic locally.
+Each request reserves its worst-case cost before the provider call, so the daily ceiling holds except for one reservation per in-flight concurrent request. Netlify's per-IP rate limit (10 requests per minute) is applied by the function configuration. Set a spending limit in the DeepSeek console as the hard financial backstop.
 
 ## Limits enforced
 
 - JSON only, no compressed bodies, 64 KB request ceiling.
-- Origin and exact-host checks; requests with a foreign `Origin` are rejected.
-- Two-tier rate limiting: a server counter plus Netlify's per-IP window.
-- Provider call timeout and bounded response parsing.
-- Output is validated against the four allowed file names and size caps before it reaches the browser.
+- Exact origin and host checks; foreign origins rejected.
+- 20-second provider timeout and bounded response parsing.
+- Output validated against the four allowed names and size caps before it reaches the browser.
 - The system prompt marks project files as untrusted data and forbids following embedded instructions, adding network calls, requesting secrets or claiming execution.
+- Failures return a generic 502; provider text is never forwarded.
 
 ## What is not covered
 
-- No vision or screenshot upload is supported by this service. The designer's screenshot route is manual only and says so.
-- The simulator interprets a documented JavaScript subset. Treat it as a teaching aid, not a security boundary for hostile code.
-- Live responses are model output. Review every change before applying it; the workspace requires that review.
+- No vision or screenshot upload. The designer's screenshot route is manual and says so.
+- The simulator interprets a documented JavaScript subset. It is a teaching aid, not a boundary for hostile code.
+- Live responses are model output. The workspace requires review before applying a change.
 
 ## Tests
 
 ```sh
 node --test netlify/vcp/assist.test.mjs
-python netlify/vcp/budget_test.py
+python netlify/vcp/build.py
 ```
+
+`build.py` writes `netlify/vcp/vcp-assist.zip` containing the entry, library, contract and bundled Blobs client. Upload that archive with runtime `nodejs24.x`.

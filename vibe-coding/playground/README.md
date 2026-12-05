@@ -39,7 +39,7 @@ netlify/vcp/                        handler, budget table, tests
 - Console output returns through `postMessage`, and the parent accepts only strings from that frame.
 - Exports are allowlisted: four source files, saved prompts, documents, settings and checks. A content scan blocks private keys, credentials, local paths, personal contact details and embedded base64 data.
 - Destructive actions — replacing files, restoring a version, deleting the device copy, replacing a saved copy and applying a live suggestion — require confirmation.
-- Live AI is off unless the owner configures it. See `service/README.md`.
+- Live AI is enabled on `digitransact.net` for DeepSeek `deepseek-flash`, reusing the site's existing tutor credentials. It stays fail-closed: remove `VCP_ENABLED` or the prices and the option disappears. See `service/README.md`.
 
 ## Tests
 
