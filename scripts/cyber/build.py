@@ -87,6 +87,7 @@ def hub():
 <p class="cy-lede">Take the material into a real task: draft a policy, assess a vendor, prepare a board paper or run a triage.</p>
 <ul class="cy-grid">
   <li><a class="cy-card" href="/ai-cybersecurity/prompts/">{icon("file")}<span class="cy-tag">Library</span><strong>Cybersecurity prompt library</strong><span>200 defensive prompts with variables, worked examples and limitations. Copy or customise each one.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/tools/">{icon("terminal")}<span class="cy-tag">Reference</span><strong>Tools academy</strong><span>23 security and AI security tools with setup, exercises and limitations.</span></a></li>
   <li><a class="cy-card" href="/ai-cybersecurity/level-7/#frameworks">{icon("layers")}<span class="cy-tag">Reference</span><strong>Frameworks in plain English</strong><span>NIST, OWASP, MITRE, ISO and Ghanaian law, each linked to its primary source.</span></a></li>
 </ul>
 </section>

@@ -202,7 +202,10 @@ html[data-vc-theme=dark] .cy-toggle .sun{display:none}
   .cy-step .cy-arrow{display:none}
   .cy-map li:not(:last-child)::after{display:none}
   .cy-bar{padding:.55rem 1rem;gap:.35rem}
-  .cy-bar nav{width:100%;justify-content:flex-start;gap:.85rem;order:3}
+  .cy-bar nav{width:100%;justify-content:flex-start;gap:.9rem;order:3;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.15rem}
+  .cy-bar nav::-webkit-scrollbar{display:none}
+  .cy-bar nav{mask-image:linear-gradient(to right,#000 88%,transparent)}
+  .cy-bar nav a{flex:0 0 auto;white-space:nowrap}
   .cy-bar .cy-toggle{margin-inline-start:auto}
   .cy-toggle span{display:none}
   .cy-toggle{padding:.35rem .5rem}
