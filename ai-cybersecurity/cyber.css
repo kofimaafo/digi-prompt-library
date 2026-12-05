@@ -2,6 +2,7 @@
    Loads after /vibe-coding/academy.css, which supplies the colour tokens. */
 :root{--cy-ok:light-dark(#0a6b3d,#7ee2b0);--cy-warn:light-dark(#8a4b00,#ffcf8a);--cy-bad:light-dark(#9b1c1c,#ff9d9d);--cy-shadow:.5rem .5rem 0 color-mix(in srgb,var(--link) 9%,transparent)}
 body{overflow-x:hidden}
+[id]{scroll-margin-top:5.5rem}
 .cy-bar{position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
 .cy-bar nav{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
 .cy-bar a[aria-current]{text-decoration:none;font-weight:750;color:var(--ink)}
@@ -40,6 +41,10 @@ html[data-vc-theme=dark] .cy-toggle .sun{display:none}
 .cy-card:hover,.cy-card:focus-visible{transform:translateY(-3px);box-shadow:var(--cy-shadow)}
 .cy-card svg{width:1.35rem;height:1.35rem;color:var(--link)}
 .cy-card strong{font-size:1.02rem}
+.cy-card-wide{grid-column:1/-1}
+.cy-card-wide .cy-card{grid-template-columns:auto 1fr;align-items:center;column-gap:1rem}
+.cy-card-wide .cy-card svg{grid-row:span 3}
+.cy-card-wide .cy-card .cy-tag,.cy-card-wide .cy-card strong,.cy-card-wide .cy-card span{grid-column:2}
 .cy-card span{color:var(--soft);font-size:.92rem}
 .cy-tag{display:inline-block;font-size:.75rem;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--gold)}
 .cy-section{margin-block:2.6rem}
@@ -95,6 +100,68 @@ html[data-vc-theme=dark] .cy-toggle .sun{display:none}
 .js-reveal [data-reveal]{opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
 .js-reveal [data-reveal].is-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js-reveal [data-reveal]{opacity:1;transform:none;transition:none}.cy-step,.cy-card{transition:none}}
+
+/* Security operations centre */
+.sev{display:inline-block;padding:.12rem .45rem;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border:1px solid currentColor}
+.sev[data-sev=critical]{color:var(--cy-bad);background:color-mix(in srgb,var(--cy-bad) 12%,transparent)}
+.sev[data-sev=high]{color:var(--cy-warn);background:color-mix(in srgb,var(--cy-warn) 14%,transparent)}
+.sev[data-sev=medium]{color:var(--link);background:color-mix(in srgb,var(--link) 10%,transparent)}
+.sev[data-sev=low]{color:var(--soft);background:transparent}
+.soc-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.6rem;margin:1.2rem 0}
+.soc-kpis>div{background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.8rem 1rem}
+.soc-kpis span{display:block;font-size:1.9rem;font-weight:800;letter-spacing:-.03em}
+.soc-kpis small{color:var(--soft)}
+.soc-layout{display:grid;gap:.9rem;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start}
+.soc-layout>*{min-width:0}
+.soc-table tbody tr.is-selected{background:color-mix(in srgb,var(--link) 10%,transparent)}
+.soc-table td:first-child{white-space:nowrap}
+.linkish{background:none;border:0;padding:.2rem;color:var(--link);font-weight:700;text-decoration:underline;min-height:44px}
+.soc-head{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.soc-head h2{margin:0;font-size:1.2rem}
+.soc-evidence{margin:.3rem 0 .8rem;padding-inline-start:1.1rem;font-size:.9rem}
+.soc-evidence li{margin-block:.25rem}
+.soc-rec{border-left:4px solid var(--gold);background:color-mix(in srgb,var(--gold) 7%,var(--card));padding:.7rem .9rem;border-radius:.35rem;margin:.8rem 0}
+.soc-rec p{margin:.25rem 0 0}
+.soc-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-block:.4rem}
+.soc-actions button{padding:.45rem .7rem;min-height:44px;border:1px solid var(--line);border-radius:.35rem;background:var(--paper);color:var(--ink)}
+.soc-actions button:hover{border-color:var(--link)}
+.cy-scroll{overflow:auto;max-width:100%}
+.cy-scroll:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+
+/* Network map */
+.net-map{overflow:auto;border:1px solid var(--line);border-radius:.5rem;background:color-mix(in srgb,var(--link) 4%,var(--paper));margin-block:.8rem}
+.net-svg{width:100%;height:auto;min-width:36rem;display:block;color:var(--line)}
+.net-node rect{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.net-node text{fill:var(--ink);font-size:13px;font-weight:700;text-anchor:middle;font-family:system-ui,sans-serif}
+.net-node text.net-sub{fill:var(--soft);font-size:11px;font-weight:500}
+.net-flow-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+
+/* Agent permissions */
+.perm-table td,.perm-table th{text-align:center}
+.perm-table td:first-child,.perm-table th:first-child{text-align:left}
+.perm-table input{width:1.35rem;height:1.35rem}
+.agent-grid{display:grid;gap:.9rem;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.score-ring{width:8.5rem;height:8.5rem;border-radius:50%;display:grid;place-content:center;text-align:center;margin:.4rem auto 1rem;position:relative;box-shadow:inset 0 0 0 1px var(--line);
+  background:conic-gradient(var(--ring,var(--link)) calc(var(--v,0)*1%),color-mix(in srgb,var(--line) 28%,var(--paper)) 0)}
+.score-ring::before{content:"";position:absolute;inset:.55rem;background:var(--card);border-radius:50%}
+.score-ring span,.score-ring small{position:relative}
+.score-ring span{font-size:2.2rem;font-weight:800;line-height:1}
+.score-ring small{color:var(--soft);font-size:.75rem}
+.score-ring[data-band=good]{--ring:var(--cy-ok)}
+.score-ring[data-band=warn]{--ring:var(--cy-warn)}
+.score-ring[data-band=bad]{--ring:var(--cy-bad)}
+
+/* Practice exercises */
+.card-check{border:1px solid var(--line);border-radius:.5rem;padding:.9rem 1rem;margin-block:.7rem;background:color-mix(in srgb,var(--link) 3%,var(--card))}
+.card-check p{margin:.35rem 0}
+.card-from{font-size:.85rem;color:var(--soft)}
+.pw-meter{height:.8rem;border-radius:999px;background:color-mix(in srgb,var(--line) 25%,var(--paper));overflow:hidden;margin:.6rem 0}
+.pw-meter span{display:block;height:100%;width:0;transition:width .25s ease}
+.pw-meter span[data-band=good]{background:var(--cy-ok)}
+.pw-meter span[data-band=warn]{background:var(--cy-warn)}
+.pw-meter span[data-band=bad]{background:var(--cy-bad)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:62rem){.soc-layout,.agent-grid{grid-template-columns:1fr}}
 @media(max-width:40rem){
   .cy-step{grid-template-columns:auto 1fr}
   .cy-step .cy-arrow{display:none}

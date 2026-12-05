@@ -1,4 +1,5 @@
 LEVEL = {
+    "hours": 15,
     "id": "level-5",
     "path": "/ai-cybersecurity/level-5/",
     "short": "Level 5, Agent and MCP security",

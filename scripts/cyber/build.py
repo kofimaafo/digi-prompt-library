@@ -28,7 +28,7 @@ def hub():
     total = sum(len(l["lessons"]) for l in LEVELS)
     steps = "".join(
         f'<li><a class="cy-step" href="{l["path"]}"><span class="cy-num" aria-hidden="true">{i + 1}</span>'
-        f'<span><strong>{l["title"]}</strong><small>{l["kicker"]}</small></span>'
+        f'<span><strong>{l["title"]}</strong><small>{len(l["lessons"])} lessons · {l["hours"]} suggested hours</small></span>'
         f'<span class="cy-arrow" aria-hidden="true">→</span></a></li>'
         for i, l in enumerate(LEVELS)
     )
@@ -63,7 +63,7 @@ def hub():
 <ul class="cy-strip" data-reveal>{strip}</ul>
 <section class="cy-section" id="levels" data-reveal>
 <h2>The route</h2>
-<p class="cy-lede">Work in order, or jump to the level you need. Each level opens with its own summary strip, and every lesson has a short check you can answer in a minute.</p>
+<p class="cy-lede">Work in order, or jump to the level you need. Each level opens with its own summary strip, and every lesson has a short check you can answer in a minute. Suggested study time is 85 hours across the seven levels, including the practical exercises.</p>
 <ul class="cy-flow" aria-label="How the academy works"><li>Learn</li><li>Practise</li><li>Check yourself</li><li>Apply at work</li></ul>
 <div class="cy-progress">
   <div class="cy-bar-outer"><div class="cy-bar-in" data-progress-bar="{total}"></div></div>
@@ -75,8 +75,11 @@ def hub():
 <h2>Practise</h2>
 <p class="cy-lede">Labs use fictional organisations and synthetic events. You cannot point them at a real system, and they send nothing to a third party.</p>
 <ul class="cy-grid">
-  <li><a class="cy-card" href="/ai-cybersecurity/lab/prompt-injection/">{icon("terminal")}<span class="cy-tag">Lab</span><strong>Prompt injection defence lab</strong><span>Write an injection, see why it was allowed, flagged or blocked, then compare an insecure and a secured assistant.</span></a></li>
-  <li><div class="cy-card">{icon("lock")}<span class="cy-tag">How labs work</span><strong>Synthetic, isolated, local</strong><span>Every lab runs in your browser on invented data. Nothing is sent to a third party and no real system is contacted.</span></div></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/soc/">{icon("radar")}<span class="cy-tag">Lab</span><strong>Virtual Security Operations Centre</strong><span>Investigate simulated threats, monitor devices and respond to security incidents.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/lab/prompt-injection/">{icon("terminal")}<span class="cy-tag">Lab</span><strong>Prompt Injection Defence Lab</strong><span>Test AI security controls and learn how to protect applications from malicious instructions.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/network/">{icon("network")}<span class="cy-tag">Lab</span><strong>Network Security Simulator</strong><span>Configure firewalls, observe synthetic traffic and apply defensive policies.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/agent-security/">{icon("key")}<span class="cy-tag">Lab</span><strong>AI Agent Security Playground</strong><span>Configure agent permissions, restrict tool access and understand the risks of autonomous agents.</span></a></li>
+  <li class="cy-card-wide"><a class="cy-card" href="/ai-cybersecurity/practice/">{icon("users")}<span class="cy-tag">Practice</span><strong>Four short exercises</strong><span>Spot phishing, test a passphrase, verify against a deepfake and classify data.</span></a></li>
 </ul>
 </section>
 <section class="cy-section" id="standards" data-reveal>

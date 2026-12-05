@@ -1,4 +1,5 @@
 LEVEL = {
+    "hours": 15,
     "id": "level-4",
     "path": "/ai-cybersecurity/level-4/",
     "short": "Level 4, LLM security",

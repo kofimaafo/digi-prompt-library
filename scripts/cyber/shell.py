@@ -52,11 +52,12 @@ def theme_toggle():
 NAV = [
     ("/ai-cybersecurity/", "Academy"),
     ("/ai-cybersecurity/#levels", "Levels"),
+    ("/ai-cybersecurity/#practice", "Labs"),
     ("/ai-cybersecurity/lab/prompt-injection/", "Injection lab"),
 ]
 
 
-def page(path, title, description, main, active="", jsonld="", wide=False):
+def page(path, title, description, main, active="", jsonld="", wide=False, scripts=()):
     """Full HTML document. path is the site-relative route, e.g. /ai-cybersecurity/."""
     canonical = BASE + path
     nav = "".join(
@@ -64,6 +65,7 @@ def page(path, title, description, main, active="", jsonld="", wide=False):
         for href, label in NAV
     )
     ld = f'<script type="application/ld+json">{jsonld}</script>' if jsonld else ""
+    extra_scripts = "".join(f'<script defer src="{src}"></script>\n' for src in scripts)
     wrap = "wrap wide" if wide else "wrap"
     return f"""<!doctype html>
 <html lang="en-GB">
@@ -83,6 +85,7 @@ def page(path, title, description, main, active="", jsonld="", wide=False):
 <link rel="stylesheet" href="/vibe-coding/academy.css">
 <link rel="stylesheet" href="/ai-cybersecurity/cyber.css">
 <script defer src="/ai-cybersecurity/cyber.js"></script>
+{extra_scripts}
 {ld}
 </head>
 <body>
@@ -169,6 +172,7 @@ def level_page(level):
 <p class="vc-kicker">{html_escape(level['kicker'])}</p>
 <h1>{html_escape(level['title'])}</h1>
 <p class="cy-deck">{html_escape(level['description'])}</p>
+<p class="cy-note">Suggested study time: {level['hours']} hours, including the lesson checks.</p>
 <ul class="cy-strip" data-reveal>{strip}</ul>
 <div class="cy-progress">
   <div class="cy-bar-outer"><div class="cy-bar-in" data-progress-bar="{total}"></div></div>
