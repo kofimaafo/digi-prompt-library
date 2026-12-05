@@ -125,7 +125,8 @@
 }
 
 /* Prompt library */
-.pr-prompt{min-width:0}
+.pr-prompt{min-width:0;overflow-wrap:anywhere}
+.pr-prompt h3,.pr-var,.pr-cat{overflow-wrap:anywhere}
 .pr-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0;font-size:.9rem}
 
 @media (max-width:40rem){
