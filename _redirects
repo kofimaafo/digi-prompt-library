@@ -1,0 +1,69 @@
+/answers/learn-ai/links.md /answers/learn-ai/index.html 404!
+# Send the old Netlify address to the main domain (keeps SEO on digitransact.net)
+https://digipromptlibrary.netlify.app/* https://digitransact.net/:splat 301!
+http://digipromptlibrary.netlify.app/* https://digitransact.net/:splat 301!
+
+# Keep source, tests and internal docs off the public site
+/netlify/* /404.html 404!
+/docs/* /404.html 404!
+/tests/* /404.html 404!
+/supabase/* /404.html 404!
+/package.json /404.html 404!
+/README.md /404.html 404!
+
+# legacy category page -> category hub
+/category.html /category/ 301!
+/category?cat=Coding%20%26%20Development /category/coding-development/ 301
+/category?cat=Content%20Creation%20%26%20Writing /category/content-creation-writing/ 301
+/category?cat=Analysis%20%26%20Research /category/analysis-research/ 301
+/category?cat=Learning%20%26%20Education /category/learning-education/ 301
+/category?cat=Strategy%20%26%20Planning /category/strategy-planning/ 301
+/category?cat=Communication%20%26%20Interpersonal /category/communication-interpersonal/ 301
+/category?cat=Loop%20Prompts /category/loop-prompts/ 301
+/category?cat=Agentic%20Prompts /category/agentic-prompts/ 301
+/category?cat=Image%20Creation /category/image-creation/ 301
+/category?cat=Video%20Creation /category/video-creation/ 301
+/category?cat=Music%20Creation /category/music-creation/ 301
+/category?cat=Social%20Content /category/social-content/ 301
+/category?cat=__all__ /category/ 301
+
+# public certificate verification pages
+/verify/:id /verify/index.html 200
+/verify/:id/ /verify/index.html 200
+/api/certificates/v2/key /.netlify/functions/certificate-v2?action=key 200
+
+/answers/ai-prompts-for-teachers-bece-wassee/ /answers/ghana/ai-prompts-for-teachers-bece-wassee/ 301!
+/answers/ai-prompts-for-small-businesses-in-ghana/ /answers/ghana/ai-prompts-for-small-businesses-in-ghana/ 301!
+/answers/ai-prompts-for-ghanaian-accountants/ /answers/ghana/ai-prompts-for-ghanaian-accountants/ 301!
+/answers/ai-prompts-for-social-media-managers-in-ghana/ /answers/ghana/ai-prompts-for-social-media-managers-in-ghana/ 301!
+/api/videos /.netlify/functions/video-api 200
+/api/tutor /.netlify/functions/tutor 200
+/api/cohort /.netlify/functions/cohort 200
+/api/placement-stats /.netlify/functions/placement-stats 200
+/api/roleplay-admin /.netlify/functions/roleplay-admin 200
+/api/roleplay-coach /.netlify/functions/roleplay-coach 200
+/api/roleplay /.netlify/functions/roleplay 200
+/api/task-appeal /.netlify/functions/task-appeal 200
+/api/grade /.netlify/functions/grade 200
+/api/video-admin /.netlify/functions/video-admin 200
+
+/ai-foundations/videos/ /video-learning/ 301!
+
+/ai-foundations/videos /video-learning/ 301!
+
+/api/account/export /.netlify/functions/account-export 200
+/api/account/delete /.netlify/functions/account-delete 200
+
+# opt-in public portfolios
+/u/:handle  /u/index.html  200
+/u/:handle/ /u/index.html  200
+
+# opt-in portfolio API
+/api/portfolio /.netlify/functions/portfolio 200
+
+# optional member registration and admin statistics
+/api/members /.netlify/functions/members 200
+/api/members/register /.netlify/functions/members 200
+
+/api/members/login /.netlify/functions/members 200
+/api/ai-metrics /.netlify/functions/ai-metrics 200

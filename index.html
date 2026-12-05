@@ -1,147 +1,524 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digi Prompt Library — 3,000 production-grade prompts</title>
-  <meta name="description" content="A curated library of 3,000 production-grade prompts, organized by category, subcategory, difficulty, and use case." />
-  <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
-  <link rel="alternate" type="text/plain" title="LLM index (llms.txt)" href="llms.txt" />
-  <link rel="alternate" type="text/plain" title="Full prompt dataset (llms-full.txt)" href="llms-full.txt" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <script>
-    window.SEO_PAGE = {
-      title: 'Digi Prompt Library — 3,000 production-grade prompts',
-      description: 'Browse 3,000 production-grade prompts across 6 categories (Coding, Writing, Analysis, Learning, Strategy, Communication). Filter by subcategory, difficulty, and use case. Searchable, fast, free.',
-      path: '/',
-      keywords: 'AI prompts, prompt library, prompt engineering, LLM prompts, Digi prompts, ChatGPT prompts, coding prompts, writing prompts, marketing prompts, strategy prompts, 3000 prompts, production-grade prompts',
-      jsonLd: {
-        '@context': 'https://schema.org',
-        '@type': 'CollectionPage',
-        'name': 'Digi Prompt Library',
-        'description': 'A curated library of 3,000 production-grade prompts.',
-        'url': 'https://prompts.digitransact.net/',
-        'isPartOf': { '@id': 'https://prompts.digitransact.net/#website' },
-        'about': { '@type': 'Thing', 'name': 'AI prompts' },
-        'mainEntity': {
-          '@type': 'ItemList',
-          'numberOfItems': 3000,
-          'itemListElement': [
-            { '@type': 'ListItem', 'position': 1, 'name': 'Coding & Development', 'url': 'https://prompts.digitransact.net/category.html?cat=Coding+%26+Development' },
-            { '@type': 'ListItem', 'position': 2, 'name': 'Content Creation & Writing', 'url': 'https://prompts.digitransact.net/category.html?cat=Content+Creation+%26+Writing' },
-            { '@type': 'ListItem', 'position': 3, 'name': 'Analysis & Research', 'url': 'https://prompts.digitransact.net/category.html?cat=Analysis+%26+Research' },
-            { '@type': 'ListItem', 'position': 4, 'name': 'Learning & Education', 'url': 'https://prompts.digitransact.net/category.html?cat=Learning+%26+Education' },
-            { '@type': 'ListItem', 'position': 5, 'name': 'Strategy & Planning', 'url': 'https://prompts.digitransact.net/category.html?cat=Strategy+%26+Planning' },
-            { '@type': 'ListItem', 'position': 6, 'name': 'Communication & Interpersonal', 'url': 'https://prompts.digitransact.net/category.html?cat=Communication+%26+Interpersonal' }
-          ]
-        }
-      }
-    };
-  </script>
-  <script src="assets/js/seo-config.js"></script>
-  <script src="assets/js/seo.js"></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/brand/logo.svg" alt="Digi Prompt Library logo" />
-        <span class="brand-text">Digi Prompt Library</span>
-        <span class="brand-tag">v1.0</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="index.html" class="active">Home</a>
-        <a href="category.html?cat=Coding%20%26%20Development">Categories</a>
-        <a href="about.html">About</a>
-      </nav>
-    </div>
-  </header>
+  <title>DigiTransact AI Education Centre | Learn AI from Zero</title>
+  <meta name="description" content="Learn AI from zero with 80 beginner lessons, 6,000 free prompts, interactive labs and a no-code model studio. Free, practical and beginner-friendly." />
+  <link rel="canonical" href="https://digitransact.net/" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="author" content="DigiTransact AI" />
+  <meta name="theme-color" content="#07122b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DigiTransact AI Education Centre" />
+  <meta property="og:title" content="DigiTransact AI Education Centre | Learn AI from Zero" />
+  <meta property="og:description" content="Learn AI from zero with 80 beginner lessons, 6,000 free prompts, interactive labs and a no-code model studio. Free, practical and beginner-friendly." />
+  <meta property="og:url" content="https://digitransact.net/" />
+  <meta property="og:image" content="https://digitransact.net/assets/images/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DigiTransact AI Education Centre | Learn AI from Zero" />
+  <meta name="twitter:description" content="Learn AI from zero with 80 beginner lessons, 6,000 free prompts, interactive labs and a no-code model studio. Free, practical and beginner-friendly." />
+  <meta name="twitter:image" content="https://digitransact.net/assets/images/hero.jpg" />
+  <meta name="twitter:site" content="@digitransact" />
+  <meta name="application-name" content="DigiTransact AI Education Centre" />
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261124b" />
+  <link rel="stylesheet" href="/assets/css/accessibility.css" />
+  <link rel="stylesheet" href="/assets/css/discovery.css" />
+  <link rel="stylesheet" href="/assets/css/home-premium.css?v=20261127" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://digitransact.net/#website","url":"https://digitransact.net/","name":"DigiTransact AI Education Centre","alternateName":["DigiTransact AI Education","DigiTransact AI"],"description":"AI education centre with 80 beginner lessons, 6,000 AI prompts, interactive labs and a no-code model studio, from DigiTransact AI.","inLanguage":"en","publisher":{"@id":"https://digitransact.net/#org"},"areaServed":["Ghana","Africa","Worldwide"]},{"@type":"Organization","@id":"https://digitransact.net/#org","name":"DigiTransact AI","url":"https://digitransactai.com/","logo":{"@type":"ImageObject","url":"https://digitransact.net/assets/brand/icon-512.png","width":512,"height":512,"caption":"DigiTransact AI Education Centre logo"},"founder":[{"@type":"Person","name":"Isaac Kofi Maafo","jobTitle":"Managing Partner & CEO","url":"https://isaackofimaafo.com/","sameAs":["https://www.linkedin.com/in/kofimaafo"]},{"@type":"Person","name":"Daniel Maafo","jobTitle":"Partner","sameAs":["https://www.linkedin.com/in/daniel-maafo-2720191b1"]}],"sameAs":["https://www.linkedin.com/company/digitransact-ai"],"areaServed":["Ghana","Africa","Worldwide"]},{"@type":"CollectionPage","@id":"https://digitransact.net/#collection","url":"https://digitransact.net/","name":"DigiTransact AI Education Centre","isPartOf":{"@id":"https://digitransact.net/#website"},"about":{"@type":"Thing","name":"AI prompt engineering"},"mainEntity":{"@type":"ItemList","numberOfItems":6000,"itemListElement":[{"@type":"ListItem","position":1,"name":"Coding & Development","url":"https://digitransact.net/category/coding-development/"},{"@type":"ListItem","position":2,"name":"Content Creation & Writing","url":"https://digitransact.net/category/content-creation-writing/"},{"@type":"ListItem","position":3,"name":"Analysis & Research","url":"https://digitransact.net/category/analysis-research/"},{"@type":"ListItem","position":4,"name":"Learning & Education","url":"https://digitransact.net/category/learning-education/"},{"@type":"ListItem","position":5,"name":"Strategy & Planning","url":"https://digitransact.net/category/strategy-planning/"},{"@type":"ListItem","position":6,"name":"Communication & Interpersonal","url":"https://digitransact.net/category/communication-interpersonal/"},{"@type":"ListItem","position":7,"name":"Loop Prompts","url":"https://digitransact.net/category/loop-prompts/"},{"@type":"ListItem","position":8,"name":"Agentic Prompts","url":"https://digitransact.net/category/agentic-prompts/"},{"@type":"ListItem","position":9,"name":"Image Creation","url":"https://digitransact.net/category/image-creation/"},{"@type":"ListItem","position":10,"name":"Video Creation","url":"https://digitransact.net/category/video-creation/"},{"@type":"ListItem","position":11,"name":"Music Creation","url":"https://digitransact.net/category/music-creation/"},{"@type":"ListItem","position":12,"name":"Social Content","url":"https://digitransact.net/category/social-content/"}]},"inLanguage":"en","dateModified":"2026-12-01"}]}</script>
+  <script src="/assets/js/site-config.js"></script>
+<link rel="stylesheet" href="/assets/css/spacing-system.css?v=20261127" />
+<link rel="stylesheet" href="/assets/css/typography-system.css?v=20261127" />
+<link rel="stylesheet" href="/assets/css/color-system.css?v=20261127" />
+<link rel="stylesheet" href="/assets/css/video-learning.css" />
+<link rel="stylesheet" href="/assets/css/auth.css" />
+<link rel="stylesheet" href="/assets/css/mobile.css" />
+<link rel="alternate" hreflang="en" href="https://digitransact.net/" /><link rel="alternate" hreflang="fr" href="https://digitransact.net/fr/" /><link rel="alternate" hreflang="x-default" href="https://digitransact.net/" /></head>
+<body class="home pm">
+<a class="a11y-skip" href="#main-content">Skip to main content</a>
+<a class="a11y-skip" href="#site-nav">Skip to navigation</a>
+<a class="a11y-skip" href="#site-footer">Skip to footer</a>
 
-  <main>
+<header class="hv-header">
+  <div class="wrap hv-header-in">
+    <a class="hv-brand" href="/">
+      <svg class="hv-logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path d="M24 6l16 8-16 8L8 14z" fill="url(#lgh)"/><path d="M8 22l16 8 16-8" fill="none" stroke="url(#lgh)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 30l16 8 16-8" fill="none" stroke="url(#lgh)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/></svg>
+      <span class="hv-brand-text"><strong>DigiTransact AI</strong><small>Education Centre</small></span>
+    </a>
+    <nav class="hv-nav" id="site-nav" aria-label="Primary">
+      <a href="/ai-foundations/">Start here</a>
+      <details class="hv-dd">
+        <summary>Prompt library <span aria-hidden="true">â–¾</span></summary>
+        <div class="hv-dd-panel" id="hvDdCats">
+          <a href="/prompts-index"><b>All 6,000 prompts</b></a>
+<a href="/category/coding-development/">Coding &amp; Development</a>
+<a href="/category/content-creation-writing/">Content Creation &amp; Writing</a>
+<a href="/category/analysis-research/">Analysis &amp; Research</a>
+<a href="/category/learning-education/">Learning &amp; Education</a>
+<a href="/category/strategy-planning/">Strategy &amp; Planning</a>
+<a href="/category/communication-interpersonal/">Communication &amp; Interpersonal</a>
+<a href="/category/loop-prompts/">Loop Prompts</a>
+<a href="/category/agentic-prompts/">Agentic Prompts</a>
+<a href="/category/image-creation/">Image Creation</a>
+<a href="/category/video-creation/">Video Creation</a>
+<a href="/category/music-creation/">Music Creation</a>
+<a href="/category/social-content/">Social Content</a>
+        </div>
+      </details>
+      <details class="hv-dd hv-dd-learn">
+        <summary>Learn <span aria-hidden="true">â–¾</span></summary>
+        <div class="hv-dd-panel">
+          <a href="/ai-foundations/">AI Foundations</a>
+          <a href="/ai-learning/">Learning Centre</a>
+          <a href="/academy/">Prompt Engineering Academy</a>
+          <a href="/agentic-ai/">Agentic AI Academy</a>
+          <a href="/responsible-ai/">Responsible AI</a>
+          <a href="/workflow-academy/">Workflow Builder Academy</a>
+          <a href="/paths/">Professional learning paths</a>
+          <a href="/ai-foundations/glossary/">AI glossary</a>
+<a href="/video-learning/">Video Learning Hub</a>
+          <a href="/answers/">Answer guides</a>
+        </div>
+      </details>
+      <a href="/agent-studio">Agent Studio</a>
+      <a href="/for-organisations/">For organisations</a>
+      <a href="/about">About</a>
+    </nav>
+    <a class="hv-cta pm-btn pm-btn-gold" href="/ai-foundations/">Start learning</a>
+  </div>
+</header>
 
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
+<main id="main-content" tabindex="-1">
 
-        <span class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> 3,000 curated prompts</span>
+  <!-- Hero -->
+  <section class="pm-hero" aria-labelledby="hv-title">
+    <div class="wrap pm-hero-grid">
+      <div class="pm-hero-copy">
+        <p class="pm-eyebrow">Free AI education centre</p>
+        <h1 id="hv-title">Learn AI from zero.<br /><em>Build what comes next.</em></h1>
+        <p class="pm-hero-sub">Short lessons, hands-on labs and <strong><span id="hv-count">6,000</span> ready-to-adapt prompts</strong>. Free and practical, from your first prompt to your first AI agent.</p>
 
-        <h1 id="hero-title">3,000 production-grade prompts</h1>
-
-        <p class="lede" id="hero-subtitle">Loading…</p>
-
-        <form class="search" id="global-search" role="search" onsubmit="return false;">
-          <input type="search" id="q" name="q" placeholder="Search prompts, categories, use cases…" autocomplete="off" aria-label="Search prompts" />
-          <select id="diff" aria-label="Filter by difficulty">
-            <option value="">Any difficulty</option>
-            <option>Beginner</option>
-            <option>Intermediate</option>
-            <option>Advanced</option>
+<div class="pm-routes" aria-label="Three ways to start">
+          <a class="pm-btn pm-btn-gold" href="/ai-foundations/">Start learning free</a>
+          <a class="pm-btn pm-btn-line" href="/prompts-index">Find a prompt</a>
+          <a class="pm-btn pm-btn-line" href="/for-organisations/">Train your team</a>
+        </div>
+                <form class="pm-search" id="hvSearch" role="search" action="/prompts-index" method="get">
+          <svg class="pm-search-ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="hvQ" name="q" placeholder="Search prompts, e.g. board report" autocomplete="off" aria-label="Search prompts" />
+          <select id="hvCat" name="cat" aria-label="Category">
+            <option value="__all__">All categories</option>
+<option value="Coding &amp; Development">Coding &amp; Development</option>
+<option value="Content Creation &amp; Writing">Content Creation &amp; Writing</option>
+<option value="Analysis &amp; Research">Analysis &amp; Research</option>
+<option value="Learning &amp; Education">Learning &amp; Education</option>
+<option value="Strategy &amp; Planning">Strategy &amp; Planning</option>
+<option value="Communication &amp; Interpersonal">Communication &amp; Interpersonal</option>
+<option value="Loop Prompts">Loop Prompts</option>
+<option value="Agentic Prompts">Agentic Prompts</option>
+<option value="Image Creation">Image Creation</option>
+<option value="Video Creation">Video Creation</option>
+<option value="Music Creation">Music Creation</option>
+<option value="Social Content">Social Content</option>
           </select>
-          <button type="submit" id="go">Search</button>
+          <button type="submit" class="pm-btn pm-btn-gold">Search</button>
         </form>
 
-        <div class="stat-row" id="stat-row"></div>
-
-        <div class="built-by">
-          <span>Designed and built by</span>
-          <strong><a href="https://digitransactai.com" target="_blank" rel="noopener" style="background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700">DigiTransact AI</a></strong>
-        </div>
-
+        <ul class="pm-hero-note">
+          <li>80 free lessons</li>
+          <li>18 labs and 12 paths</li>
+          <li>No account needed</li>
+        </ul>
+        <p class="pm-proof-line"><strong>Sample lesson:</strong> &ldquo;AI imitates some results of human thinking; it does not think or feel.&rdquo; <a href="/ai-foundations/lesson/ai-what-is/">Preview Lesson 1</a></p>
       </div>
-    </section>
 
-    <div class="wrap">
-
-      <img class="aurora" src="assets/brand/aurora.svg" alt="" aria-hidden="true" />
-
-      <section aria-labelledby="cat-section-title">
-        <h2 class="section-title" id="cat-section-title">Browse by category</h2>
-        <div class="cat-grid" id="cat-grid"></div>
-      </section>
-
-      <section aria-labelledby="use-section-title">
-        <h2 class="section-title" id="use-section-title">Browse by use case</h2>
-        <div class="chip-row" id="use-case-chips"></div>
-      </section>
-
-      <section aria-labelledby="diff-section-title">
-        <h2 class="section-title" id="diff-section-title">Difficulty mix</h2>
-        <div class="diff-bars" id="diff-bars"></div>
-      </section>
-
+      <div class="pm-preview" aria-label="Example prompt from the library">
+        <div class="pm-card-demo">
+          <div class="pm-demo-top">
+            <span class="pm-chip">Communication &amp; Interpersonal</span>
+            <span class="pm-chip pm-chip-gold">Beginner</span>
+          </div>
+          <p class="pm-demo-title">Agenda Design Prompt for Quarterly Business Review</p>
+          <p class="pm-demo-prompt">Write the agenda for a <span class="pm-var">[MINUTES]</span>-minute meeting on a quarterly business review: each item's purpose, owner and timeâ€¦</p>
+          <div class="pm-demo-foot">
+            <span class="pm-demo-meta">Inputs, worked example and model notes</span>
+            <a class="pm-btn pm-btn-gold pm-demo-copy" href="/p/recmmttryyg7pypk4/">Open prompt</a>
+          </div>
+        </div>
+        <div class="pm-float pm-float-a" aria-hidden="true"><b><span id="hvStatCats">12</span> categories</b>500 prompts in each</div>
+        <div class="pm-float pm-float-b" aria-hidden="true"><b>Free</b>for every learner</div>
+      </div>
     </div>
-  </main>
+  </section>
 
-  <footer class="site-footer">
+  <!-- Proof band -->
+  <section class="pm-stats" aria-label="What is inside">
     <div class="wrap">
-      <p class="credit">
-        <span>Designed and built by</span>
-        <a href="https://digitransactai.com" target="_blank" rel="noopener" class="name">DigiTransact AI</a>
-        &middot; <a href="prompts-index.html" style="color:var(--muted)">All prompts index</a>
-      </p>
-    </div>
-  </footer>
-
-  <noscript>
-    <div class="wrap" style="padding:24px 0">
-      <h2>3,000 production-grade prompts across 6 categories</h2>
-      <p>This site uses JavaScript to render and search prompts. With JavaScript disabled, you can browse the categories directly:</p>
       <ul>
-        <li><a href="category.html?cat=Coding+%26+Development">Coding &amp; Development (500 prompts)</a></li>
-        <li><a href="category.html?cat=Content+Creation+%26+Writing">Content Creation &amp; Writing (500 prompts)</a></li>
-        <li><a href="category.html?cat=Analysis+%26+Research">Analysis &amp; Research (500 prompts)</a></li>
-        <li><a href="category.html?cat=Learning+%26+Education">Learning &amp; Education (500 prompts)</a></li>
-        <li><a href="category.html?cat=Strategy+%26+Planning">Strategy &amp; Planning (500 prompts)</a></li>
-        <li><a href="category.html?cat=Communication+%26+Interpersonal">Communication &amp; Interpersonal (500 prompts)</a></li>
+        <li><b id="hvStatPrompts">6,000</b><span>prompts across 12 categories</span></li>
+        <li><b id="pmStatLessons">80</b><span>AI Foundations lessons</span></li>
+        <li><b id="pmStatLabs">18</b><span>interactive labs</span></li>
+        <li><b>12</b><span>professional learning paths</span></li>
+        <li><b id="pmStatTools">14</b><span>current AI tools tracked</span></li>
       </ul>
-      <p>See the <a href="about.html">About</a> page for more.</p>
     </div>
-  </noscript>
+  </section>
 
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/data-summary.js"></script>
-  <script src="assets/js/app.js"></script>
-  <script>renderHome();</script>
+
+  <!-- Sample lesson proof -->
+  <section class="pm-section pm-light pm-sample" aria-labelledby="pm-sample-title">
+    <div class="wrap">
+      <div class="pm-sample-grid">
+        <div>
+          <p class="pm-eyebrow">See the teaching</p>
+          <h2 id="pm-sample-title">A real first lesson, not a sales page.</h2>
+          <p>Lesson 1 of AI Foundations is free and takes about nine minutes. By the end, a learner can:</p>
+          <ul class="pm-sample-list">
+            <li>Explain in their own words what artificial intelligence means.</li>
+            <li>Give three everyday examples of AI and one example of a script that only looks like AI.</li>
+            <li>Name one thing a person can do that an AI system cannot.</li>
+          </ul>
+          <p class="pm-row-actions"><a class="pm-btn pm-btn-line" href="/ai-foundations/lesson/ai-what-is/">Preview Lesson 1</a><a class="pm-btn pm-btn-line" href="/for-organisations/">See cohort training</a></p>
+        </div>
+        <blockquote class="pm-sample-quote">
+          <p>&ldquo;AI imitates some results of human thinking; it does not think or feel.&rdquo;</p>
+          <cite>AI Foundations, Lesson 1</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Describe your task -->
+  <section class="discovery-panel" data-discovery="home" aria-labelledby="discovery-home-title">
+    <div class="wrap pm-discover">
+      <div class="pm-reveal">
+        <p class="pm-eyebrow">Not sure where to start?</p>
+        <h2 id="discovery-home-title">Describe your task. We'll find your route.</h2>
+        <p>Tell us the work in your own words. We rank the best prompts, lessons and learning path for it, and we understand British, American and regional terms.</p>
+      </div>
+      <div class="pm-reveal">
+        <form data-discovery-form="" role="search">
+          <label for="discovery-home-input">What do you need to do?</label>
+          <div class="discovery-row">
+            <input id="discovery-home-input" data-discovery-input="" type="search" autocomplete="off" placeholder="e.g. Write a donor report from our project notes" />
+            <button type="submit" class="pt-btn pt-primary">Find my route</button>
+          </div>
+        </form>
+        <ul class="pm-examples" aria-label="Example tasks">
+<li><button type="button" data-example="Write a donor report from our project notes">Write a donor report from our project notes</button></li>
+<li><button type="button" data-example="Draft a lesson plan for Form 2 science">Draft a lesson plan for Form 2 science</button></li>
+<li><button type="button" data-example="Summarise a 40-page policy document">Summarise a 40-page policy document</button></li>
+<li><button type="button" data-example="Plan social posts for a product launch">Plan social posts for a product launch</button></li>
+        </ul>
+        <p data-discovery-status="" class="discovery-status" role="status" aria-live="polite"></p>
+        <div data-discovery-results="" hidden=""></div>
+        <p class="discovery-link"><a href="/answers/learn-ai/">Learn AI: your questions answered</a></p>
+        <p class="discovery-link"><a href="/weekly-challenge/">Try this week's practical challenge â†’</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning paths -->
+  <section class="pm-section pm-light" data-paths-block="" aria-labelledby="hv-paths-title">
+    <div class="wrap">
+      <div class="pm-head pm-reveal">
+        <div>
+          <p class="pm-eyebrow">Professional learning paths</p>
+          <h2 id="hv-paths-title">A guided route for your profession.</h2>
+        </div>
+        <p class="pm-lede">Twelve paths from zero to a capstone project, built from our lessons and prompts. Each takes about four hours, free and country-neutral.</p>
+      </div>
+      <div class="pm-paths pm-reveal">
+<a class="pm-path" href="/paths/lawyers-legal-teams/"><strong>Lawyers and legal teams</strong><span>Lawyers, paralegals, contracts teams and in-house counsel</span><small>7 steps Â· 255 min</small></a>
+<a class="pm-path" href="/paths/teachers/"><strong>Teachers</strong><span>School teachers, lecturers, tutors and curriculum leads</span><small>7 steps Â· 245 min</small></a>
+<a class="pm-path" href="/paths/public-servants/"><strong>Public servants</strong><span>Civil servants, policy officers, programme staff and public-sector teams</span><small>7 steps Â· 250 min</small></a>
+<a class="pm-path" href="/paths/small-business-owners/"><strong>Small business owners</strong><span>Owners and small teams in retail, services, food, trades and online businesses</span><small>7 steps Â· 230 min</small></a>
+<a class="pm-path" href="/paths/accountants-finance-teams/"><strong>Accountants and finance teams</strong><span>Accountants, bookkeepers, finance officers and finance teams</span><small>7 steps Â· 255 min</small></a>
+<a class="pm-path" href="/paths/ngos-development/"><strong>NGOs and development teams</strong><span>NGO programme staff, M&amp;E officers and development professionals</span><small>7 steps Â· 245 min</small></a>
+<a class="pm-path" href="/paths/students-researchers/"><strong>Students and researchers</strong><span>University students, postgraduate researchers and independent researchers</span><small>7 steps Â· 245 min</small></a>
+<a class="pm-path" href="/paths/hr-people-managers/"><strong>HR and people managers</strong><span>HR officers, recruiters and people managers</span><small>7 steps Â· 230 min</small></a>
+<a class="pm-path" href="/paths/marketers-social-media/"><strong>Marketers and social media managers</strong><span>Marketers, content leads and social media managers</span><small>7 steps Â· 230 min</small></a>
+<a class="pm-path" href="/paths/software-developers/"><strong>Software developers</strong><span>Software engineers, technical leads and development teams</span><small>7 steps Â· 240 min</small></a>
+<a class="pm-path" href="/paths/healthcare-administrators/"><strong>Healthcare administrators</strong><span>Clinic and hospital administrators, health programme staff and medical-office teams</span><small>7 steps Â· 240 min</small></a>
+<a class="pm-path" href="/paths/agentic-workflow-builders/"><strong>Agentic workflow builders</strong><span>Operations leads, automation builders and developers designing AI agents</span><small>7 steps · 205 min</small></a>
+      </div>
+      <div class="pm-row-actions">
+        <a class="pm-btn pm-btn-line" href="/paths/">See all 12 paths</a>
+        <a class="pm-btn pm-btn-line" href="/whatsapp-course/">Explore the 7-day AI at Work course</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Regional AI education -->
+  <section class="pm-section pm-dark" aria-labelledby="hv-regional-title">
+    <div class="wrap">
+      <div class="pm-head pm-reveal">
+        <div>
+          <p class="pm-eyebrow">AI education in Ghana and Africa</p>
+          <h2 id="hv-regional-title">Free AI training for African learners.</h2>
+        </div>
+        <p class="pm-lede">Start with the regional guide for Ghana or the continental guide for Africa, then choose a course, path or practical task.</p>
+      </div>
+      <div class="pm-paths pm-reveal">
+        <a class="pm-path" href="/ai-education/ghana/"><strong>AI education and training in Ghana</strong><span>BECE and WASSCE teaching, cedi examples, mobile money, SMEs, public service and Ghanaian prompts.</span><small>Ghana guide</small></a>
+        <a class="pm-path" href="/ai-education/africa/"><strong>AI education and training in Africa</strong><span>Mobile-first learning, local examples, professional paths, trainers and events across Africa.</span><small>Africa guide</small></a>
+        <a class="pm-path" href="/ai-education/"><strong>Free AI school overview</strong><span>What the 80-lesson course, 6,000 prompts, labs, tasks and credentials cover.</span><small>Start here</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured prompts -->
+  <section class="pm-section pm-dark" aria-labelledby="hv-feature-title">
+    <div class="wrap">
+      <div class="pm-head pm-reveal">
+        <div>
+          <p class="pm-eyebrow">From the library</p>
+          <h2 id="hv-feature-title">Prompts that do real work.</h2>
+        </div>
+        <p class="pm-lede">Each prompt has its own page with inputs, a worked example and model notes. Treat it as a starting point and adapt it to your context.</p>
+      </div>
+      <div class="pm-prompts" id="hvFeatured">
+<a class="pm-prompt" href="/p/recsakwiba6fg0ari/"><span class="pm-prompt-meta"><span class="pm-chip">Coding &amp; Development</span><span class="pm-chip pm-chip-gold">Advanced</span></span><h3>Security Review Prompt for Python/Django Service</h3><p>You are a staff security engineer. Review this change in a Python/Django service for OWASP Top 10 risks: injection,â€¦</p><span class="pm-way-go">Open prompt</span></a>
+<a class="pm-prompt" href="/p/recxhvruxc7ydy4hi/"><span class="pm-prompt-meta"><span class="pm-chip">Content Creation &amp; Writing</span><span class="pm-chip pm-chip-gold">Intermediate</span></span><h3>Long-form Article Prompt for B2B SaaS</h3><p>Write a 1,200-word article for a B2B SaaS blog about [TOPIC]. Open with a concrete scenario, make one argument perâ€¦</p><span class="pm-way-go">Open prompt</span></a>
+<a class="pm-prompt" href="/p/reccqje7hmpsktjvr/"><span class="pm-prompt-meta"><span class="pm-chip">Strategy &amp; Planning</span><span class="pm-chip pm-chip-gold">Advanced</span></span><h3>Business Plan Prompt for Solo Consulting Practice</h3><p>Write the business plan for a solo consulting practice: the problem, the customer, the offer, the go-to-market, theâ€¦</p><span class="pm-way-go">Open prompt</span></a>
+<a class="pm-prompt" href="/p/recpvv1hgeucvpggj/"><span class="pm-prompt-meta"><span class="pm-chip">Learning &amp; Education</span><span class="pm-chip pm-chip-gold">Intermediate</span></span><h3>Lesson Plan Prompt for Beginner Coding Bootcamp</h3><p>Build the lesson plan for the first session of a beginner coding bootcamp: hook, concept, guided practice,â€¦</p><span class="pm-way-go">Open prompt</span></a>
+<a class="pm-prompt" href="/p/recfrnnn216soqbwgea/"><span class="pm-prompt-meta"><span class="pm-chip">Agentic Prompts</span><span class="pm-chip pm-chip-gold">Advanced</span></span><h3>Goal Decomposition Prompt for Data-cleanup Request</h3><p>Break [GOAL] into an agent plan for a data-cleanup request: ordered steps, dependencies, the artefact each stepâ€¦</p><span class="pm-way-go">Open prompt</span></a>
+<a class="pm-prompt" href="/p/recdsrkzx8znjozkpt9/"><span class="pm-prompt-meta"><span class="pm-chip">Social Content</span><span class="pm-chip pm-chip-gold">Intermediate</span></span><h3>Story Post Prompt for Product Launch</h3><p>Write a LinkedIn post about a product launch: a concrete first line, one story, one lesson, and a question thatâ€¦</p><span class="pm-way-go">Open prompt</span></a>
+      </div>
+      <div class="pm-row-actions">
+        <a class="pm-btn pm-btn-gold" href="/prompts-index">Browse all 6,000 prompts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="pm-section pm-light" aria-labelledby="hv-cats-title">
+    <div class="wrap">
+      <div class="pm-head pm-reveal">
+        <div>
+          <p class="pm-eyebrow">Browse by category</p>
+          <h2 id="hv-cats-title"><span id="hvCatsCount">12</span> categories. One for every kind of work.</h2>
+        </div>
+        <p class="pm-lede">From code reviews to song concepts. Pick a category, or filter by use case and level below.</p>
+      </div>
+      <div class="pm-cats pm-reveal" id="hvCats">
+<a class="pm-cat" href="/category/coding-development/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pm-cat-txt"><b>Coding &amp; Development</b><span>Software, web, apps and APIs</span><span class="pm-cat-count" data-cat-count="Coding &amp; Development">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/content-creation-writing/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19l1.2-4.2L16.4 4.6a2 2 0 0 1 2.8 2.8L9 17.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14.8 6.2l3 3" stroke="currentColor" stroke-width="2"/></svg></span><span class="pm-cat-txt"><b>Content Creation &amp; Writing</b><span>Blogs, articles, marketing and copy</span><span class="pm-cat-count" data-cat-count="Content Creation &amp; Writing">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/analysis-research/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19V9M11 19V5M17 19v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><span class="pm-cat-txt"><b>Analysis &amp; Research</b><span>Data, insights and evidence-based reports</span><span class="pm-cat-count" data-cat-count="Analysis &amp; Research">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/learning-education/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5l9 4-9 4-9-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 11.5V16c0 1.6 2.2 3 5 3s5-1.4 5-3v-4.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span class="pm-cat-txt"><b>Learning &amp; Education</b><span>Teaching, training and study support</span><span class="pm-cat-count" data-cat-count="Learning &amp; Education">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/strategy-planning/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></span><span class="pm-cat-txt"><b>Strategy &amp; Planning</b><span>Business, projects and decisions</span><span class="pm-cat-count" data-cat-count="Strategy &amp; Planning">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/communication-interpersonal/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.5" cy="10.5" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5M14.5 19c0-2 1.4-3.6 3.3-3.9 2 .3 3.2 1.9 3.2 3.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="pm-cat-txt"><b>Communication &amp; Interpersonal</b><span>Email, meetings and leadership</span><span class="pm-cat-count" data-cat-count="Communication &amp; Interpersonal">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/loop-prompts/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 12-4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M19 12a7 7 0 0 1-12 4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M17 4v4h-4M7 20v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="pm-cat-txt"><b>Loop Prompts</b><span>Multi-step, iterative workflows</span><span class="pm-cat-count" data-cat-count="Loop Prompts">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/agentic-prompts/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 5v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9.5" cy="13" r="1.3" fill="currentColor"/><circle cx="14.5" cy="13" r="1.3" fill="currentColor"/><path d="M9.5 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="pm-cat-txt"><b>Agentic Prompts</b><span>Agents, automation and tool use</span><span class="pm-cat-count" data-cat-count="Agentic Prompts">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/image-creation/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="10" r="1.6" fill="currentColor"/><path d="M4.8 17l4.4-4.4 3.4 3.4 2.6-2.6 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pm-cat-txt"><b>Image Creation</b><span>Photoreal scenes, product shots, brand marks</span><span class="pm-cat-count" data-cat-count="Image Creation">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/video-creation/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.6 9l4.6 3-4.6 3z" fill="currentColor"/></svg></span><span class="pm-cat-txt"><b>Video Creation</b><span>Short-form, explainers and motion</span><span class="pm-cat-count" data-cat-count="Video Creation">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/music-creation/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V7l8-2v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.8" cy="18" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="14.8" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span class="pm-cat-txt"><b>Music Creation</b><span>Songwriting, composition, sonic branding</span><span class="pm-cat-count" data-cat-count="Music Creation">500 prompts</span></span></a>
+<a class="pm-cat" href="/category/social-content/"><span class="pm-cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h11a2.5 2.5 0 0 1 2.5 2.5V13A2.5 2.5 0 0 1 15 15.5H9l-5 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M18 9h1.5A2.5 2.5 0 0 1 22 11.5V16l-2.6-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="pm-cat-txt"><b>Social Content</b><span>LinkedIn, Facebook, TikTok, Instagram, X</span><span class="pm-cat-count" data-cat-count="Social Content">500 prompts</span></span></a>
+      </div>
+
+      <form class="pm-filter" id="hvFilter" action="/prompts-index" method="get">
+        <div>
+          <h3>Filter by use case</h3>
+          <p>Type a task to see matching use cases.</p>
+        </div>
+        <label>Use case
+          <input id="hvUseCase" name="q" list="hvUseCaseList" placeholder="e.g. meeting agenda" autocomplete="off" />
+          <datalist id="hvUseCaseList"></datalist>
+        </label>
+        <label>Level
+          <select id="hvDiff" name="diff">
+            <option value="">All levels</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+        </label>
+        <button type="submit" class="pm-btn pm-btn-gold">Show prompts</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- AI tools tracker -->
+  <section class="pm-section pm-dark-2" aria-labelledby="hv-tools-title">
+    <div class="wrap">
+      <div class="pm-head pm-reveal">
+        <div>
+          <p class="pm-eyebrow">AI tools tracker</p>
+          <h2 id="hv-tools-title">Current AI models, checked at the source.</h2>
+        </div>
+        <p class="pm-lede">Last checked <time datetime="2026-11-26">26 November 2026</time>. Every entry links to the vendor's own page, because model names change quickly.</p>
+      </div>
+      <div class="pm-tools pm-reveal">
+<a class="pm-tool pm-tool-own" href="https://africangpt.org/" target="_blank" rel="noopener"><strong>AfricanGPT</strong><span>Built for 34+ African languages</span><small>DigiTransact AI source â†—</small></a>
+<a class="pm-tool" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener"><strong>ChatGPT</strong><span>GPT-6.2 (GPT-6.2 Sol in Chat; Astra and Sol in Work/Codex preview)</span><small>OpenAI source â†—</small></a>
+<a class="pm-tool" href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener"><strong>Claude</strong><span>Claude Fable 5.2 and Mythos 5.2</span><small>Anthropic source â†—</small></a>
+<a class="pm-tool" href="https://ai.google.dev/gemini-api/docs/models/gemini-4-argon" target="_blank" rel="noopener"><strong>Gemini</strong><span>Gemini 4 Argon</span><small>Google DeepMind source â†—</small></a>
+<a class="pm-tool" href="https://docs.x.ai/developers/models" target="_blank" rel="noopener"><strong>Grok</strong><span>Grok 4.7</span><small>xAI source â†—</small></a>
+<a class="pm-tool" href="https://mistral.ai/news/mistral-large-4/" target="_blank" rel="noopener"><strong>Mistral</strong><span>Mistral Large 4 (Le Chonk); Medium 3.5; Small 4</span><small>Mistral AI source â†—</small></a>
+<a class="pm-tool" href="https://api-docs.deepseek.com/news/news260910/" target="_blank" rel="noopener"><strong>DeepSeek</strong><span>DeepSeek V4.1-Flash (V4.1-Flash-1017)</span><small>DeepSeek source â†—</small></a>
+<a class="pm-tool" href="https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max" target="_blank" rel="noopener"><strong>Qwen</strong><span>Qwen4-Max</span><small>Alibaba source â†—</small></a>
+<a class="pm-tool" href="https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart" target="_blank" rel="noopener"><strong>Kimi</strong><span>Kimi K3.1 Pro</span><small>Moonshot AI source â†—</small></a>
+<a class="pm-tool" href="https://developer.meta.com/ai/llama-downloads/" target="_blank" rel="noopener"><strong>Meta Llama</strong><span>Llama 4 Maverick and Scout</span><small>Meta source â†—</small></a>
+<a class="pm-tool" href="https://docs.cohere.com/docs/command-a-plus" target="_blank" rel="noopener"><strong>Cohere</strong><span>Command A+</span><small>Cohere source â†—</small></a>
+<a class="pm-tool" href="https://aws.amazon.com/nova/models/" target="_blank" rel="noopener"><strong>Amazon Nova</strong><span>Nova 2 Lite; Nova 2 Pro (preview); Nova 2 Sonic</span><small>Amazon source â†—</small></a>
+<a class="pm-tool" href="https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview" target="_blank" rel="noopener"><strong>Perplexity</strong><span>No versioned model name published</span><small>Perplexity AI source â†—</small></a>
+<a class="pm-tool" href="https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image" target="_blank" rel="noopener"><strong>Microsoft Copilot</strong><span>MAI-Image-2.6 (GA) and MAI-Image-2.7 (preview)</span><small>Microsoft source â†—</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ways in -->
+  <section class="pm-section pm-light" aria-labelledby="pm-ways-title">
+    <div class="wrap">
+      <div class="pm-head pm-reveal">
+        <div>
+          <p class="pm-eyebrow">Detailed catalogue</p>
+          <h2 id="pm-ways-title">Explore the full platform.</h2>
+        </div>
+        <p class="pm-lede">Already know what you need? This is the detailed catalogue of courses, simulators, academies and tools. New visitors can use the three routes above.</p>
+      </div>
+      <div class="pm-ways">
+        <a class="pm-way pm-way-lg pm-reveal" href="/ai-foundations/">
+          <span class="pm-way-num">01 Â· Start here</span>
+          <h3>AI Foundations</h3>
+          <p>80 short lessons across four levels, 18 interactive labs, a 150-term glossary and a no-code model studio. No technical background needed.</p>
+          <ul class="pm-levels" aria-label="Four levels">
+            <li>Level 1</li><li>Level 2</li><li>Level 3</li><li>Level 4</li>
+          </ul>
+          <span class="pm-way-go">Begin lesson one</span>
+        </a>
+        <a class="pm-way pm-way-md pm-reveal" href="/prompts-index">
+          <span class="pm-way-num">02</span>
+          <h3>Prompt Library</h3>
+          <p>6,000 task-specific prompts in 12 categories. Copy one, adapt it, keep what works.</p>
+          <span class="pm-way-go">Browse prompts</span>
+        </a>
+        <a class="pm-way pm-way-md pm-reveal" href="/ai-learning/">
+          <span class="pm-way-num">03</span>
+          <h3>Learning Centre</h3>
+          <p>36 lessons for ChatGPT, Gemini and Claude, plus simulators and challenges.</p>
+          <span class="pm-way-go">Open the Learning Centre</span>
+        </a>
+        <a class="pm-way pm-way-half pm-reveal" href="/agent-studio">
+          <span class="pm-way-num">04</span>
+          <h3>Agent Studio</h3>
+          <p>Design an agent, test its permissions, then export it for OpenClaw, Hermes, Python, TypeScript or LangGraph.</p>
+          <span class="pm-way-go">Build an agent</span>
+        </a>
+        <a class="pm-way pm-way-half pm-reveal" href="/responsible-ai/">
+          <span class="pm-way-num">06 Â· Required</span>
+          <h3>Responsible AI</h3>
+          <p>Use AI with care. Pass the compulsory Responsible AI Use track, then explore ethics and governance.</p>
+          <span class="pm-way-go">Start the required track</span>
+        </a>
+        <a class="pm-way pm-way-half pm-reveal" href="/agentic-ai/">
+          <span class="pm-way-num">05 Â· Next step</span>
+          <h3>Agentic AI Academy</h3>
+          <p>Go past prompting and learn to design agentic workflows, step by step.</p><p class="pm-small">24 platforms Â· 118 lessons Â· 54 blueprints</p>
+          <span class="pm-way-go">Explore the academy</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="pm-section pm-light" aria-labelledby="pm-close-title">
+    <div class="wrap">
+      <div class="pm-close-card pm-reveal">
+        <div>
+          <p class="pm-eyebrow">Ready when you are</p>
+          <h2 id="pm-close-title">Start your first AI lesson <em>today.</em></h2>
+          <div class="pm-row-actions">
+            <a class="pm-btn pm-btn-gold" href="/ai-foundations/">Start AI Foundations</a>
+          </div>
+        </div>
+        <ul class="pm-close-list">
+          <li><a href="/for-organisations/"><span>Training a team?<small>Cohort training for organisations</small></span></a></li>
+          <li><a href="/whatsapp-course/"><span>Learn on your phone<small>A free 7-day AI at Work course</small></span></a></li>
+          <li><a href="/my-prompts/"><span>My Prompts<small>Save and reuse your favourites</small></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pm-footer" id="site-footer">
+  <div class="wrap">
+    <div class="pm-footer-grid">
+      <div class="pm-footer-brand">
+        <a class="hv-brand" href="/">
+          <svg class="hv-logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path d="M24 6l16 8-16 8L8 14z" fill="url(#lgf)"/><path d="M8 22l16 8 16-8" fill="none" stroke="url(#lgf)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 30l16 8 16-8" fill="none" stroke="url(#lgf)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/></svg>
+          <span class="hv-brand-text"><strong>DigiTransact AI</strong><small>Education Centre</small></span>
+        </a>
+        <p>Free lessons, prompts, AI tools and Agent Studio. Learn AI from zero and build what comes next.</p>
+      </div>
+      <nav aria-label="Learn">
+        <h3>Learn</h3>
+        <ul>
+          <li><a href="/ai-foundations/">AI Foundations</a></li>
+          <li><a href="/ai-learning/">Learning Centre</a></li>
+          <li><a href="/academy/">Prompt Engineering Academy</a></li>
+          <li><a href="/agentic-ai/">Agentic AI Academy</a></li>
+          <li><a href="/paths/">Learning paths</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Library">
+        <h3>Library</h3>
+        <ul>
+          <li><a href="/prompts-index">All prompts</a></li>
+          <li><a href="/my-prompts/">My Prompts</a></li>
+          <li><a href="/agent-studio">Agent Studio</a></li>
+          <li><a href="/ai-foundations/glossary/">Glossary</a></li>
+          <li><a href="/answers/">Answer guides</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Company">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/for-organisations/">For organisations</a></li>
+          <li><a href="/accessibility">Accessibility</a></li>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="pm-footer-base">
+      <span>Powered by <a href="https://digitransactai.com" target="_blank" rel="noopener">DigiTransact AI</a> Â· <a href="/sitemap.xml">Sitemap</a></span>
+      <p class="site-last-updated" style="margin: 0">Last updated: <time datetime="2026-11-28">28 November 2026</time></p>
+    </div>
+  </div>
+<p class="site-contact-line">Official contact: <a href="mailto:im@digitransact.net">im@digitransact.net</a> Â· <a href="mailto:dm@digitransact.net">dm@digitransact.net</a> Â· <a href="tel:+233551877212">+233 551 877 212</a> Â· <a href="tel:+447756555637">+44 775 6555 637</a> Â· <a href="https://digitransactai.com/contact" target="_blank" rel="noopener">Contact page</a></p>
+</footer>
+
+<noscript>
+  <div class="wrap" style="padding: 24px 0;color: var(--color-primary)">
+    <h2>6,000 prompts, 80 AI Foundations lessons and 14 current AI tools, free</h2>
+    <p>Every prompt also has a plain HTML page. Start from the <a href="/prompts-index">prompt index</a> or the <a href="/category/">category index</a>.</p>
+  </div>
+</noscript>
+
+<script src="/assets/js/data-summary.js?v=20261124b"></script>
+<script src="/assets/js/home.js?v=20261127"></script>
+<script src="/assets/js/nav.js?v=20261125" defer></script>
+<script src="/assets/js/accessibility.js" defer></script>
+<script src="/assets/js/pwa.js" defer></script>
+<script src="/assets/js/data-loader.js"></script>
+<script src="/assets/js/discovery-config.js"></script>
+<script src="/assets/js/discovery.js"></script>
+<script src="/assets/js/video-learning.js" defer></script>
+<script src="/assets/js/video-tutorials.js" defer></script>
+<script src="/assets/js/auth-ui.js" defer></script>
 </body>
 </html>
+
