@@ -12,6 +12,7 @@ import data_prompts9
 import data_prompts10
 import data_prompts11
 import data_prompts12
+import data_prompts13
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "prompts"
@@ -81,7 +82,7 @@ P = [
     ("Deployment security review", "Engineering", "Review this deployment plan for prompt injection, data leakage, tool permissions and logging gaps: {PLAN}", "PLAN"),
 ]
 
-P = P + data_prompts2.P2 + data_prompts3.P3 + data_prompts4.P4 + data_prompts5.P5 + data_prompts6.P6 + data_prompts7.P7 + data_prompts8.P8 + data_prompts9.P9 + data_prompts10.P10 + data_prompts11.P11 + data_prompts12.P12
+P = P + data_prompts2.P2 + data_prompts3.P3 + data_prompts4.P4 + data_prompts5.P5 + data_prompts6.P6 + data_prompts7.P7 + data_prompts8.P8 + data_prompts9.P9 + data_prompts10.P10 + data_prompts11.P11 + data_prompts12.P12 + data_prompts13.P13
 
 CATS = []
 for _, c, _, _ in P:
@@ -100,8 +101,8 @@ def hub():
 <button type="button" class="cy-btn" data-copy="{esc(prompt)}">Copy prompt</button></li>""")
     body = f"""
 <section class="cy-section">
-{strip([("layers", f"{len(P)} prompts", "Batch 1 of the 600-prompt expansion"), ("search", "Search and filter", "By category, in the page"),
-        ("check-circle", "Copy ready", "Curly brackets mark what you replace"), ("refresh", "More batches to follow", "Written, not padded")])}
+{strip([("layers", f"{len(P)} prompts", "The full library, written not padded"), ("search", "Search and filter", "By category, in the page"),
+        ("check-circle", "Copy ready", "Curly brackets mark what you replace"), ("refresh", "Checked by script", "No duplicate titles or prompts")])}
 <p class="cy-lede">Original prompts for the new academies. Replace anything in curly brackets with your own facts, and check the output before using it.</p>
 <div class="edu-actions">
   <label class="cy-small" for="pr-search">Search</label>
@@ -111,7 +112,7 @@ def hub():
 <p class="cy-small" data-count>{len(P)} prompts shown.</p>
 <ul class="cy-grid" data-list>{''.join(items)}</ul>
 </section>"""
-    return page("Prompt library: batch one | DigiTransact AI",
+    return page(f"Prompt library: {len(P)} prompts | DigiTransact AI",
                 f"{len(P)} original prompts for local AI, visual, audio, agribusiness, banking, supply chain, journalism, executive and engineering work.",
                 "/prompts/", body, kicker="Prompt library", h1="Prompts you can <em>use today</em>",
                 lede=f"{len(P)} prompts across the new academies, each with variables you replace.",
