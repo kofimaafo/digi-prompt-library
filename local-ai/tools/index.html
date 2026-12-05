@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local AI tools: hardware, cost and deployment | DigiTransact AI</title>
+<meta name="description" content="Check whether a model fits your hardware, compare local and hosted costs in five currencies, and generate deployment commands for Ollama, Docker, Open WebUI, llama.cpp and vLLM.">
+<link rel="canonical" href="https://digitransact.net/local-ai/tools/">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DigiTransact AI Education Centre">
+<meta property="og:title" content="Local AI tools: hardware, cost and deployment | DigiTransact AI">
+<meta property="og:description" content="Check whether a model fits your hardware, compare local and hosted costs in five currencies, and generate deployment commands for Ollama, Docker, Open WebUI, llama.cpp and vLLM.">
+<meta property="og:url" content="https://digitransact.net/local-ai/tools/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/vibe-coding/academy.css">
+<link rel="stylesheet" href="/ai-cybersecurity/cyber.css">
+<link rel="stylesheet" href="/education/edu.css">
+<script defer src="/ai-cybersecurity/cyber.js"></script>
+<script defer src="/local-ai/tools.js"></script>
+
+</head>
+<body>
+<a class="vc-skip" href="#main">Skip to main content</a>
+<header class="vc-bar cy-bar">
+  <a href="/">DigiTransact AI Learning Centre</a>
+  <nav aria-label="Education Centre"><a href="/local-ai/" aria-current="page">Local AI</a><a href="/country-packs/">Country packs</a><a href="/micro-courses/">Micro-courses</a><a href="/answers/learn-ai/">Answers</a><a href="/ai-cybersecurity/">Cyber academy</a></nav>
+  <button type="button" class="cy-toggle" data-theme-toggle aria-label="Colour mode: switch theme"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span>Colour mode</span></button>
+</header>
+<main id="main" class="cy-wrap">
+<section class="cy-hero"><p class="cy-kicker">Local AI academy</p><h1>Three tools before you buy a GPU</h1>
+<p class="cy-deck">Hardware fit, total cost of ownership and a working configuration, calculated in the page.</p></section>
+
+<section class="cy-section">
+<p class="cy-lede">Three tools, all running in this page. Nothing is uploaded and no key is needed. Every estimate is clearly labelled and every assumption can be edited.</p>
+
+<div class="tool" id="hardware">
+<p class="cy-kicker">Tool one</p><h3>Hardware compatibility checker</h3>
+<p>Choose a model size and quantisation, then enter the memory you have. The estimate uses the standard rule of thumb: bytes per parameter for the quantisation, plus 25 per cent for context and runtime overhead.</p>
+<form class="tool-form" data-hw-form>
+  <div class="tool-field"><label for="hw-ram">System RAM (GB)</label>
+    <select id="hw-ram" name="ram"><option value="4">4</option><option value="8">8</option><option value="16" selected>16</option><option value="32">32</option><option value="64">64</option><option value="128">128</option></select></div>
+  <div class="tool-field"><label for="hw-vram">GPU memory (GB, 0 for integrated)</label>
+    <select id="hw-vram" name="vram"><option value="0">0</option><option value="4">4</option><option value="6">6</option><option value="8" selected>8</option><option value="12">12</option><option value="16">16</option><option value="24">24</option><option value="48">48</option><option value="80">80</option></select></div>
+  <div class="tool-field"><label for="hw-size">Model size</label>
+    <select id="hw-size" name="size"><option value="3">3B</option><option value="7">7B</option><option value="8">8B</option><option value="14">14B</option><option value="32">32B</option><option value="70">70B</option><option value="120">120B</option></select></div>
+  <div class="tool-field"><label for="hw-quant">Quantisation</label>
+    <select id="hw-quant" name="quant"><option value="0.55">4-bit (Q4)</option><option value="0.7" selected>5-bit (Q5)</option><option value="1.1">8-bit (Q8)</option></select></div>
+  <div class="tool-field"><label for="hw-work">Workload</label>
+    <select id="hw-work" name="work"><option value="chat">Live chat</option><option value="docs">Long documents</option><option value="code">Coding assistant</option><option value="batch">Batch overnight</option></select></div>
+</form>
+<div class="tool-out" data-hw-out aria-live="polite"><p class="cy-small">Change a value to see the estimate.</p></div>
+</div>
+
+<div class="tool" id="cost">
+<p class="cy-kicker">Tool two</p><h3>Local AI cost calculator</h3>
+<p>Compare a hosted API bill with the running cost of your own server. Defaults are example values, not live prices. Edit the exchange rate and tariff to match your own bill.</p>
+<form class="tool-form" data-cost-form>
+  <div class="tool-field"><label for="c-tokens">Tokens per month (millions)</label><input id="c-tokens" name="tokens" type="number" min="0.1" step="0.1" value="20"></div>
+  <div class="tool-field"><label for="c-price">Hosted price per million tokens (USD)</label><input id="c-price" name="price" type="number" min="0" step="0.05" value="0.60"></div>
+  <div class="tool-field"><label for="c-hw">Hardware cost (USD)</label><input id="c-hw" name="hw" type="number" min="0" step="100" value="2500"></div>
+  <div class="tool-field"><label for="c-watts">Server draw (watts)</label><input id="c-watts" name="watts" type="number" min="10" step="10" value="250"></div>
+  <div class="tool-field"><label for="c-hours">Hours per day</label><input id="c-hours" name="hours" type="number" min="0" max="24" step="1" value="8"></div>
+  <div class="tool-field"><label for="c-days">Days per month</label><input id="c-days" name="days" type="number" min="1" max="31" step="1" value="26"></div>
+  <div class="tool-field"><label for="c-tariff">Electricity tariff per kWh (local currency)</label><input id="c-tariff" name="tariff" type="number" min="0" step="0.1" value="1.60"></div>
+  <div class="tool-field"><label for="c-currency">Currency</label>
+    <select id="c-currency" name="currency"><option value="GHS" selected>Ghana cedi</option><option value="NGN">Nigerian naira</option><option value="KES">Kenyan shilling</option><option value="GBP">Pound sterling</option><option value="USD">US dollar</option></select></div>
+  <div class="tool-field"><label for="c-fx">Local units per US dollar</label><input id="c-fx" name="fx" type="number" min="0.1" step="0.01" value="12.5"></div>
+  <div class="tool-field"><label for="c-years">Years before replacement</label><input id="c-years" name="years" type="number" min="1" max="10" step="1" value="3"></div>
+  <div class="tool-field"><label for="c-maint">Annual maintenance (per cent of hardware)</label><input id="c-maint" name="maint" type="number" min="0" max="50" step="1" value="5"></div>
+</form>
+<div class="tool-out" data-cost-out aria-live="polite"><p class="cy-small">Change a value to see the comparison.</p></div>
+</div>
+
+<div class="tool" id="config">
+<p class="cy-kicker">Tool three</p><h3>Deployment configuration generator</h3>
+<p>Produces a starting configuration. Commands follow the official documentation for Ollama, Open WebUI, llama.cpp and vLLM. Check the version you install before copying.</p>
+<form class="tool-form" data-cfg-form>
+  <div class="tool-field"><label for="k-os">Operating system</label>
+    <select id="k-os" name="os"><option value="windows">Windows</option><option value="macos">macOS</option><option value="linux" selected>Linux</option></select></div>
+  <div class="tool-field"><label for="k-runtime">Runtime</label>
+    <select id="k-runtime" name="runtime"><option value="ollama" selected>Ollama</option><option value="docker-ollama">Ollama in Docker</option><option value="openwebui">Open WebUI</option><option value="llamacpp">llama.cpp</option><option value="vllm">vLLM</option><option value="lmstudio">LM Studio (desktop)</option></select></div>
+  <div class="tool-field"><label for="k-model">Model tag</label><input id="k-model" name="model" value="llama3.2" spellcheck="false"></div>
+  <div class="tool-field"><label for="k-port">Port</label><input id="k-port" name="port" type="number" min="1024" max="65535" value="11434"></div>
+</form>
+<div class="tool-out" data-cfg-out aria-live="polite"><p class="cy-small">Choose a runtime to see instructions.</p></div>
+</div>
+<div class="cy-callout cy-callout-note"><strong>Before you open a port</strong><p>Bind services to 127.0.0.1 while testing. Put authentication and TLS in front of anything staff can reach. Disable telemetry you do not need, and keep model files on a backed-up volume.</p></div>
+</section>
+</main>
+<footer class="cy-foot">
+  <p><strong>Local AI tools: hardware, cost and deployment</strong> · DigiTransact AI Education Centre</p>
+  <p>Free to read, no registration. Progress is stored in your browser only. Last reviewed 5 December 2026. <a href="/privacy">Privacy</a> · <a href="/">Learning Centre</a></p>
+</footer>
+</body>
+</html>
