@@ -125,9 +125,10 @@
 }
 
 /* Prompt library */
+.cy-grid > li.pr-prompt{display:block;white-space:normal}
 .pr-prompt{min-width:0;overflow-wrap:anywhere}
 .pr-prompt h3,.pr-var,.pr-cat{overflow-wrap:anywhere}
-.pr-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0;font-size:.9rem}
+.pr-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0;font-size:.9rem;max-width:100%}
 
 @media (max-width:40rem){
   #pr-search{max-width:100%!important;width:100%}
