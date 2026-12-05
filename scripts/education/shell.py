@@ -56,6 +56,7 @@ ICONS = {
 }
 
 NAV = [
+    ("Prompt library", "/prompts/"),
     ("Local AI", "/local-ai/"),
     ("Country packs", "/country-packs/"),
     ("Micro-courses", "/micro-courses/"),

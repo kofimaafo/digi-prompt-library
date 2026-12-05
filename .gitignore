@@ -15,3 +15,7 @@ Thumbs.db
 node_modules/
 dist/
 /answers/learn-ai/links.md
+
+# Python
+__pycache__/
+*.pyc
