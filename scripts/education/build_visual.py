@@ -203,6 +203,7 @@ def studio():
 </div>
 {callout("What the studio cannot check",
          "It cannot tell whether the generated image is accurate, licensed for your use or acceptable to the community it depicts. That review stays with you.", "warn")}
+<p class="cy-small">Need a starting point? Search the <a href="/prompts/">600-prompt library</a> for image, storyboard and rights prompts.</p>
 </section>"""
     return page("Visual production studio | DigiTransact AI",
                 "Build an image prompt, a video prompt and a shot list, time a storyboard, and run a rights and disclosure check, all in the browser.",

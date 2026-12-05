@@ -24,7 +24,7 @@ P7 = [
     ("Safe areas", "Visual", "List the safe areas for a {RATIO} design on {PLATFORMS}, so text survives cropping and interface overlays.", "RATIO, PLATFORMS"),
     ("Batch consistency run", "Visual", "Write a repeatable template for {COUNT} images of {SUBJECT} that keeps light, lens and background constant across the set.", "COUNT, SUBJECT"),
     ("IVR menu script", "Audio", "Write a phone menu for {BUSINESS} with {OPTIONS} options, each under eight words, plus the fallback and the hold message.", "BUSINESS, OPTIONS"),
-    ("Radio spot", "Audio", "Write a 30-second radio script for {PRODUCT} aimed at listeners in {PLACE}, with one message and a spoken call to action.", "PRODUCT, PLACE"),
+    ("Radio drama scene", "Audio", "Write a 90-second radio drama scene about {TOPIC} for two voices, with the sound effects, the pauses and the line the listener remembers.", "TOPIC"),
     ("Audiobook QC", "Audio", "List the checks before an audiobook chapter is accepted: pronunciation, pace, room tone, breaths, chapter numbers and file naming.", ""),
     ("Music bed brief", "Audio", "Write a brief for a music bed under {CONTENT}: mood, tempo, instrumentation, where it must drop out and what to avoid.", "CONTENT"),
     ("Sound cue sheet", "Audio", "Turn this script into a cue sheet with timecode, sound, level and a note for the editor: {SCRIPT}", "SCRIPT"),

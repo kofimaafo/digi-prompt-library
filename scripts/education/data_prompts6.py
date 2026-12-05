@@ -9,7 +9,7 @@ P6 = [
     ("Reels hook", "Visual", "Write five opening frames for a {DURATION}-second vertical video about {TOPIC}, each with on-screen text.", "DURATION, TOPIC"),
     ("Session log", "Audio", "Design a session log for a podcast recording day: files, takes, guests, consent and backup location.", ""),
     ("Voice brief", "Audio", "Write a voice brief for {NARRATION} covering age, tone, pace, accent and pronunciation of {TERMS}.", "NARRATION, TERMS"),
-    ("Subtitle house style", "Audio", "Write a house style for subtitles on {CHANNEL}: punctuation, numbers, sound cues and speaker labels.", "CHANNEL"),
+    ("Subtitle burn-in decision", "Audio", "Decide whether to burn subtitles into {VIDEO} for {PLATFORM}, weighing accessibility, editability, translation and file size.", "VIDEO, PLATFORM"),
     ("Storage contract", "Agribusiness", "Draft a simple storage agreement for {QUANTITY} of {CROP} with moisture terms, loss sharing and payment.", "QUANTITY, CROP"),
     ("Group savings prompt", "Agribusiness", "Explain how a savings group of {SIZE} farmers should record contributions and loans, with a one-page template.", "SIZE"),
     ("Customer vulnerability note", "Banking", "Write the note a collections officer records when a customer reports hardship, covering facts, options and consent.", ""),

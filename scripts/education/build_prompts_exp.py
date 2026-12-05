@@ -110,6 +110,7 @@ def hub():
 </div>
 <div class="edu-chiprow" data-chips>{chips}</div>
 <p class="cy-small" data-count>{len(P)} prompts shown.</p>
+<p class="cy-small">Producing an image, video or audio piece? The <a href="/visual/studio/">visual studio</a> and the <a href="/audio/studio/">audio studio</a> turn a brief into a shot list, storyboard timings and a timed run sheet.</p>
 <ul class="cy-grid" data-list>{''.join(items)}</ul>
 </section>"""
     return page(f"Prompt library: {len(P)} prompts | DigiTransact AI",

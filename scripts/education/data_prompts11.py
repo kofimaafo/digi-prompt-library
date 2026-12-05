@@ -14,7 +14,7 @@ P11 = [
     ("Sound logo brief", "Audio", "Write a brief for a three-second sound logo for {BRAND}: character, instruments, what to avoid and the usage rights needed.", "BRAND"),
     ("Field recording log", "Audio", "Design a field recording log for {PROJECT} with location, time, weather, take, notes and the file name.", "PROJECT"),
     ("Broadcast compliance check", "Audio", "List the compliance checks before a radio item about {TOPIC} airs on {STATION}, covering balance, consent and language.", "TOPIC, STATION"),
-    ("Recording consent script", "Audio", "Write a consent script for recording {SUBJECT} that a person can understand in one hearing, with withdrawal explained.", "SUBJECT"),
+    ("Guest recording consent", "Audio", "Write the consent a guest hears before recording {CONTENT}: what is recorded, where it will be used and how to withdraw later.", "CONTENT"),
     ("Sponsorship read", "Audio", "Write a {SECONDS}-second sponsorship read for {SPONSOR} in the host's voice, with the disclosure done plainly.", "SECONDS, SPONSOR"),
     ("Transcription brief", "Audio", "Write the brief for a transcription service handling {HOURS} hours of {CONTENT}: format, spellings, timings and accuracy target.", "HOURS, CONTENT"),
     ("Archive naming rule", "Audio", "Write a file naming and folder rule for an audio archive of {PROJECT} that survives staff changes.", "PROJECT"),

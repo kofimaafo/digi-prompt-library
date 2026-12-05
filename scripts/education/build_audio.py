@@ -178,6 +178,7 @@ def studio():
 </div>
 {callout("No voice is generated",
          "This page writes the plan and the subtitle file. Generating audio needs a platform and, for a real person's voice, recorded consent. Always have a native speaker review a localised track.", "warn")}
+<p class="cy-small">Need a starting point? Search the <a href="/prompts/">600-prompt library</a> for caption, dubbing and session prompts.</p>
 </section>"""
     return page("Audio production studio | DigiTransact AI",
                 "Build a voiceover plan, timed SRT subtitles, a localisation checklist, a dub length estimate and a recording run sheet, in the browser.",
