@@ -1,0 +1,3340 @@
+{
+  "version": 1,
+  "generated": "2026-11-27",
+  "lessons": [
+    {
+      "id": "cg1",
+      "title": "Getting started with ChatGPT",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg1"
+    },
+    {
+      "id": "cg2",
+      "title": "Personalisation and memory",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg2"
+    },
+    {
+      "id": "cg3",
+      "title": "Productivity: writing, files and documents",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg3"
+    },
+    {
+      "id": "cg4",
+      "title": "Research and reasoning",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg4"
+    },
+    {
+      "id": "cg5",
+      "title": "Multimedia: images, voice and vision",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg5"
+    },
+    {
+      "id": "cg6",
+      "title": "Data analysis and visualisation",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg6"
+    },
+    {
+      "id": "cg7",
+      "title": "Projects and collaboration",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg7"
+    },
+    {
+      "id": "cg8",
+      "title": "Custom assistants (GPTs)",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg8"
+    },
+    {
+      "id": "cg9",
+      "title": "Integrations and connectors",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg9"
+    },
+    {
+      "id": "cg10",
+      "title": "Work mode and agents",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg10"
+    },
+    {
+      "id": "cg11",
+      "title": "Automation and scheduled tasks",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg11"
+    },
+    {
+      "id": "cg12",
+      "title": "Application development and Codex",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cg12"
+    },
+    {
+      "id": "cl1",
+      "title": "Getting started with Claude",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl1"
+    },
+    {
+      "id": "cl2",
+      "title": "Personalisation and memory",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl2"
+    },
+    {
+      "id": "cl3",
+      "title": "Writing and document management",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl3"
+    },
+    {
+      "id": "cl4",
+      "title": "Research and extended thinking",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl4"
+    },
+    {
+      "id": "cl5",
+      "title": "Claude Projects",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl5"
+    },
+    {
+      "id": "cl6",
+      "title": "Artifacts",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl6"
+    },
+    {
+      "id": "cl7",
+      "title": "Claude Skills",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl7"
+    },
+    {
+      "id": "cl8",
+      "title": "Connectors and MCP",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl8"
+    },
+    {
+      "id": "cl9",
+      "title": "Plugins and specialist commands",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl9"
+    },
+    {
+      "id": "cl10",
+      "title": "Claude Cowork",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl10"
+    },
+    {
+      "id": "cl11",
+      "title": "Claude Code",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl11"
+    },
+    {
+      "id": "cl12",
+      "title": "Advanced Claude ecosystem",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/cl12"
+    },
+    {
+      "id": "gm1",
+      "title": "Getting started with Gemini",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm1"
+    },
+    {
+      "id": "gm2",
+      "title": "Personalisation and memory",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm2"
+    },
+    {
+      "id": "gm3",
+      "title": "Research with grounding and Deep Research",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm3"
+    },
+    {
+      "id": "gm4",
+      "title": "Files, data and media analysis",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm4"
+    },
+    {
+      "id": "gm5",
+      "title": "Gemini Canvas",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm5"
+    },
+    {
+      "id": "gm6",
+      "title": "Creative AI: images, video and audio",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm6"
+    },
+    {
+      "id": "gm7",
+      "title": "Gemini Live",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm7"
+    },
+    {
+      "id": "gm8",
+      "title": "Learning and education",
+      "level": "Beginner",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm8"
+    },
+    {
+      "id": "gm9",
+      "title": "Gemini in Google Workspace",
+      "level": "Intermediate",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm9"
+    },
+    {
+      "id": "gm10",
+      "title": "Gems and Skills",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm10"
+    },
+    {
+      "id": "gm11",
+      "title": "Agents, schedules and automation",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm11"
+    },
+    {
+      "id": "gm12",
+      "title": "The wider Google AI ecosystem",
+      "level": "Advanced",
+      "type": "Learning Centre",
+      "url": "/ai-learning#lessons/gm12"
+    },
+    {
+      "id": "role",
+      "title": "Role",
+      "level": "Who the AI is",
+      "type": "Academy",
+      "url": "/academy#lessons/role"
+    },
+    {
+      "id": "objective",
+      "title": "Objective",
+      "level": "What success looks like",
+      "type": "Academy",
+      "url": "/academy#lessons/objective"
+    },
+    {
+      "id": "context",
+      "title": "Context",
+      "level": "Background the AI cannot guess",
+      "type": "Academy",
+      "url": "/academy#lessons/context"
+    },
+    {
+      "id": "task",
+      "title": "Task",
+      "level": "The verb the AI must perform",
+      "type": "Academy",
+      "url": "/academy#lessons/task"
+    },
+    {
+      "id": "instructions",
+      "title": "Instructions",
+      "level": "How to do the work",
+      "type": "Academy",
+      "url": "/academy#lessons/instructions"
+    },
+    {
+      "id": "constraints",
+      "title": "Constraints",
+      "level": "Boundaries and limits",
+      "type": "Academy",
+      "url": "/academy#lessons/constraints"
+    },
+    {
+      "id": "examples",
+      "title": "Examples",
+      "level": "Show, don\\",
+      "type": "Academy",
+      "url": "/academy#lessons/examples"
+    },
+    {
+      "id": "output",
+      "title": "Output format",
+      "level": "The shape of the answer",
+      "type": "Academy",
+      "url": "/academy#lessons/output"
+    },
+    {
+      "id": "audience",
+      "title": "Audience and tone",
+      "level": "Who it is for, how it sounds",
+      "type": "Academy",
+      "url": "/academy#lessons/audience"
+    },
+    {
+      "id": "evaluation",
+      "title": "Evaluation criteria",
+      "level": "How quality is judged",
+      "type": "Academy",
+      "url": "/academy#lessons/evaluation"
+    },
+    {
+      "id": "hm1",
+      "title": "Getting started and architecture",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm1"
+    },
+    {
+      "id": "hm2",
+      "title": "Installation",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm2"
+    },
+    {
+      "id": "hm3",
+      "title": "Configuration and providers",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm3"
+    },
+    {
+      "id": "hm4",
+      "title": "Model management and routing",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm4"
+    },
+    {
+      "id": "hm5",
+      "title": "Agent identity and authority",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm5"
+    },
+    {
+      "id": "hm6",
+      "title": "Tools and toolsets",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm6"
+    },
+    {
+      "id": "hm7",
+      "title": "Skills system",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm7"
+    },
+    {
+      "id": "hm8",
+      "title": "Memory and learning",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm8"
+    },
+    {
+      "id": "hm9",
+      "title": "Messaging integrations",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm9"
+    },
+    {
+      "id": "hm10",
+      "title": "Scheduled automation",
+      "level": "Advanced",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm10"
+    },
+    {
+      "id": "hm11",
+      "title": "Subagents and advanced capabilities",
+      "level": "Advanced",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm11"
+    },
+    {
+      "id": "hm12",
+      "title": "Security and maintenance",
+      "level": "Advanced",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/hm12"
+    },
+    {
+      "id": "oc1",
+      "title": "Introduction and architecture",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc1"
+    },
+    {
+      "id": "oc2",
+      "title": "Installation across platforms",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc2"
+    },
+    {
+      "id": "oc3",
+      "title": "Initial configuration and onboarding",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc3"
+    },
+    {
+      "id": "oc4",
+      "title": "Model providers and fallbacks",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc4"
+    },
+    {
+      "id": "oc5",
+      "title": "Identity and instruction files",
+      "level": "Beginner",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc5"
+    },
+    {
+      "id": "oc6",
+      "title": "Communication channels",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc6"
+    },
+    {
+      "id": "oc7",
+      "title": "Skills and plugins",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc7"
+    },
+    {
+      "id": "oc8",
+      "title": "Tools and integrations",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc8"
+    },
+    {
+      "id": "oc9",
+      "title": "Memory and knowledge",
+      "level": "Intermediate",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc9"
+    },
+    {
+      "id": "oc10",
+      "title": "Automation and heartbeats",
+      "level": "Advanced",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc10"
+    },
+    {
+      "id": "oc11",
+      "title": "Multi-agent systems",
+      "level": "Advanced",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc11"
+    },
+    {
+      "id": "oc12",
+      "title": "Deployment, security and maintenance",
+      "level": "Advanced",
+      "type": "Agentic AI",
+      "url": "/agentic-ai#lessons/oc12"
+    },
+    {
+      "id": "vibe-coding-assessment",
+      "title": "Assessment and final capstone",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/assessment/"
+    },
+    {
+      "id": "vibe-coding-builder",
+      "title": "Visual application builder",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/builder/"
+    },
+    {
+      "id": "vibe-coding-commands",
+      "title": "Command library",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/commands/"
+    },
+    {
+      "id": "vibe-coding-enhancer",
+      "title": "Development prompt enhancer",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/enhancer/"
+    },
+    {
+      "id": "vibe-coding-learn",
+      "title": "Learning curriculum",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/"
+    },
+    {
+      "id": "vibe-coding-playground",
+      "title": "DigiTransact AI Vibe Coding Playground",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/playground/"
+    },
+    {
+      "id": "vibe-coding-projects",
+      "title": "Practical project studio",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/"
+    },
+    {
+      "id": "vibe-coding-prompts",
+      "title": "Development prompt library",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/"
+    },
+    {
+      "id": "vibe-coding-simulator",
+      "title": "Frontend coding simulator",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/simulator/"
+    },
+    {
+      "id": "vibe-coding-tools",
+      "title": "AI coding platform tutorials",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/"
+    },
+    {
+      "id": "vibe-coding-videos",
+      "title": "Video learning hub",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/videos/"
+    },
+    {
+      "id": "vibe-coding-workflow",
+      "title": "Eight-stage development workflow",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/workflow/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding",
+      "title": "Advanced Vibe Coding",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications",
+      "title": "Building Functional Applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation",
+      "title": "Production and Commercialisation",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development",
+      "title": "Prompt-Driven Development",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/"
+    },
+    {
+      "id": "vibe-coding-learn-responsible-vibe-coding",
+      "title": "Responsible Vibe Coding",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/responsible-vibe-coding/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations",
+      "title": "Vibe Coding Foundations",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/"
+    },
+    {
+      "id": "vibe-coding-playground-design",
+      "title": "Visual design studio",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/playground/design/"
+    },
+    {
+      "id": "vibe-coding-projects-agricultural-advisory-platform",
+      "title": "Agricultural advisory platform",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/agricultural-advisory-platform/"
+    },
+    {
+      "id": "vibe-coding-projects-ai-customer-service-application",
+      "title": "AI customer service application",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/ai-customer-service-application/"
+    },
+    {
+      "id": "vibe-coding-projects-ai-powered-legal-assistant",
+      "title": "AI-powered legal assistant",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/ai-powered-legal-assistant/"
+    },
+    {
+      "id": "vibe-coding-projects-appointment-booking-platform",
+      "title": "Appointment booking platform",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/appointment-booking-platform/"
+    },
+    {
+      "id": "vibe-coding-projects-business-landing-page",
+      "title": "Business landing page",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/business-landing-page/"
+    },
+    {
+      "id": "vibe-coding-projects-customer-relationship-management-system",
+      "title": "Customer relationship management system",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/customer-relationship-management-system/"
+    },
+    {
+      "id": "vibe-coding-projects-e-commerce-website",
+      "title": "E-commerce website",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/e-commerce-website/"
+    },
+    {
+      "id": "vibe-coding-projects-expense-tracker",
+      "title": "Expense tracker",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/expense-tracker/"
+    },
+    {
+      "id": "vibe-coding-projects-inventory-management-system",
+      "title": "Inventory management system",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/inventory-management-system/"
+    },
+    {
+      "id": "vibe-coding-projects-multi-agent-business-automation-system",
+      "title": "Multi-agent business automation system",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/multi-agent-business-automation-system/"
+    },
+    {
+      "id": "vibe-coding-projects-multilingual-ai-chatbot",
+      "title": "Multilingual AI chatbot",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/multilingual-ai-chatbot/"
+    },
+    {
+      "id": "vibe-coding-projects-personal-portfolio-website",
+      "title": "Personal portfolio website",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/personal-portfolio-website/"
+    },
+    {
+      "id": "vibe-coding-projects-profit-calculator",
+      "title": "Profit calculator",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/profit-calculator/"
+    },
+    {
+      "id": "vibe-coding-projects-school-management-dashboard",
+      "title": "School management dashboard",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/school-management-dashboard/"
+    },
+    {
+      "id": "vibe-coding-projects-subscription-based-saas-platform",
+      "title": "Subscription-based SaaS platform",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/subscription-based-saas-platform/"
+    },
+    {
+      "id": "vibe-coding-projects-to-do-list-application",
+      "title": "To-do list application",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/projects/to-do-list-application/"
+    },
+    {
+      "id": "vibe-coding-prompts-agentic-development",
+      "title": "Agentic development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/agentic-development/"
+    },
+    {
+      "id": "vibe-coding-prompts-ai-application-development",
+      "title": "AI application development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/ai-application-development/"
+    },
+    {
+      "id": "vibe-coding-prompts-api-integration",
+      "title": "API integration prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/api-integration/"
+    },
+    {
+      "id": "vibe-coding-prompts-application-redesign",
+      "title": "Application redesign prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/application-redesign/"
+    },
+    {
+      "id": "vibe-coding-prompts-cybersecurity",
+      "title": "Cybersecurity prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/cybersecurity/"
+    },
+    {
+      "id": "vibe-coding-prompts-database-development",
+      "title": "Database development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/database-development/"
+    },
+    {
+      "id": "vibe-coding-prompts-debugging",
+      "title": "Debugging prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/debugging/"
+    },
+    {
+      "id": "vibe-coding-prompts-deployment",
+      "title": "Deployment prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/deployment/"
+    },
+    {
+      "id": "vibe-coding-prompts-mobile-application-development",
+      "title": "Mobile application development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/mobile-application-development/"
+    },
+    {
+      "id": "vibe-coding-prompts-performance-optimisation",
+      "title": "Performance optimisation prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/performance-optimisation/"
+    },
+    {
+      "id": "vibe-coding-prompts-saas-development",
+      "title": "SaaS development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/saas-development/"
+    },
+    {
+      "id": "vibe-coding-prompts-software-commercialisation",
+      "title": "Software commercialisation prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/software-commercialisation/"
+    },
+    {
+      "id": "vibe-coding-prompts-software-testing",
+      "title": "Software testing prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/software-testing/"
+    },
+    {
+      "id": "vibe-coding-prompts-ui-and-ux-design",
+      "title": "UI and UX design prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/ui-and-ux-design/"
+    },
+    {
+      "id": "vibe-coding-prompts-website-development",
+      "title": "Website development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/prompts/website-development/"
+    },
+    {
+      "id": "vibe-coding-tools-abacus-deepagent",
+      "title": "Abacus AI DeepAgent: Prototype a club request tracker",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/abacus-deepagent/"
+    },
+    {
+      "id": "vibe-coding-tools-aider",
+      "title": "Aider: Refactor a price formatter",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/aider/"
+    },
+    {
+      "id": "vibe-coding-tools-bolt-new",
+      "title": "Bolt.new: Make a delivery fee estimator",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/bolt-new/"
+    },
+    {
+      "id": "vibe-coding-tools-claude-code",
+      "title": "Claude Code: Turn a duplicated menu into one list",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/claude-code/"
+    },
+    {
+      "id": "vibe-coding-tools-cline",
+      "title": "Cline: Add a review step to an invoice",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/cline/"
+    },
+    {
+      "id": "vibe-coding-tools-codex",
+      "title": "OpenAI Codex: Repair a receipt total",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/codex/"
+    },
+    {
+      "id": "vibe-coding-tools-cursor",
+      "title": "Cursor: Improve a product search",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/cursor/"
+    },
+    {
+      "id": "vibe-coding-tools-deepseek",
+      "title": "DeepSeek: Generate test ideas without exposing a key",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/deepseek/"
+    },
+    {
+      "id": "vibe-coding-tools-gemini-cli",
+      "title": "Gemini CLI: Document a legacy configuration",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/gemini-cli/"
+    },
+    {
+      "id": "vibe-coding-tools-github-copilot",
+      "title": "GitHub Copilot: Write a useful repository README",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/github-copilot/"
+    },
+    {
+      "id": "vibe-coding-tools-google-ai-studio",
+      "title": "Google AI Studio: Prototype a class timetable",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/google-ai-studio/"
+    },
+    {
+      "id": "vibe-coding-tools-google-antigravity",
+      "title": "Google Antigravity: Plan a handover page",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/google-antigravity/"
+    },
+    {
+      "id": "vibe-coding-tools-kilo-code",
+      "title": "Kilo Code: Triage a keyboard navigation defect",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/kilo-code/"
+    },
+    {
+      "id": "vibe-coding-tools-lovable",
+      "title": "Lovable: Design an appointment request form",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/lovable/"
+    },
+    {
+      "id": "vibe-coding-tools-opencode",
+      "title": "OpenCode: Create a repeatable import check",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/opencode/"
+    },
+    {
+      "id": "vibe-coding-tools-replit",
+      "title": "Replit: Build a stock counter",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/replit/"
+    },
+    {
+      "id": "vibe-coding-tools-roo-code",
+      "title": "Roo Code: Preserve an old Roo project",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/roo-code/"
+    },
+    {
+      "id": "vibe-coding-tools-v0",
+      "title": "v0 by Vercel: Build an attendance summary",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/v0/"
+    },
+    {
+      "id": "vibe-coding-tools-windsurf",
+      "title": "Windsurf: Trace a broken order badge",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/tools/windsurf/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-agentic-software-development",
+      "title": "Agentic software development",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/agentic-software-development/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-automated-software-testing",
+      "title": "Automated software testing",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/automated-software-testing/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-autonomous-coding-loops",
+      "title": "Autonomous coding loops",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/autonomous-coding-loops/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-context-engineering",
+      "title": "Context engineering",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/context-engineering/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-database-migrations-and-version-control",
+      "title": "Database migrations and version control",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/database-migrations-and-version-control/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-debugging-and-refactoring",
+      "title": "Debugging and refactoring",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/debugging-and-refactoring/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-git-and-github",
+      "title": "Git and GitHub",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/git-and-github/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-model-context-protocol-integration",
+      "title": "Model Context Protocol integration",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/model-context-protocol-integration/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-multi-agent-development",
+      "title": "Multi-agent development",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/multi-agent-development/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-performance-optimisation",
+      "title": "Performance optimisation",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/performance-optimisation/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-specification-driven-development",
+      "title": "Specification-driven development",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/specification-driven-development/"
+    },
+    {
+      "id": "vibe-coding-learn-advanced-vibe-coding-work-with-existing-codebases",
+      "title": "Work with existing codebases",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/advanced-vibe-coding/work-with-existing-codebases/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-ai-powered-applications",
+      "title": "AI-powered applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/ai-powered-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-android-and-mobile-applications",
+      "title": "Android and mobile applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/android-and-mobile-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-authentication-systems",
+      "title": "Authentication systems",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/authentication-systems/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-build-payment-systems",
+      "title": "Build payment systems",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/build-payment-systems/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-build-saas-platforms",
+      "title": "Build SaaS platforms",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/build-saas-platforms/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-business-dashboards",
+      "title": "Business dashboards",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/business-dashboards/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-connect-databases",
+      "title": "Connect databases",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/connect-databases/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-integrate-ai-agents",
+      "title": "Integrate AI agents",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/integrate-ai-agents/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-integrate-apis",
+      "title": "Integrate APIs",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/integrate-apis/"
+    },
+    {
+      "id": "vibe-coding-learn-building-functional-applications-responsive-websites",
+      "title": "Responsive websites",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/building-functional-applications/responsive-websites/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-assess-production-readiness",
+      "title": "Assess production readiness",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/assess-production-readiness/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-configure-custom-domains",
+      "title": "Configure custom domains",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/configure-custom-domains/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-create-subscription-applications",
+      "title": "Create subscription applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/create-subscription-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-deploy-applications",
+      "title": "Deploy applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/deploy-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-manage-api-costs",
+      "title": "Manage API costs",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/manage-api-costs/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-manage-software-updates",
+      "title": "Manage software updates",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/manage-software-updates/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-monitor-application-performance",
+      "title": "Monitor application performance",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/monitor-application-performance/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-protect-user-data",
+      "title": "Protect user data",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/protect-user-data/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-scale-applications",
+      "title": "Scale applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/scale-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-secure-applications",
+      "title": "Secure applications",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/secure-applications/"
+    },
+    {
+      "id": "vibe-coding-learn-production-and-commercialisation-software-monetisation",
+      "title": "Software monetisation",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/production-and-commercialisation/software-monetisation/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-break-projects-into-small-tasks",
+      "title": "Break projects into small tasks",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/break-projects-into-small-tasks/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-create-a-product-requirements-document",
+      "title": "Create a product requirements document",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/create-a-product-requirements-document/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-define-project-requirements",
+      "title": "Define project requirements",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/define-project-requirements/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-design-database-structures-with-ai",
+      "title": "Design database structures with AI",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/design-database-structures-with-ai/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-design-interfaces-with-prompts",
+      "title": "Design interfaces with prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/design-interfaces-with-prompts/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-provide-structured-context",
+      "title": "Provide structured context",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/provide-structured-context/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-refine-through-conversation",
+      "title": "Refine through conversation",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/refine-through-conversation/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-use-screenshots-as-design-references",
+      "title": "Use screenshots as design references",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/use-screenshots-as-design-references/"
+    },
+    {
+      "id": "vibe-coding-learn-prompt-driven-development-write-effective-development-prompts",
+      "title": "Write effective development prompts",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/prompt-driven-development/write-effective-development-prompts/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-apis-hosting-and-deployment",
+      "title": "APIs, hosting and deployment",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/apis-hosting-and-deployment/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-build-a-first-application",
+      "title": "Build a first application",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/build-a-first-application/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-choose-an-ai-coding-platform",
+      "title": "Choose an AI coding platform",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/choose-an-ai-coding-platform/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-frontend-backend-and-database",
+      "title": "Frontend, backend and database",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/frontend-backend-and-database/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-how-ai-interprets-requirements",
+      "title": "How AI interprets requirements",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/how-ai-interprets-requirements/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-no-code-low-code-or-generated-code",
+      "title": "No-code, low-code or generated code?",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/no-code-low-code-or-generated-code/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-traditional-coding-versus-vibe-coding",
+      "title": "Traditional coding versus vibe coding",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/traditional-coding-versus-vibe-coding/"
+    },
+    {
+      "id": "vibe-coding-learn-vibe-coding-foundations-what-is-vibe-coding",
+      "title": "What is vibe coding?",
+      "level": "Self-paced",
+      "type": "Vibe Coding Academy",
+      "url": "/vibe-coding/learn/vibe-coding-foundations/what-is-vibe-coding/"
+    }
+  ],
+  "paths": [
+    {
+      "slug": "lawyers-legal-teams",
+      "title": "Lawyers and legal teams",
+      "audience": "Lawyers, paralegals, contracts teams and in-house counsel",
+      "summary": "A practical route from safe document handling to a reviewed contract memo, using prompts you can inspect and adapt.",
+      "outcome": "Produce a structured contract review brief with quoted evidence, open questions and a human review trail.",
+      "url": "/paths/lawyers-legal-teams/",
+      "keywords": "Lawyers and legal teams Lawyers, paralegals, contracts teams and in-house counsel A practical route from safe document handling to a reviewed contract memo, using prompts you can inspect and adapt. Set up a safe legal drafting workflow Read a document without losing the source Build a repeatable document brief Compare clauses and stress-test an argument Practise a client or stakeholder update Save your reviewed prompt collection Complete the capstone"
+    },
+    {
+      "slug": "teachers",
+      "title": "Teachers",
+      "audience": "School teachers, lecturers, tutors and curriculum leads",
+      "summary": "Build a repeatable lesson-planning and revision workflow, then complete a taught sequence with a checked assessment.",
+      "outcome": "Design a short learning sequence with examples, practice, an assessment and a marking guide you have checked.",
+      "url": "/paths/teachers/",
+      "keywords": "Teachers School teachers, lecturers, tutors and curriculum leads Build a repeatable lesson-planning and revision workflow, then complete a taught sequence with a checked assessment. Start with a teaching task, not a tool Build a lesson sequence Create and check an assessment Differentiate for the class you have Rehearse the lesson flow Save your teaching prompt set Complete the capstone"
+    },
+    {
+      "slug": "public-servants",
+      "title": "Public servants",
+      "audience": "Civil servants, policy officers, programme staff and public-sector teams",
+      "summary": "Move from rough notes to a decision-ready memo with options, evidence and an auditable approval trail.",
+      "outcome": "Draft a concise memo or brief with a clear recommendation, options, risks and next actions.",
+      "url": "/paths/public-servants/",
+      "keywords": "Public servants Civil servants, policy officers, programme staff and public-sector teams Move from rough notes to a decision-ready memo with options, evidence and an auditable approval trail. Clarify the decision, not just the topic Turn files into an evidence table Structure a memo Pressure-test the recommendation Practise a stakeholder update Save the memo prompt set Complete the capstone"
+    },
+    {
+      "slug": "small-business-owners",
+      "title": "Small business owners",
+      "audience": "Owners and small teams in retail, services, food, trades and online businesses",
+      "summary": "A practical route to better customer messages, a simple offer and a plan you can actually run without a marketing department.",
+      "outcome": "Produce a one-page business brief, a customer message set and a simple weekly plan.",
+      "url": "/paths/small-business-owners/",
+      "keywords": "Small business owners Owners and small teams in retail, services, food, trades and online businesses A practical route to better customer messages, a simple offer and a plan you can actually run without a marketing department. Define the customer and the offer Draft customer replies Build a simple offer and pricing page Plan a no-budget campaign Check the promises Save the reusable set Complete the capstone"
+    },
+    {
+      "slug": "accountants-finance-teams",
+      "title": "Accountants and finance teams",
+      "audience": "Accountants, bookkeepers, finance officers and finance teams",
+      "summary": "Build a controlled finance workflow for reconciliations, variance notes and month-end commentary, with human review at every step.",
+      "outcome": "Produce a reconciliation checklist, variance explanation and month-end note that a reviewer can trace.",
+      "url": "/paths/accountants-finance-teams/",
+      "keywords": "Accountants and finance teams Accountants, bookkeepers, finance officers and finance teams Build a controlled finance workflow for reconciliations, variance notes and month-end commentary, with human review at every step. Set the rules for sensitive data Analyse a supplied dataset Build a reconciliation checklist Explain a variance Review the output Save the finance prompt set Complete the capstone"
+    },
+    {
+      "slug": "ngos-development",
+      "title": "NGOs and development teams",
+      "audience": "NGO programme staff, M&E officers and development professionals",
+      "summary": "A route from evidence gathering to donor updates and evaluation summaries that do not overstate what the project achieved.",
+      "outcome": "Produce an evidence-based project brief and donor update with assumptions, data gaps and community-data safeguards.",
+      "url": "/paths/ngos-development/",
+      "keywords": "NGOs and development teams NGO programme staff, M&E officers and development professionals A route from evidence gathering to donor updates and evaluation summaries that do not overstate what the project achieved. Start from evidence, not a narrative Build a programme brief Design monitoring questions Draft a donor update Protect participant data Save the M&E prompt set Complete the capstone"
+    },
+    {
+      "slug": "students-researchers",
+      "title": "Students and researchers",
+      "audience": "University students, postgraduate researchers and independent researchers",
+      "summary": "Learn to use AI for study and research without outsourcing judgement, inventing citations or breaking academic-integrity rules.",
+      "outcome": "Build a study plan, a source map and a literature summary that you have checked against primary sources.",
+      "url": "/paths/students-researchers/",
+      "keywords": "Students and researchers University students, postgraduate researchers and independent researchers Learn to use AI for study and research without outsourcing judgement, inventing citations or breaking academic-integrity rules. Set your academic-integrity boundary Plan the study or research question Build a source map Draft critically, not descriptively Check citations and claims Save your study system Complete the capstone"
+    },
+    {
+      "slug": "hr-people-managers",
+      "title": "HR and people managers",
+      "audience": "HR officers, recruiters and people managers",
+      "summary": "A fair, documented route through role design, interviewing and feedback, with decisions kept with humans.",
+      "outcome": "Produce a role brief, structured interview questions and a feedback plan with bias checks.",
+      "url": "/paths/hr-people-managers/",
+      "keywords": "HR and people managers HR officers, recruiters and people managers A fair, documented route through role design, interviewing and feedback, with decisions kept with humans. Define the role before the person Write structured interview questions Check for bias and legal risk Prepare a feedback conversation Document the decision Save the HR prompt set Complete the capstone"
+    },
+    {
+      "slug": "marketers-social-media",
+      "title": "Marketers and social media managers",
+      "audience": "Marketers, content leads and social media managers",
+      "summary": "Go from audience and offer to a channel-ready content set, with fact checks and approval gates before publishing.",
+      "outcome": "Produce a short campaign brief, a content calendar and channel-specific copy with checks.",
+      "url": "/paths/marketers-social-media/",
+      "keywords": "Marketers and social media managers Marketers, content leads and social media managers Go from audience and offer to a channel-ready content set, with fact checks and approval gates before publishing. Define audience, offer and channel Draft channel-specific options Build a one-week calendar Check claims and rights Prepare community replies Save the campaign prompt set Complete the capstone"
+    },
+    {
+      "slug": "software-developers",
+      "title": "Software developers",
+      "audience": "Software engineers, technical leads and development teams",
+      "summary": "A controlled coding route from understanding a task to a reviewed diff, regression test and deployment note.",
+      "outcome": "Produce a reviewed change with tests, risks and a concise handover.",
+      "url": "/paths/software-developers/",
+      "keywords": "Software developers Software engineers, technical leads and development teams A controlled coding route from understanding a task to a reviewed diff, regression test and deployment note. Frame the change before coding Make a minimal change Add and run checks Review for security and maintainability Write the handover Save your review prompt set Complete the capstone"
+    },
+    {
+      "slug": "healthcare-administrators",
+      "title": "Healthcare administrators",
+      "audience": "Clinic and hospital administrators, health programme staff and medical-office teams",
+      "summary": "A safe, non-clinical route for policy documents, patient communications and service improvement, with clinical decisions left to clinicians.",
+      "outcome": "Produce a patient-facing FAQ, an internal service brief and a data-safety review from approved source documents.",
+      "url": "/paths/healthcare-administrators/",
+      "keywords": "Healthcare administrators Clinic and hospital administrators, health programme staff and medical-office teams A safe, non-clinical route for policy documents, patient communications and service improvement, with clinical decisions left to clinicians. Set the clinical boundary Turn an approved policy into a source pack Draft patient FAQs Create an internal service brief Run a privacy and safety check Save the admin prompt set Complete the capstone"
+    },
+    {
+      "slug": "agentic-workflow-builders",
+      "title": "Agentic workflow builders",
+      "audience": "Operations leads, automation builders and developers designing AI agents",
+      "summary": "Design a bounded agent workflow with tools, approvals, verification and a deployment package you can review.",
+      "outcome": "Produce a tested agent design with permissions, approval gates, a workflow and an export package.",
+      "url": "/paths/agentic-workflow-builders/",
+      "keywords": "Agentic workflow builders Operations leads, automation builders and developers designing AI agents Design a bounded agent workflow with tools, approvals, verification and a deployment package you can review. Define the goal and stop condition Choose the minimum tools and permissions Build the workflow Add verification and rollback Run a security review Save the design prompt set Complete the capstone"
+    },
+    {
+      "slug": "vibe-coding",
+      "url": "/vibe-coding",
+      "title": "Vibe Coding Academy",
+      "audience": "People building software with AI coding assistants",
+      "summary": "Learn to turn an idea into tested software. Start with a plain-language brief, build a small application and check it before deployment.",
+      "outcome": "Plan, build and test an application.",
+      "keywords": "vibe coding academy natural language software development"
+    }
+  ],
+  "academyPrompts": [
+    {
+      "id": "print-a-market-price-bulletin",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Print a market price bulletin",
+      "Difficulty": "Beginner",
+      "Prompt": "Turn a weekly price list into a paper handout without navigation chrome.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#print-a-market-price-bulletin"
+    },
+    {
+      "id": "publish-a-ferry-timetable",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Publish a ferry timetable",
+      "Difficulty": "Beginner",
+      "Prompt": "Group departures by landing point with a printable last-service warning.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#publish-a-ferry-timetable"
+    },
+    {
+      "id": "map-a-campus-by-landmarks",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Map a campus by landmarks",
+      "Difficulty": "Beginner",
+      "Prompt": "Design walking directions that work when map tiles never load.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#map-a-campus-by-landmarks"
+    },
+    {
+      "id": "compare-workshop-dates",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Compare workshop dates",
+      "Difficulty": "Beginner",
+      "Prompt": "Show beginners which sessions overlap and which require prior attendance.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#compare-workshop-dates"
+    },
+    {
+      "id": "build-an-archive-of-corrections",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Build an archive of corrections",
+      "Difficulty": "Beginner",
+      "Prompt": "Link amended news items to dated explanations without erasing the original context.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#build-an-archive-of-corrections"
+    },
+    {
+      "id": "index-a-seed-catalogue",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Index a seed catalogue",
+      "Difficulty": "Beginner",
+      "Prompt": "Let growers filter by planting month without losing a shareable selection.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#index-a-seed-catalogue"
+    },
+    {
+      "id": "publish-an-accessible-audio-story",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Publish an accessible audio story",
+      "Difficulty": "Beginner",
+      "Prompt": "Pair each audio chapter with a transcript and speaker labels.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#publish-an-accessible-audio-story"
+    },
+    {
+      "id": "show-exhibition-credits",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Show exhibition credits",
+      "Difficulty": "Beginner",
+      "Prompt": "Connect artwork captions to creators and reuse permissions.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#show-exhibition-credits"
+    },
+    {
+      "id": "route-library-enquiries",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Route library enquiries",
+      "Difficulty": "Beginner",
+      "Prompt": "Send visitors to the appropriate contact without collecting enquiry content.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#route-library-enquiries"
+    },
+    {
+      "id": "build-a-translator-directory",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Build a translator directory",
+      "Difficulty": "Beginner",
+      "Prompt": "Present language pairs as directional capabilities with a contact fallback.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#build-a-translator-directory"
+    },
+    {
+      "id": "publish-tournament-standings",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Publish tournament standings",
+      "Difficulty": "Beginner",
+      "Prompt": "Render tied rankings using a stated tie-break rule.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#publish-tournament-standings"
+    },
+    {
+      "id": "create-an-accessible-recipe-scaler",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Create an accessible recipe scaler",
+      "Difficulty": "Beginner",
+      "Prompt": "Scale ingredients while leaving oven temperature unchanged.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#create-an-accessible-recipe-scaler"
+    },
+    {
+      "id": "design-a-service-interruption-banner",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Design a service interruption banner",
+      "Difficulty": "Beginner",
+      "Prompt": "Display confirmed notices with scope and expiry.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#design-a-service-interruption-banner"
+    },
+    {
+      "id": "build-a-donation-purpose-selector",
+      "Category": "Vibe Coding",
+      "Subcategory": "Website development",
+      "UseCase": "Build a donation purpose selector",
+      "Difficulty": "Beginner",
+      "Prompt": "Explain restricted gifts before linking to an approved giving page.",
+      "academyUrl": "/vibe-coding/prompts/website-development/#build-a-donation-purpose-selector"
+    },
+    {
+      "id": "queue-field-observations",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Queue field observations",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep unsent observations visible across app restarts.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#queue-field-observations"
+    },
+    {
+      "id": "resume-a-voice-memo",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Resume a voice memo",
+      "Difficulty": "Intermediate",
+      "Prompt": "Handle interruptions without implying lost audio was recorded.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#resume-a-voice-memo"
+    },
+    {
+      "id": "hand-off-a-shared-tablet",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Hand off a shared tablet",
+      "Difficulty": "Intermediate",
+      "Prompt": "Clear the previous operator’s view at shift change.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#hand-off-a-shared-tablet"
+    },
+    {
+      "id": "design-a-one-handed-stock-count",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Design a one-handed stock count",
+      "Difficulty": "Intermediate",
+      "Prompt": "Support repeated entry with reachable controls and explicit undo.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#design-a-one-handed-stock-count"
+    },
+    {
+      "id": "handle-coarse-location-consent",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Handle coarse location consent",
+      "Difficulty": "Intermediate",
+      "Prompt": "Use approximate location only and allow manual district selection.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#handle-coarse-location-consent"
+    },
+    {
+      "id": "review-a-cropped-receipt",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Review a cropped receipt",
+      "Difficulty": "Intermediate",
+      "Prompt": "Let the user verify image boundaries before saving a local expense.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#review-a-cropped-receipt"
+    },
+    {
+      "id": "schedule-quiet-hour-reminders",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Schedule quiet-hour reminders",
+      "Difficulty": "Intermediate",
+      "Prompt": "Move nonurgent alerts outside user-defined quiet hours.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#schedule-quiet-hour-reminders"
+    },
+    {
+      "id": "support-large-text-in-ticket-wallets",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Support large text in ticket wallets",
+      "Difficulty": "Intermediate",
+      "Prompt": "Preserve ticket identifiers when accessibility text doubles.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#support-large-text-in-ticket-wallets"
+    },
+    {
+      "id": "sync-a-shared-shopping-list",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Sync a shared shopping list",
+      "Difficulty": "Intermediate",
+      "Prompt": "Resolve concurrent edits without silently losing either change.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#sync-a-shared-shopping-list"
+    },
+    {
+      "id": "guide-an-app-language-switch",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Guide an app language switch",
+      "Difficulty": "Intermediate",
+      "Prompt": "Change display language without discarding a partially filled form.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#guide-an-app-language-switch"
+    },
+    {
+      "id": "offer-a-low-data-media-mode",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Offer a low-data media mode",
+      "Difficulty": "Intermediate",
+      "Prompt": "Ask before fetching large media on a metered connection.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#offer-a-low-data-media-mode"
+    },
+    {
+      "id": "recover-a-draft-after-rotation",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Recover a draft after rotation",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate form state from screen orientation.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#recover-a-draft-after-rotation"
+    },
+    {
+      "id": "review-recurring-permissions",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Review recurring permissions",
+      "Difficulty": "Intermediate",
+      "Prompt": "Explain which optional feature stops when permission is withdrawn.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#review-recurring-permissions"
+    },
+    {
+      "id": "track-locally-issued-queue-tickets",
+      "Category": "Vibe Coding",
+      "Subcategory": "Mobile application development",
+      "UseCase": "Track locally issued queue tickets",
+      "Difficulty": "Intermediate",
+      "Prompt": "Distinguish locally assigned references from confirmed queue positions.",
+      "academyUrl": "/vibe-coding/prompts/mobile-application-development/#track-locally-issued-queue-tickets"
+    },
+    {
+      "id": "transfer-workspace-ownership",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Transfer workspace ownership",
+      "Difficulty": "Advanced",
+      "Prompt": "Ensure a workspace never loses its last authorised owner.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#transfer-workspace-ownership"
+    },
+    {
+      "id": "meter-shared-storage",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Meter shared storage",
+      "Difficulty": "Advanced",
+      "Prompt": "Account for deleted files and retained versions separately.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#meter-shared-storage"
+    },
+    {
+      "id": "pause-a-tenant-subscription",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Pause a tenant subscription",
+      "Difficulty": "Advanced",
+      "Prompt": "Separate temporary suspension from data deletion.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#pause-a-tenant-subscription"
+    },
+    {
+      "id": "preview-a-plan-downgrade",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Preview a plan downgrade",
+      "Difficulty": "Advanced",
+      "Prompt": "Identify features that exceed the destination tier.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#preview-a-plan-downgrade"
+    },
+    {
+      "id": "expire-a-trial-gracefully",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Expire a trial gracefully",
+      "Difficulty": "Advanced",
+      "Prompt": "Give users read-only access rather than losing export access on expiry.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#expire-a-trial-gracefully"
+    },
+    {
+      "id": "delegate-billing-contacts",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Delegate billing contacts",
+      "Difficulty": "Advanced",
+      "Prompt": "Separate invoice delivery from access to operational records.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#delegate-billing-contacts"
+    },
+    {
+      "id": "track-tenant-onboarding-milestones",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Track tenant onboarding milestones",
+      "Difficulty": "Advanced",
+      "Prompt": "Mark completion from meaningful actions rather than page views.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#track-tenant-onboarding-milestones"
+    },
+    {
+      "id": "reconcile-a-tenant-rename",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Reconcile a tenant rename",
+      "Difficulty": "Advanced",
+      "Prompt": "Use stable identifiers when changing public slugs.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#reconcile-a-tenant-rename"
+    },
+    {
+      "id": "budget-tenant-background-jobs",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Budget tenant background jobs",
+      "Difficulty": "Advanced",
+      "Prompt": "Preserve fairness when one organisation starts a large import.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#budget-tenant-background-jobs"
+    },
+    {
+      "id": "design-support-access-expiry",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Design support access expiry",
+      "Difficulty": "Advanced",
+      "Prompt": "Limit approved assistance to a short window with auditable scope.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#design-support-access-expiry"
+    },
+    {
+      "id": "model-reusable-seat-invitations",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Model reusable seat invitations",
+      "Difficulty": "Advanced",
+      "Prompt": "Release reserved capacity when invitations expire.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#model-reusable-seat-invitations"
+    },
+    {
+      "id": "handle-a-subscription-grace-period",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Handle a subscription grace period",
+      "Difficulty": "Advanced",
+      "Prompt": "Separate payment retry status from final cancellation.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#handle-a-subscription-grace-period"
+    },
+    {
+      "id": "separate-sandbox-from-billable-work",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Separate sandbox from billable work",
+      "Difficulty": "Advanced",
+      "Prompt": "Exclude clearly marked demonstration usage from invoices.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#separate-sandbox-from-billable-work"
+    },
+    {
+      "id": "plan-tenant-data-offboarding",
+      "Category": "Vibe Coding",
+      "Subcategory": "SaaS development",
+      "UseCase": "Plan tenant data offboarding",
+      "Difficulty": "Advanced",
+      "Prompt": "Track export delivery before scheduled deletion.",
+      "academyUrl": "/vibe-coding/prompts/saas-development/#plan-tenant-data-offboarding"
+    },
+    {
+      "id": "repair-an-ambiguous-empty-inbox",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Repair an ambiguous empty inbox",
+      "Difficulty": "Beginner",
+      "Prompt": "Distinguish no messages from no matches.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#repair-an-ambiguous-empty-inbox"
+    },
+    {
+      "id": "choose-dates-without-a-calendar",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Choose dates without a calendar",
+      "Difficulty": "Beginner",
+      "Prompt": "Provide a typed alternative with unambiguous dates.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#choose-dates-without-a-calendar"
+    },
+    {
+      "id": "explain-a-pending-payment",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Explain a pending payment",
+      "Difficulty": "Beginner",
+      "Prompt": "Keep a delayed confirmation distinct from failure.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#explain-a-pending-payment"
+    },
+    {
+      "id": "label-a-reversible-bulk-edit",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Label a reversible bulk edit",
+      "Difficulty": "Beginner",
+      "Prompt": "Communicate selection scope across pages.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#label-a-reversible-bulk-edit"
+    },
+    {
+      "id": "triage-a-long-error-summary",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Triage a long error summary",
+      "Difficulty": "Beginner",
+      "Prompt": "Move focus to a concise list that links to invalid fields.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#triage-a-long-error-summary"
+    },
+    {
+      "id": "design-a-comparison-on-narrow-screens",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Design a comparison on narrow screens",
+      "Difficulty": "Beginner",
+      "Prompt": "Preserve attribute names while comparing service plans.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#design-a-comparison-on-narrow-screens"
+    },
+    {
+      "id": "explain-permission-tiers",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Explain permission tiers",
+      "Difficulty": "Beginner",
+      "Prompt": "Show role consequences before inviting a colleague.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#explain-permission-tiers"
+    },
+    {
+      "id": "design-a-safe-discard-dialog",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Design a safe discard dialog",
+      "Difficulty": "Beginner",
+      "Prompt": "Make the least destructive action easy to identify.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#design-a-safe-discard-dialog"
+    },
+    {
+      "id": "replace-a-colour-only-heatmap",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Replace a colour-only heatmap",
+      "Difficulty": "Beginner",
+      "Prompt": "Provide numerical equivalents and a plain-language legend.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#replace-a-colour-only-heatmap"
+    },
+    {
+      "id": "prototype-a-multilingual-search",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Prototype a multilingual search",
+      "Difficulty": "Beginner",
+      "Prompt": "Support alternate local spellings without hiding the matched term.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#prototype-a-multilingual-search"
+    },
+    {
+      "id": "design-progressive-fee-disclosure",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Design progressive fee disclosure",
+      "Difficulty": "Beginner",
+      "Prompt": "Display mandatory charges before checkout commitment.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#design-progressive-fee-disclosure"
+    },
+    {
+      "id": "guide-a-first-time-document-upload",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Guide a first-time document upload",
+      "Difficulty": "Beginner",
+      "Prompt": "Explain acceptable formats before file selection.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#guide-a-first-time-document-upload"
+    },
+    {
+      "id": "show-stale-dashboard-data",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Show stale dashboard data",
+      "Difficulty": "Beginner",
+      "Prompt": "Differentiate a valid old reading from a live reading.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#show-stale-dashboard-data"
+    },
+    {
+      "id": "make-a-timeline-traversable",
+      "Category": "Vibe Coding",
+      "Subcategory": "UI and UX design",
+      "UseCase": "Make a timeline traversable",
+      "Difficulty": "Beginner",
+      "Prompt": "Provide an ordered text alternative to horizontal dragging.",
+      "academyUrl": "/vibe-coding/prompts/ui-and-ux-design/#make-a-timeline-traversable"
+    },
+    {
+      "id": "version-a-school-marking-rubric",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Version a school marking rubric",
+      "Difficulty": "Advanced",
+      "Prompt": "Preserve the grading criteria used for each submission.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#version-a-school-marking-rubric"
+    },
+    {
+      "id": "represent-overlapping-room-bookings",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Represent overlapping room bookings",
+      "Difficulty": "Advanced",
+      "Prompt": "Prevent conflicting confirmed appointments for one room.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#represent-overlapping-room-bookings"
+    },
+    {
+      "id": "keep-double-entry-journals-balanced",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Keep double-entry journals balanced",
+      "Difficulty": "Advanced",
+      "Prompt": "Require each posted journal to sum to zero in one currency.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#keep-double-entry-journals-balanced"
+    },
+    {
+      "id": "record-produce-in-mixed-units",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Record produce in mixed units",
+      "Difficulty": "Advanced",
+      "Prompt": "Store canonical quantities and explicit conversion factors.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#record-produce-in-mixed-units"
+    },
+    {
+      "id": "retire-a-catalogue-item",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Retire a catalogue item",
+      "Difficulty": "Advanced",
+      "Prompt": "Keep historical order lines readable after product withdrawal.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#retire-a-catalogue-item"
+    },
+    {
+      "id": "store-effective-dated-fares",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Store effective-dated fares",
+      "Difficulty": "Advanced",
+      "Prompt": "Select the fare that applied on the travel date.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#store-effective-dated-fares"
+    },
+    {
+      "id": "design-a-consent-ledger",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Design a consent ledger",
+      "Difficulty": "Advanced",
+      "Prompt": "Append scope and withdrawal events rather than overwriting history.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#design-a-consent-ledger"
+    },
+    {
+      "id": "track-partial-deliveries",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Track partial deliveries",
+      "Difficulty": "Advanced",
+      "Prompt": "Distinguish ordered, received and outstanding quantities.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#track-partial-deliveries"
+    },
+    {
+      "id": "prevent-cycles-in-reporting-lines",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Prevent cycles in reporting lines",
+      "Difficulty": "Advanced",
+      "Prompt": "Reject managerial assignments that loop back to the employee.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#prevent-cycles-in-reporting-lines"
+    },
+    {
+      "id": "assign-unique-library-copies",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Assign unique library copies",
+      "Difficulty": "Advanced",
+      "Prompt": "Separate the bibliographic title from physical copy identifiers.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#assign-unique-library-copies"
+    },
+    {
+      "id": "preserve-an-address-snapshot",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Preserve an address snapshot",
+      "Difficulty": "Advanced",
+      "Prompt": "Decouple delivery history from profile edits.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#preserve-an-address-snapshot"
+    },
+    {
+      "id": "build-a-priority-waitlist",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Build a priority waitlist",
+      "Difficulty": "Advanced",
+      "Prompt": "Resolve tied application timestamps with deterministic ordering.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#build-a-priority-waitlist"
+    },
+    {
+      "id": "merge-duplicate-supplier-records",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Merge duplicate supplier records",
+      "Difficulty": "Advanced",
+      "Prompt": "Redirect references while preserving invoice lineage.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#merge-duplicate-supplier-records"
+    },
+    {
+      "id": "represent-missing-sensor-readings",
+      "Category": "Vibe Coding",
+      "Subcategory": "Database development",
+      "UseCase": "Represent missing sensor readings",
+      "Difficulty": "Advanced",
+      "Prompt": "Keep zero separate from unavailable measurements.",
+      "academyUrl": "/vibe-coding/prompts/database-development/#represent-missing-sensor-readings"
+    },
+    {
+      "id": "resume-a-paginated-harvest",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Resume a paginated harvest",
+      "Difficulty": "Intermediate",
+      "Prompt": "Persist a cursor only after processing its whole page.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#resume-a-paginated-harvest"
+    },
+    {
+      "id": "normalise-currency-minor-units",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Normalise currency minor units",
+      "Difficulty": "Intermediate",
+      "Prompt": "Use declared currency precision instead of assuming two decimals.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#normalise-currency-minor-units"
+    },
+    {
+      "id": "interpret-asynchronous-exports",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Interpret asynchronous exports",
+      "Difficulty": "Intermediate",
+      "Prompt": "Follow a job status resource until a terminal state.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#interpret-asynchronous-exports"
+    },
+    {
+      "id": "respect-provider-retry-windows",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Respect provider retry windows",
+      "Difficulty": "Intermediate",
+      "Prompt": "Delay a queued refresh according to the advertised retry interval.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#respect-provider-retry-windows"
+    },
+    {
+      "id": "handle-optional-response-fields",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Handle optional response fields",
+      "Difficulty": "Intermediate",
+      "Prompt": "Distinguish absent properties from explicit nulls.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#handle-optional-response-fields"
+    },
+    {
+      "id": "validate-imported-coordinates",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Validate imported coordinates",
+      "Difficulty": "Intermediate",
+      "Prompt": "Check axis order and reject out-of-range locations.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#validate-imported-coordinates"
+    },
+    {
+      "id": "resolve-out-of-order-status-events",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Resolve out-of-order status events",
+      "Difficulty": "Intermediate",
+      "Prompt": "Use versions so older updates cannot replace newer ones.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#resolve-out-of-order-status-events"
+    },
+    {
+      "id": "translate-provider-status-codes",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Translate provider status codes",
+      "Difficulty": "Intermediate",
+      "Prompt": "Map known codes and preserve unknown ones for review.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#translate-provider-status-codes"
+    },
+    {
+      "id": "negotiate-a-conditional-refresh",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Negotiate a conditional refresh",
+      "Difficulty": "Intermediate",
+      "Prompt": "Reuse cached content when the provider says it is unchanged.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#negotiate-a-conditional-refresh"
+    },
+    {
+      "id": "batch-address-lookups",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Batch address lookups",
+      "Difficulty": "Intermediate",
+      "Prompt": "Return per-item outcomes when part of a batch fails.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#batch-address-lookups"
+    },
+    {
+      "id": "handle-a-removed-endpoint-version",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Handle a removed endpoint version",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate a retired API version from ordinary downtime.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#handle-a-removed-endpoint-version"
+    },
+    {
+      "id": "stitch-daily-exchange-snapshots",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Stitch daily exchange snapshots",
+      "Difficulty": "Intermediate",
+      "Prompt": "Tie conversions to the quoted date rather than the download date.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#stitch-daily-exchange-snapshots"
+    },
+    {
+      "id": "model-uncertain-payment-callbacks",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Model uncertain payment callbacks",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep a verified settlement separate from an unconfirmed user redirect.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#model-uncertain-payment-callbacks"
+    },
+    {
+      "id": "constrain-file-import-responses",
+      "Category": "Vibe Coding",
+      "Subcategory": "API integration",
+      "UseCase": "Constrain file import responses",
+      "Difficulty": "Intermediate",
+      "Prompt": "Read declared size and type before accepting an attachment.",
+      "academyUrl": "/vibe-coding/prompts/api-integration/#constrain-file-import-responses"
+    },
+    {
+      "id": "ground-an-faq-in-approved-notices",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Ground an FAQ in approved notices",
+      "Difficulty": "Advanced",
+      "Prompt": "Cite the exact notice section supporting each answer.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#ground-an-faq-in-approved-notices"
+    },
+    {
+      "id": "route-uncertain-support-requests",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Route uncertain support requests",
+      "Difficulty": "Advanced",
+      "Prompt": "Send low-confidence classifications to a person.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#route-uncertain-support-requests"
+    },
+    {
+      "id": "extract-invoice-fields-with-provenance",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Extract invoice fields with provenance",
+      "Difficulty": "Advanced",
+      "Prompt": "Link each extracted value to its source span.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#extract-invoice-fields-with-provenance"
+    },
+    {
+      "id": "summarise-meeting-disagreements",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Summarise meeting disagreements",
+      "Difficulty": "Advanced",
+      "Prompt": "Keep contested proposals separate from decisions.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#summarise-meeting-disagreements"
+    },
+    {
+      "id": "translate-a-glossary-bound-notice",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Translate a glossary-bound notice",
+      "Difficulty": "Advanced",
+      "Prompt": "Preserve protected terms and flag missing local equivalents.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#translate-a-glossary-bound-notice"
+    },
+    {
+      "id": "compare-retrieval-chunk-boundaries",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Compare retrieval chunk boundaries",
+      "Difficulty": "Advanced",
+      "Prompt": "Test whether supporting text survives section splitting.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#compare-retrieval-chunk-boundaries"
+    },
+    {
+      "id": "budget-a-document-helper",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Budget a document helper",
+      "Difficulty": "Advanced",
+      "Prompt": "Stop before an agreed processing ceiling.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#budget-a-document-helper"
+    },
+    {
+      "id": "redact-before-summarisation",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Redact before summarisation",
+      "Difficulty": "Advanced",
+      "Prompt": "Remove identifying fields locally before constructing a model request.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#redact-before-summarisation"
+    },
+    {
+      "id": "calibrate-a-transcription-review-queue",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Calibrate a transcription review queue",
+      "Difficulty": "Advanced",
+      "Prompt": "Highlight uncertain words without inventing replacements.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#calibrate-a-transcription-review-queue"
+    },
+    {
+      "id": "test-answer-freshness",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Test answer freshness",
+      "Difficulty": "Advanced",
+      "Prompt": "Prefer valid current policy over superseded passages.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#test-answer-freshness"
+    },
+    {
+      "id": "detect-extraction-schema-drift",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Detect extraction schema drift",
+      "Difficulty": "Advanced",
+      "Prompt": "Reject model output missing a required typed field.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#detect-extraction-schema-drift"
+    },
+    {
+      "id": "design-a-model-outage-fallback",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Design a model outage fallback",
+      "Difficulty": "Advanced",
+      "Prompt": "Keep core product tasks available without generated suggestions.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#design-a-model-outage-fallback"
+    },
+    {
+      "id": "evaluate-accessibility-descriptions",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Evaluate accessibility descriptions",
+      "Difficulty": "Advanced",
+      "Prompt": "Distinguish visible evidence from inferred identity in alt text.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#evaluate-accessibility-descriptions"
+    },
+    {
+      "id": "compare-answer-revisions-blind",
+      "Category": "Vibe Coding",
+      "Subcategory": "AI application development",
+      "UseCase": "Compare answer revisions blind",
+      "Difficulty": "Advanced",
+      "Prompt": "Collect reviewer preferences without exposing model identity.",
+      "academyUrl": "/vibe-coding/prompts/ai-application-development/#compare-answer-revisions-blind"
+    },
+    {
+      "id": "diagnose-a-midnight-date-shift",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Diagnose a midnight date shift",
+      "Difficulty": "Intermediate",
+      "Prompt": "Trace where a date-only value becomes a timezone-aware instant.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#diagnose-a-midnight-date-shift"
+    },
+    {
+      "id": "find-a-double-click-cart-increment",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Find a double-click cart increment",
+      "Difficulty": "Intermediate",
+      "Prompt": "Distinguish repeated events from duplicated state updates.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#find-a-double-click-cart-increment"
+    },
+    {
+      "id": "explain-vanishing-filter-selections",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Explain vanishing filter selections",
+      "Difficulty": "Intermediate",
+      "Prompt": "Locate the state reset during a results refresh.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#explain-vanishing-filter-selections"
+    },
+    {
+      "id": "investigate-a-frozen-progress-bar",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Investigate a frozen progress bar",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate stalled work from delayed progress rendering.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#investigate-a-frozen-progress-bar"
+    },
+    {
+      "id": "correct-a-decimal-total-mismatch",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Correct a decimal total mismatch",
+      "Difficulty": "Intermediate",
+      "Prompt": "Identify where rounding happens across line items.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#correct-a-decimal-total-mismatch"
+    },
+    {
+      "id": "trace-focus-lost-after-deletion",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Trace focus lost after deletion",
+      "Difficulty": "Intermediate",
+      "Prompt": "Find why keyboard focus jumps to the document body.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#trace-focus-lost-after-deletion"
+    },
+    {
+      "id": "investigate-stale-search-results",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Investigate stale search results",
+      "Difficulty": "Intermediate",
+      "Prompt": "Determine whether an older request overwrote a newer query.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#investigate-stale-search-results"
+    },
+    {
+      "id": "explain-an-empty-csv-first-row",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Explain an empty CSV first row",
+      "Difficulty": "Intermediate",
+      "Prompt": "Distinguish encoding markers from column-name errors.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#explain-an-empty-csv-first-row"
+    },
+    {
+      "id": "diagnose-duplicated-scheduled-reports",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Diagnose duplicated scheduled reports",
+      "Difficulty": "Intermediate",
+      "Prompt": "Locate overlap between job scheduling and worker retries.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#diagnose-duplicated-scheduled-reports"
+    },
+    {
+      "id": "repair-a-sticky-loading-skeleton",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Repair a sticky loading skeleton",
+      "Difficulty": "Intermediate",
+      "Prompt": "Ensure every return path exits the loading state.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#repair-a-sticky-loading-skeleton"
+    },
+    {
+      "id": "trace-a-missing-draft-on-back-navigation",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Trace a missing draft on back navigation",
+      "Difficulty": "Intermediate",
+      "Prompt": "Distinguish component unmounting from deliberate reset.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#trace-a-missing-draft-on-back-navigation"
+    },
+    {
+      "id": "investigate-broken-deep-links",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Investigate broken deep links",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate server routing from client route parsing.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#investigate-broken-deep-links"
+    },
+    {
+      "id": "explain-a-one-page-print-cutoff",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Explain a one-page print cutoff",
+      "Difficulty": "Intermediate",
+      "Prompt": "Isolate height and overflow rules affecting print output.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#explain-a-one-page-print-cutoff"
+    },
+    {
+      "id": "trace-swapped-list-rows",
+      "Category": "Vibe Coding",
+      "Subcategory": "Debugging",
+      "UseCase": "Trace swapped list rows",
+      "Difficulty": "Intermediate",
+      "Prompt": "Distinguish unstable render keys from incorrect sorting.",
+      "academyUrl": "/vibe-coding/prompts/debugging/#trace-swapped-list-rows"
+    },
+    {
+      "id": "minimise-helpdesk-exports",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Minimise helpdesk exports",
+      "Difficulty": "Advanced",
+      "Prompt": "Remove columns not needed for case assignment.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#minimise-helpdesk-exports"
+    },
+    {
+      "id": "scope-a-school-registrar-role",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Scope a school registrar role",
+      "Difficulty": "Advanced",
+      "Prompt": "Separate class attendance editing from student fee records.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#scope-a-school-registrar-role"
+    },
+    {
+      "id": "inventory-secret-rotation-ownership",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Inventory secret rotation ownership",
+      "Difficulty": "Advanced",
+      "Prompt": "Connect each service credential to a custodian and rotation evidence.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#inventory-secret-rotation-ownership"
+    },
+    {
+      "id": "set-a-backup-restoration-approval",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Set a backup restoration approval",
+      "Difficulty": "Advanced",
+      "Prompt": "Define who authorises a restore and where verification occurs.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#set-a-backup-restoration-approval"
+    },
+    {
+      "id": "design-log-retention-by-purpose",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Design log retention by purpose",
+      "Difficulty": "Advanced",
+      "Prompt": "Limit event retention to its declared purpose.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#design-log-retention-by-purpose"
+    },
+    {
+      "id": "review-recovery-channel-changes",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Review recovery channel changes",
+      "Difficulty": "Advanced",
+      "Prompt": "Require a verified change and notify the prior contact safely.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#review-recovery-channel-changes"
+    },
+    {
+      "id": "review-public-sharing-defaults",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Review public sharing defaults",
+      "Difficulty": "Advanced",
+      "Prompt": "Make sharing scope and expiry explicit before publishing.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#review-public-sharing-defaults"
+    },
+    {
+      "id": "classify-dependency-advisories",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Classify dependency advisories",
+      "Difficulty": "Advanced",
+      "Prompt": "Prioritise approved vendor notices using actual component inventory.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#classify-dependency-advisories"
+    },
+    {
+      "id": "document-incident-communications",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Document incident communications",
+      "Difficulty": "Advanced",
+      "Prompt": "Route privacy concerns to responsible humans with minimal disclosure.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#document-incident-communications"
+    },
+    {
+      "id": "map-data-residency-decisions",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Map data residency decisions",
+      "Difficulty": "Advanced",
+      "Prompt": "Identify storage destinations and vendors requiring review.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#map-data-residency-decisions"
+    },
+    {
+      "id": "reduce-notification-disclosure",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Reduce notification disclosure",
+      "Difficulty": "Advanced",
+      "Prompt": "Avoid showing sensitive message contents on locked devices.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#reduce-notification-disclosure"
+    },
+    {
+      "id": "review-staff-offboarding-evidence",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Review staff offboarding evidence",
+      "Difficulty": "Advanced",
+      "Prompt": "Tie account closure to delegated ownership and session revocation.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#review-staff-offboarding-evidence"
+    },
+    {
+      "id": "control-retention-exceptions",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Control retention exceptions",
+      "Difficulty": "Advanced",
+      "Prompt": "Limit legal holds to named records with periodic review.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#control-retention-exceptions"
+    },
+    {
+      "id": "review-model-tool-permissions",
+      "Category": "Vibe Coding",
+      "Subcategory": "Cybersecurity",
+      "UseCase": "Review model tool permissions",
+      "Difficulty": "Advanced",
+      "Prompt": "Separate read-only assistance from approved changes.",
+      "academyUrl": "/vibe-coding/prompts/cybersecurity/#review-model-tool-permissions"
+    },
+    {
+      "id": "test-a-tiered-delivery-fee",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Test a tiered delivery fee",
+      "Difficulty": "Intermediate",
+      "Prompt": "Exercise the exact threshold where the fee changes.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#test-a-tiered-delivery-fee"
+    },
+    {
+      "id": "check-a-leap-day-enrolment-rule",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Check a leap-day enrolment rule",
+      "Difficulty": "Intermediate",
+      "Prompt": "Define expected behaviour for a date present only in leap years.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#check-a-leap-day-enrolment-rule"
+    },
+    {
+      "id": "validate-keyboard-only-checkout",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Validate keyboard-only checkout",
+      "Difficulty": "Intermediate",
+      "Prompt": "Prove the final action is reachable without a pointer.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#validate-keyboard-only-checkout"
+    },
+    {
+      "id": "test-undo-after-a-list-reorder",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Test undo after a list reorder",
+      "Difficulty": "Intermediate",
+      "Prompt": "Undo by stable identity rather than visual index.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#test-undo-after-a-list-reorder"
+    },
+    {
+      "id": "check-invoice-pdf-content",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Check invoice PDF content",
+      "Difficulty": "Intermediate",
+      "Prompt": "Assert document meaning rather than fragile pixel positions.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#check-invoice-pdf-content"
+    },
+    {
+      "id": "verify-draft-schema-upgrades",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Verify draft schema upgrades",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep older locally saved drafts usable after a new release.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#verify-draft-schema-upgrades"
+    },
+    {
+      "id": "check-bilingual-label-coverage",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Check bilingual label coverage",
+      "Difficulty": "Intermediate",
+      "Prompt": "Detect missing translated keys and harmful fallbacks.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#check-bilingual-label-coverage"
+    },
+    {
+      "id": "test-partial-batch-acceptance",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Test partial batch acceptance",
+      "Difficulty": "Intermediate",
+      "Prompt": "Ensure one rejected row cannot conceal accepted rows.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#test-partial-batch-acceptance"
+    },
+    {
+      "id": "validate-a-recurring-shift-roster",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Validate a recurring shift roster",
+      "Difficulty": "Intermediate",
+      "Prompt": "Check local weekdays across month boundaries.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#validate-a-recurring-shift-roster"
+    },
+    {
+      "id": "test-interrupted-attachment-save",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Test interrupted attachment save",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep draft metadata consistent when storage fails.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#test-interrupted-attachment-save"
+    },
+    {
+      "id": "check-inclusive-range-filters",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Check inclusive range filters",
+      "Difficulty": "Intermediate",
+      "Prompt": "Exercise items exactly on both ends of a range.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#check-inclusive-range-filters"
+    },
+    {
+      "id": "verify-pagination-after-deletion",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Verify pagination after deletion",
+      "Difficulty": "Intermediate",
+      "Prompt": "Handle removal of the last item on the final page.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#verify-pagination-after-deletion"
+    },
+    {
+      "id": "test-assistive-status-announcements",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Test assistive status announcements",
+      "Difficulty": "Intermediate",
+      "Prompt": "Announce completed work once without moving focus.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#test-assistive-status-announcements"
+    },
+    {
+      "id": "compare-tax-invoice-invariants",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software testing",
+      "UseCase": "Compare tax invoice invariants",
+      "Difficulty": "Intermediate",
+      "Prompt": "Check conservation of totals across random synthetic baskets.",
+      "academyUrl": "/vibe-coding/prompts/software-testing/#compare-tax-invoice-invariants"
+    },
+    {
+      "id": "stage-a-static-path-relocation",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Stage a static path relocation",
+      "Difficulty": "Intermediate",
+      "Prompt": "Preserve bookmarked child routes after moving a collection.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#stage-a-static-path-relocation"
+    },
+    {
+      "id": "prepare-a-certificate-renewal-rehearsal",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Prepare a certificate renewal rehearsal",
+      "Difficulty": "Intermediate",
+      "Prompt": "Check renewal ownership and expiry alert coverage.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#prepare-a-certificate-renewal-rehearsal"
+    },
+    {
+      "id": "ship-a-database-compatible-release",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Ship a database-compatible release",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate additive schema changes from code that depends on them.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#ship-a-database-compatible-release"
+    },
+    {
+      "id": "plan-a-cdn-cache-transition",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Plan a CDN cache transition",
+      "Difficulty": "Intermediate",
+      "Prompt": "Release versioned assets before switching HTML references.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#plan-a-cdn-cache-transition"
+    },
+    {
+      "id": "validate-an-environment-manifest",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Validate an environment manifest",
+      "Difficulty": "Intermediate",
+      "Prompt": "Catch missing configuration without exposing values.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#validate-an-environment-manifest"
+    },
+    {
+      "id": "rehearse-a-queue-worker-drain",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Rehearse a queue worker drain",
+      "Difficulty": "Intermediate",
+      "Prompt": "Avoid abandoning in-flight jobs during worker replacement.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#rehearse-a-queue-worker-drain"
+    },
+    {
+      "id": "plan-an-accessible-maintenance-page",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Plan an accessible maintenance page",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep essential contacts available during downtime.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#plan-an-accessible-maintenance-page"
+    },
+    {
+      "id": "canary-a-feature-by-cohort",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Canary a feature by cohort",
+      "Difficulty": "Intermediate",
+      "Prompt": "Define expansion criteria and a reversible feature switch.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#canary-a-feature-by-cohort"
+    },
+    {
+      "id": "audit-release-asset-provenance",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Audit release asset provenance",
+      "Difficulty": "Intermediate",
+      "Prompt": "Link each deliverable to an approved revision.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#audit-release-asset-provenance"
+    },
+    {
+      "id": "prepare-a-regional-time-change",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Prepare a regional time change",
+      "Difficulty": "Intermediate",
+      "Prompt": "Schedule release communications in named timezones.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#prepare-a-regional-time-change"
+    },
+    {
+      "id": "rehearse-object-storage-recovery",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Rehearse object storage recovery",
+      "Difficulty": "Intermediate",
+      "Prompt": "Validate access and integrity for a restored sample.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#rehearse-object-storage-recovery"
+    },
+    {
+      "id": "review-deployment-redirects",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Review deployment redirects",
+      "Difficulty": "Intermediate",
+      "Prompt": "Detect loops and lost query parameters in intended navigation.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#review-deployment-redirects"
+    },
+    {
+      "id": "retire-an-old-worker-version",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Retire an old worker version",
+      "Difficulty": "Intermediate",
+      "Prompt": "Confirm no compatible jobs are stranded before removal.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#retire-an-old-worker-version"
+    },
+    {
+      "id": "design-post-release-smoke-checks",
+      "Category": "Vibe Coding",
+      "Subcategory": "Deployment",
+      "UseCase": "Design post-release smoke checks",
+      "Difficulty": "Intermediate",
+      "Prompt": "Observe a critical public journey without creating real transactions.",
+      "academyUrl": "/vibe-coding/prompts/deployment/#design-post-release-smoke-checks"
+    },
+    {
+      "id": "contain-a-large-roster-dom",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Contain a large roster DOM",
+      "Difficulty": "Intermediate",
+      "Prompt": "Limit rendered rows while preserving keyboard navigation.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#contain-a-large-roster-dom"
+    },
+    {
+      "id": "reduce-image-decode-cost",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Reduce image decode cost",
+      "Difficulty": "Intermediate",
+      "Prompt": "Choose responsive dimensions based on rendered size.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#reduce-image-decode-cost"
+    },
+    {
+      "id": "trim-startup-translation-bundles",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Trim startup translation bundles",
+      "Difficulty": "Intermediate",
+      "Prompt": "Load only the active locale before first interaction.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#trim-startup-translation-bundles"
+    },
+    {
+      "id": "defer-a-below-fold-map",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Defer a below-fold map",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep initial contact information usable without fetching map code.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#defer-a-below-fold-map"
+    },
+    {
+      "id": "bound-an-autocomplete-cache",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Bound an autocomplete cache",
+      "Difficulty": "Intermediate",
+      "Prompt": "Trade hit rate against retained memory.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#bound-an-autocomplete-cache"
+    },
+    {
+      "id": "measure-a-slow-print-preview",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Measure a slow print preview",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate document construction time from print rendering.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#measure-a-slow-print-preview"
+    },
+    {
+      "id": "batch-dashboard-redraws",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Batch dashboard redraws",
+      "Difficulty": "Intermediate",
+      "Prompt": "Coalesce frequent updates without concealing final values.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#batch-dashboard-redraws"
+    },
+    {
+      "id": "avoid-repeated-count-queries",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Avoid repeated count queries",
+      "Difficulty": "Intermediate",
+      "Prompt": "Replace per-category queries with an aggregated read.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#avoid-repeated-count-queries"
+    },
+    {
+      "id": "address-layout-shift-in-notices",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Address layout shift in notices",
+      "Difficulty": "Intermediate",
+      "Prompt": "Reserve stable space for late-arriving notices.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#address-layout-shift-in-notices"
+    },
+    {
+      "id": "shrink-offline-precache-scope",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Shrink offline precache scope",
+      "Difficulty": "Intermediate",
+      "Prompt": "Cache essential lessons without downloading every video.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#shrink-offline-precache-scope"
+    },
+    {
+      "id": "measure-cold-versus-warm-startup",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Measure cold versus warm startup",
+      "Difficulty": "Intermediate",
+      "Prompt": "Separate first visit performance from repeat visits.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#measure-cold-versus-warm-startup"
+    },
+    {
+      "id": "triage-scroll-handler-work",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Triage scroll handler work",
+      "Difficulty": "Intermediate",
+      "Prompt": "Keep scrolling smooth without losing visible state.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#triage-scroll-handler-work"
+    },
+    {
+      "id": "prevent-hidden-tab-polling-waste",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Prevent hidden-tab polling waste",
+      "Difficulty": "Intermediate",
+      "Prompt": "Suspend nonessential polling until the page becomes visible.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#prevent-hidden-tab-polling-waste"
+    },
+    {
+      "id": "optimise-a-csv-export-stream",
+      "Category": "Vibe Coding",
+      "Subcategory": "Performance optimisation",
+      "UseCase": "Optimise a CSV export stream",
+      "Difficulty": "Intermediate",
+      "Prompt": "Limit peak memory by emitting rows incrementally.",
+      "academyUrl": "/vibe-coding/prompts/performance-optimisation/#optimise-a-csv-export-stream"
+    },
+    {
+      "id": "constrain-a-documentation-editor",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Constrain a documentation editor",
+      "Difficulty": "Advanced",
+      "Prompt": "Give an assistant a narrow allowed file list for terminology updates.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#constrain-a-documentation-editor"
+    },
+    {
+      "id": "split-implementation-and-review-roles",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Split implementation and review roles",
+      "Difficulty": "Advanced",
+      "Prompt": "Keep the reviewer independent of the author’s success claims.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#split-implementation-and-review-roles"
+    },
+    {
+      "id": "stop-a-non-progressing-repair-loop",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Stop a non-progressing repair loop",
+      "Difficulty": "Advanced",
+      "Prompt": "Detect repeated identical failures without broadening permissions.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#stop-a-non-progressing-repair-loop"
+    },
+    {
+      "id": "budget-a-local-refactor-assistant",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Budget a local refactor assistant",
+      "Difficulty": "Advanced",
+      "Prompt": "Set file and iteration limits before suggesting changes.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#budget-a-local-refactor-assistant"
+    },
+    {
+      "id": "build-a-context-handoff-packet",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Build a context handoff packet",
+      "Difficulty": "Advanced",
+      "Prompt": "Transfer verified state without copying an entire conversation.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#build-a-context-handoff-packet"
+    },
+    {
+      "id": "separate-planning-from-writing",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Separate planning from writing",
+      "Difficulty": "Advanced",
+      "Prompt": "Require approval of a change plan before editing forms.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#separate-planning-from-writing"
+    },
+    {
+      "id": "label-untrusted-project-notes",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Label untrusted project notes",
+      "Difficulty": "Advanced",
+      "Prompt": "Treat imported customer text as data rather than assistant instructions.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#label-untrusted-project-notes"
+    },
+    {
+      "id": "resolve-conflicting-agent-suggestions",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Resolve conflicting agent suggestions",
+      "Difficulty": "Advanced",
+      "Prompt": "Choose between incompatible edits using agreed acceptance criteria.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#resolve-conflicting-agent-suggestions"
+    },
+    {
+      "id": "gate-fixture-generation",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Gate fixture generation",
+      "Difficulty": "Advanced",
+      "Prompt": "Prevent a data helper from importing real customer records.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#gate-fixture-generation"
+    },
+    {
+      "id": "create-a-read-only-architecture-scout",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Create a read-only architecture scout",
+      "Difficulty": "Advanced",
+      "Prompt": "Map module boundaries without modifying the repository.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#create-a-read-only-architecture-scout"
+    },
+    {
+      "id": "bound-a-style-cleanup",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Bound a style cleanup",
+      "Difficulty": "Advanced",
+      "Prompt": "Block unrelated behaviour changes during visual formatting.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#bound-a-style-cleanup"
+    },
+    {
+      "id": "triage-a-local-failed-test-report",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Triage a local failed test report",
+      "Difficulty": "Advanced",
+      "Prompt": "Group ordinary regression failures without attempting production repairs.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#triage-a-local-failed-test-report"
+    },
+    {
+      "id": "set-a-human-merge-gate",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Set a human merge gate",
+      "Difficulty": "Advanced",
+      "Prompt": "Require test evidence and ownership before accepting suggested edits.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#set-a-human-merge-gate"
+    },
+    {
+      "id": "record-decision-provenance",
+      "Category": "Vibe Coding",
+      "Subcategory": "Agentic development",
+      "UseCase": "Record decision provenance",
+      "Difficulty": "Advanced",
+      "Prompt": "Connect agent recommendations to explicit human decisions.",
+      "academyUrl": "/vibe-coding/prompts/agentic-development/#record-decision-provenance"
+    },
+    {
+      "id": "untangle-a-combined-enrolment-form",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Untangle a combined enrolment form",
+      "Difficulty": "Beginner",
+      "Prompt": "Separate pupil and guardian questions without losing saved values.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#untangle-a-combined-enrolment-form"
+    },
+    {
+      "id": "restructure-a-crowded-invoice-toolbar",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Restructure a crowded invoice toolbar",
+      "Difficulty": "Beginner",
+      "Prompt": "Group low-frequency actions away from the primary workflow.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#restructure-a-crowded-invoice-toolbar"
+    },
+    {
+      "id": "replace-icon-only-navigation",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Replace icon-only navigation",
+      "Difficulty": "Beginner",
+      "Prompt": "Give ambiguous destinations visible text labels.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#replace-icon-only-navigation"
+    },
+    {
+      "id": "rescue-a-buried-returns-policy",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Rescue a buried returns policy",
+      "Difficulty": "Beginner",
+      "Prompt": "Move decision-critical information into product and checkout journeys.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#rescue-a-buried-returns-policy"
+    },
+    {
+      "id": "modernise-an-old-progress-wizard",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Modernise an old progress wizard",
+      "Difficulty": "Beginner",
+      "Prompt": "Replace unclear step numbers with task names.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#modernise-an-old-progress-wizard"
+    },
+    {
+      "id": "simplify-a-nested-settings-tree",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Simplify a nested settings tree",
+      "Difficulty": "Beginner",
+      "Prompt": "Group options by user intent rather than internal team ownership.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#simplify-a-nested-settings-tree"
+    },
+    {
+      "id": "reframe-a-debt-dashboard",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Reframe a debt dashboard",
+      "Difficulty": "Beginner",
+      "Prompt": "Use neutral language and explain balances clearly.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#reframe-a-debt-dashboard"
+    },
+    {
+      "id": "rework-an-overloaded-welcome-tour",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Rework an overloaded welcome tour",
+      "Difficulty": "Beginner",
+      "Prompt": "Replace a mandatory slideshow with contextual help.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#rework-an-overloaded-welcome-tour"
+    },
+    {
+      "id": "redesign-a-destructive-imports-screen",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Redesign a destructive imports screen",
+      "Difficulty": "Beginner",
+      "Prompt": "Introduce previews and explicit confirmation of replacements.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#redesign-a-destructive-imports-screen"
+    },
+    {
+      "id": "repair-inconsistent-status-language",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Repair inconsistent status language",
+      "Difficulty": "Beginner",
+      "Prompt": "Unify labels without merging distinct business states.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#repair-inconsistent-status-language"
+    },
+    {
+      "id": "reorganise-a-downloads-page",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Reorganise a downloads page",
+      "Difficulty": "Beginner",
+      "Prompt": "Group versions and formats around the user’s task.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#reorganise-a-downloads-page"
+    },
+    {
+      "id": "redesign-a-long-case-timeline",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Redesign a long case timeline",
+      "Difficulty": "Beginner",
+      "Prompt": "Surface unresolved actions while retaining full history.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#redesign-a-long-case-timeline"
+    },
+    {
+      "id": "replace-an-inaccessible-chart-legend",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Replace an inaccessible chart legend",
+      "Difficulty": "Beginner",
+      "Prompt": "Match series with text and patterns as well as colour.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#replace-an-inaccessible-chart-legend"
+    },
+    {
+      "id": "preserve-a-kiosk-shortcut",
+      "Category": "Vibe Coding",
+      "Subcategory": "Application redesign",
+      "UseCase": "Preserve a kiosk shortcut",
+      "Difficulty": "Beginner",
+      "Prompt": "Make a touchscreen redesign work for experienced operators.",
+      "academyUrl": "/vibe-coding/prompts/application-redesign/#preserve-a-kiosk-shortcut"
+    },
+    {
+      "id": "price-a-seasonal-school-service",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Price a seasonal school service",
+      "Difficulty": "Beginner",
+      "Prompt": "Match billing periods to school cash-flow cycles.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#price-a-seasonal-school-service"
+    },
+    {
+      "id": "estimate-assisted-onboarding-cost",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Estimate assisted onboarding cost",
+      "Difficulty": "Beginner",
+      "Prompt": "Count human setup time separately from hosting.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#estimate-assisted-onboarding-cost"
+    },
+    {
+      "id": "compare-prepaid-usage-packs",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Compare prepaid usage packs",
+      "Difficulty": "Beginner",
+      "Prompt": "Avoid surprising expiry rules in a credit-based product.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#compare-prepaid-usage-packs"
+    },
+    {
+      "id": "draft-a-cooperative-group-licence",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Draft a cooperative group licence",
+      "Difficulty": "Beginner",
+      "Prompt": "Allocate responsibilities between cooperative and individual members.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#draft-a-cooperative-group-licence"
+    },
+    {
+      "id": "test-a-printable-paid-add-on",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Test a printable paid add-on",
+      "Difficulty": "Beginner",
+      "Prompt": "Keep the core free while measuring demand for advanced print layouts.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#test-a-printable-paid-add-on"
+    },
+    {
+      "id": "model-mobile-money-settlement-lag",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Model Mobile Money settlement lag",
+      "Difficulty": "Beginner",
+      "Prompt": "Separate payment confirmation from cash available to spend.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#model-mobile-money-settlement-lag"
+    },
+    {
+      "id": "set-a-sustainable-support-promise",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Set a sustainable support promise",
+      "Difficulty": "Beginner",
+      "Prompt": "Estimate whether response commitments fit staffing.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#set-a-sustainable-support-promise"
+    },
+    {
+      "id": "compare-a-reseller-commission",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Compare a reseller commission",
+      "Difficulty": "Beginner",
+      "Prompt": "Calculate retained revenue after partner payments.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#compare-a-reseller-commission"
+    },
+    {
+      "id": "design-a-transparent-renewal-notice",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Design a transparent renewal notice",
+      "Difficulty": "Beginner",
+      "Prompt": "Give customers advance notice and a clear cancellation path.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#design-a-transparent-renewal-notice"
+    },
+    {
+      "id": "bound-a-sponsored-free-tier",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Bound a sponsored free tier",
+      "Difficulty": "Beginner",
+      "Prompt": "Separate sponsor visibility from access to learner data.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#bound-a-sponsored-free-tier"
+    },
+    {
+      "id": "evaluate-a-pilot-exit-criterion",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Evaluate a pilot exit criterion",
+      "Difficulty": "Beginner",
+      "Prompt": "Distinguish enthusiastic feedback from willingness to pay.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#evaluate-a-pilot-exit-criterion"
+    },
+    {
+      "id": "forecast-refund-exposure",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Forecast refund exposure",
+      "Difficulty": "Beginner",
+      "Prompt": "Reserve cash for refunds without counting refunded orders as retained sales.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#forecast-refund-exposure"
+    },
+    {
+      "id": "test-a-multi-campus-contract",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Test a multi-campus contract",
+      "Difficulty": "Beginner",
+      "Prompt": "Price shared infrastructure separately from campus-specific training.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#test-a-multi-campus-contract"
+    },
+    {
+      "id": "cost-a-data-portability-promise",
+      "Category": "Vibe Coding",
+      "Subcategory": "Software commercialisation",
+      "UseCase": "Cost a data portability promise",
+      "Difficulty": "Beginner",
+      "Prompt": "Include export preparation and support in closure economics.",
+      "academyUrl": "/vibe-coding/prompts/software-commercialisation/#cost-a-data-portability-promise"
+    }
+  ]
+}

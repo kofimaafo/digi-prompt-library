@@ -1,0 +1,1070 @@
+[
+  {
+    "topic": "foundations",
+    "id": "lFXQkBvEe0o",
+    "url": "https://www.youtube.com/watch?v=lFXQkBvEe0o",
+    "title": "Introduction to Generative AI and LLMs [Pt 1] | Generative AI for Beginners",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2024-06-25",
+    "verified": "2026-12-05T08:26:58.728304+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Curriculum",
+    "subject": "Level 1 · Foundations",
+    "learningNote": "Understand what a model contributes and what the builder still has to check."
+  },
+  {
+    "topic": "html",
+    "id": "kUMe1FH4CHE",
+    "url": "https://www.youtube.com/watch?v=kUMe1FH4CHE",
+    "title": "Learn HTML – Full Tutorial for Beginners",
+    "channel": "freeCodeCamp.org",
+    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+    "published": "2022-03-08",
+    "verified": "2026-12-05T08:27:08.537103+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Curriculum",
+    "subject": "Simulator · HTML and interface structure",
+    "learningNote": "Find the role of headings, labels and page structure before editing your simulator preview."
+  },
+  {
+    "topic": "prompting",
+    "id": "GElCu2kUlRs",
+    "url": "https://www.youtube.com/watch?v=GElCu2kUlRs",
+    "title": "Understanding Prompt Engineering Fundamentals [Pt 4] | Generative AI for Beginners",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2024-06-25",
+    "verified": "2026-12-05T08:26:58.594675+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Curriculum",
+    "subject": "Level 2 · Prompt-driven development",
+    "learningNote": "Rewrite a vague request with inputs, constraints and an observable result."
+  },
+  {
+    "topic": "library",
+    "id": "BAjzkaCdRok",
+    "url": "https://www.youtube.com/watch?v=BAjzkaCdRok",
+    "title": "Creating Advanced Prompts [Pt 5] | Generative AI for Beginners",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2024-06-25",
+    "verified": "2026-12-05T08:27:00.177622+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Curriculum",
+    "subject": "Prompt library, playground & enhancer",
+    "learningNote": "Compare a one-line request with a structured prompt and identify what makes the result easier to test."
+  },
+  {
+    "topic": "building",
+    "id": "DgUdCLX8qYQ",
+    "url": "https://www.youtube.com/watch?v=DgUdCLX8qYQ",
+    "title": "Integrating External Applications with Function Calling [Pt 11] | Generative AI for Beginners",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2024-06-25",
+    "verified": "2026-12-05T08:26:58.689165+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Curriculum",
+    "subject": "Level 3 · Functional applications",
+    "learningNote": "Distinguish a model suggesting a tool call from your application authorising it."
+  },
+  {
+    "topic": "advanced",
+    "id": "CQywdSdi5iA",
+    "url": "https://www.youtube.com/watch?v=CQywdSdi5iA",
+    "title": "The Model Context Protocol (MCP)",
+    "channel": "Anthropic",
+    "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+    "published": "2025-06-16",
+    "verified": "2026-12-05T08:26:58.732788+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Advanced",
+    "group": "Curriculum",
+    "subject": "Level 4 · Advanced development",
+    "learningNote": "Identify what a connected tool can access before granting a model permission."
+  },
+  {
+    "topic": "production",
+    "id": "ewtQY_RJrzs",
+    "url": "https://www.youtube.com/watch?v=ewtQY_RJrzs",
+    "title": "The Generative AI Application Lifecycle [Pt 14] | Generative AI for Beginners",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2024-06-25",
+    "verified": "2026-12-05T08:26:58.877511+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Curriculum",
+    "subject": "Level 5 · Production lifecycle",
+    "learningNote": "Separate a prototype milestone from a monitored release."
+  },
+  {
+    "topic": "release",
+    "id": "nZrAgov_-D8",
+    "url": "https://www.youtube.com/watch?v=nZrAgov_-D8",
+    "title": "Environments on Vercel",
+    "channel": "Vercel",
+    "channelId": "UCLq8gNoee7oXM7MvTdjyQvA",
+    "published": "2024-01-24",
+    "verified": "2026-12-05T08:27:07.277027+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Curriculum",
+    "subject": "Projects · Release environments",
+    "learningNote": "Explain why a preview deployment is not the same as a production release."
+  },
+  {
+    "topic": "responsible",
+    "id": "YOp-e1GjZdA",
+    "url": "https://www.youtube.com/watch?v=YOp-e1GjZdA",
+    "title": "Using Generative AI Responsibly [Pt 3] | Generative AI for Beginners",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2024-06-25",
+    "verified": "2026-12-05T08:26:59.115503+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Curriculum",
+    "subject": "Responsible coding · Human review",
+    "learningNote": "Identify a part of your app where a human must check an AI-generated answer."
+  },
+  {
+    "topic": "workflow",
+    "id": "kPfJ2BrBCMY",
+    "url": "https://www.youtube.com/watch?v=kPfJ2BrBCMY",
+    "title": "What Is the AI Agent Planning Design Pattern?",
+    "channel": "Microsoft Developer",
+    "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+    "published": "2025-03-24",
+    "verified": "2026-12-05T08:26:59.738374+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Curriculum",
+    "subject": "Workflow & command library · Planning",
+    "learningNote": "Convert a broad task into reviewed steps with stopping conditions."
+  },
+  {
+    "topic": "testing",
+    "id": "SLhz2KmBh2Q",
+    "url": "https://www.youtube.com/watch?v=SLhz2KmBh2Q",
+    "title": "Playwright for Beginners. Install and run tests using the CLI",
+    "channel": "Playwright",
+    "channelId": "UC46Zj8pDH5tDosqm1gd7WTg",
+    "published": "2025-08-26",
+    "verified": "2026-12-05T08:27:07.209702+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Curriculum",
+    "subject": "Assessment & capstone · Testing",
+    "learningNote": "Identify one browser journey you could turn into a repeatable end-to-end check."
+  },
+  {
+    "topic": "codex",
+    "id": "px7XlbYgk7I",
+    "url": "https://www.youtube.com/watch?v=px7XlbYgk7I",
+    "title": "Getting started with Codex",
+    "channel": "OpenAI",
+    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+    "published": "2026-01-12",
+    "verified": "2026-12-05T08:26:53.971860+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "OpenAI Codex",
+    "learningNote": "Watch alongside the written exercise: Repair a receipt total."
+  },
+  {
+    "topic": "claude-code",
+    "id": "6eBSHbLKuN0",
+    "url": "https://www.youtube.com/watch?v=6eBSHbLKuN0",
+    "title": "Mastering Claude Code in 30 minutes",
+    "channel": "Anthropic",
+    "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+    "published": "2025-05-22",
+    "verified": "2026-12-05T08:26:53.958254+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "bn",
+        "automatic": true
+      },
+      {
+        "lang": "nl-NL",
+        "automatic": true
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      },
+      {
+        "lang": "fr-FR",
+        "automatic": true
+      },
+      {
+        "lang": "de-DE",
+        "automatic": true
+      },
+      {
+        "lang": "iw",
+        "automatic": true
+      },
+      {
+        "lang": "hi",
+        "automatic": true
+      },
+      {
+        "lang": "id",
+        "automatic": true
+      },
+      {
+        "lang": "it",
+        "automatic": true
+      },
+      {
+        "lang": "ja",
+        "automatic": true
+      },
+      {
+        "lang": "ko",
+        "automatic": true
+      },
+      {
+        "lang": "ml",
+        "automatic": true
+      },
+      {
+        "lang": "pl",
+        "automatic": true
+      },
+      {
+        "lang": "pt-BR",
+        "automatic": true
+      },
+      {
+        "lang": "pa",
+        "automatic": true
+      },
+      {
+        "lang": "ru",
+        "automatic": true
+      },
+      {
+        "lang": "es-US",
+        "automatic": true
+      },
+      {
+        "lang": "uk",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Claude Code",
+    "learningNote": "Watch alongside the written exercise: Turn a duplicated menu into one list."
+  },
+  {
+    "topic": "google-ai-studio",
+    "id": "KwJwYIqDMLY",
+    "url": "https://www.youtube.com/watch?v=KwJwYIqDMLY",
+    "title": "Building an Android app in AI Studio",
+    "channel": "Google for Developers",
+    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+    "published": "2026-07-06",
+    "verified": "2026-12-05T08:26:54.127760+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "ar",
+        "automatic": true
+      },
+      {
+        "lang": "bn",
+        "automatic": true
+      },
+      {
+        "lang": "nl-NL",
+        "automatic": true
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      },
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "fr-FR",
+        "automatic": true
+      },
+      {
+        "lang": "de-DE",
+        "automatic": true
+      },
+      {
+        "lang": "iw",
+        "automatic": true
+      },
+      {
+        "lang": "hi",
+        "automatic": true
+      },
+      {
+        "lang": "id",
+        "automatic": true
+      },
+      {
+        "lang": "it",
+        "automatic": true
+      },
+      {
+        "lang": "ja",
+        "automatic": true
+      },
+      {
+        "lang": "ko",
+        "automatic": true
+      },
+      {
+        "lang": "ml",
+        "automatic": true
+      },
+      {
+        "lang": "pl",
+        "automatic": true
+      },
+      {
+        "lang": "pt-BR",
+        "automatic": true
+      },
+      {
+        "lang": "pa",
+        "automatic": true
+      },
+      {
+        "lang": "ru",
+        "automatic": true
+      },
+      {
+        "lang": "es-US",
+        "automatic": true
+      },
+      {
+        "lang": "ta",
+        "automatic": true
+      },
+      {
+        "lang": "te",
+        "automatic": true
+      },
+      {
+        "lang": "uk",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "Google AI Studio",
+    "learningNote": "Android example: compare the same prompt–preview–revise sequence with the web timetable exercise."
+  },
+  {
+    "topic": "google-antigravity",
+    "id": "9eesXjCHlOo",
+    "url": "https://www.youtube.com/watch?v=9eesXjCHlOo",
+    "title": "Google Cloud Live: Getting started with Antigravity",
+    "channel": "Google Cloud Tech",
+    "channelId": "UCJS9pqu9BzkAMNTmzNMNhvg",
+    "published": "2026-02-24",
+    "verified": "2026-12-05T08:26:53.887507+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      },
+      {
+        "lang": "en",
+        "automatic": false
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Google Antigravity",
+    "learningNote": "Watch alongside the written exercise: Plan a handover page."
+  },
+  {
+    "topic": "gemini-cli",
+    "id": "zEMXCoqJodE",
+    "url": "https://www.youtube.com/watch?v=zEMXCoqJodE",
+    "title": "AI coding with Gemini CLI - Google's terminal agentic coding tool",
+    "channel": "Google for Developers",
+    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+    "published": "2025-09-16",
+    "verified": "2026-12-05T08:26:53.847851+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Gemini CLI",
+    "learningNote": "The video predates the individual-access transition. Do not use it to determine eligibility."
+  },
+  {
+    "topic": "cursor",
+    "id": "Tv8mLrLtyxo",
+    "url": "https://www.youtube.com/watch?v=Tv8mLrLtyxo",
+    "title": "Cursor 3.0 - Full Course for Beginners",
+    "channel": "Tech With Tim",
+    "channelId": "UC4JX40jDee_tINbkjycV4Sg",
+    "published": "2026-07-29",
+    "verified": "2026-12-05T08:26:53.948304+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      },
+      {
+        "lang": "en-CA",
+        "automatic": false
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Cursor",
+    "learningNote": "Historical Cursor interface; use current setup and billing from the written guide."
+  },
+  {
+    "topic": "windsurf",
+    "id": "ObUJEGDHm34",
+    "url": "https://www.youtube.com/watch?v=ObUJEGDHm34",
+    "title": "Intro To Cascade | Windsurf University",
+    "channel": "Windsurf",
+    "channelId": "UCirYnEfIjR8L1-sM2ozb7QQ",
+    "published": "2025-06-21",
+    "verified": "2026-12-05T08:26:55.647850+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Windsurf",
+    "learningNote": "Historical Cascade interface, not current installation instructions."
+  },
+  {
+    "topic": "replit",
+    "id": "TAXRZyGV1Dw",
+    "url": "https://www.youtube.com/watch?v=TAXRZyGV1Dw",
+    "title": "Intro to Replit: Idea to App in 5 minutes",
+    "channel": "Replit",
+    "channelId": "UCgoJjdR6-7AMu9fDitb6nVw",
+    "published": "2025-07-22",
+    "verified": "2026-12-05T08:26:55.547111+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "Replit",
+    "learningNote": "This demonstration predates changes to new-user Starter access."
+  },
+  {
+    "topic": "lovable",
+    "id": "Vf2K0pcTLEo",
+    "url": "https://www.youtube.com/watch?v=Vf2K0pcTLEo",
+    "title": "Master Lovable in 17 minutes (Starter Tutorial)",
+    "channel": "Lovable",
+    "channelId": "UCds72zs2EzQRmhqbLLCmD4A",
+    "published": "2025-08-21",
+    "verified": "2026-12-05T08:26:55.743373+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "Lovable",
+    "learningNote": "Watch alongside the written exercise: Design an appointment request form."
+  },
+  {
+    "topic": "bolt-new",
+    "id": "WLoDHfvdIWc",
+    "url": "https://www.youtube.com/watch?v=WLoDHfvdIWc",
+    "title": "What Is Bolt.new? Build Full Stack Apps From a Simple Prompt",
+    "channel": "Bolt․new",
+    "channelId": "UCXaqQn8trToX6rC84PSRp9A",
+    "published": "2026-05-29",
+    "verified": "2026-12-05T08:26:55.684691+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "Bolt.new",
+    "learningNote": "Watch alongside the written exercise: Make a delivery fee estimator."
+  },
+  {
+    "topic": "v0",
+    "id": "tFPGwS7Z0IA",
+    "url": "https://www.youtube.com/watch?v=tFPGwS7Z0IA",
+    "title": "Getting Started with v0: From Prompt to Production",
+    "channel": "Vercel",
+    "channelId": "UCLq8gNoee7oXM7MvTdjyQvA",
+    "published": "2026-05-05",
+    "verified": "2026-12-05T08:26:55.468423+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "v0 by Vercel",
+    "learningNote": "Watch alongside the written exercise: Build an attendance summary."
+  },
+  {
+    "topic": "github-copilot",
+    "id": "n0NlxUyA7FI",
+    "url": "https://www.youtube.com/watch?v=n0NlxUyA7FI",
+    "title": "Getting started with GitHub Copilot | Tutorial",
+    "channel": "GitHub",
+    "channelId": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+    "published": "2025-03-03",
+    "verified": "2026-12-05T08:26:55.906320+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      },
+      {
+        "lang": "en-US",
+        "automatic": false
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "GitHub Copilot",
+    "learningNote": "Watch alongside the written exercise: Write a useful repository README."
+  },
+  {
+    "topic": "cline",
+    "id": "UBqh6ud5LqY",
+    "url": "https://www.youtube.com/watch?v=UBqh6ud5LqY",
+    "title": "Ideal Setup for Cline",
+    "channel": "Cline",
+    "channelId": "UCzIb-Df8Xml6Pm4N22m3XIg",
+    "published": "2025-05-16",
+    "verified": "2026-12-05T08:26:57.085851+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Cline",
+    "learningNote": "Watch alongside the written exercise: Add a review step to an invoice."
+  },
+  {
+    "topic": "aider",
+    "id": "cTSvN0YLMgw",
+    "url": "https://www.youtube.com/watch?v=cTSvN0YLMgw",
+    "title": "I Let Aider AI Refactor My App",
+    "channel": "Better Stack",
+    "channelId": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+    "published": "2026-02-19",
+    "verified": "2026-12-05T08:26:57.097697+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Aider",
+    "learningNote": "Watch alongside the written exercise: Refactor a price formatter."
+  },
+  {
+    "topic": "kilo-code",
+    "id": "AgMNjX9_AFE",
+    "url": "https://www.youtube.com/watch?v=AgMNjX9_AFE",
+    "title": "Kilo Code CLI: Step-by-Step Walkthrough",
+    "channel": "Kilo",
+    "channelId": "UCoynHO1wWaoVkTMUZ-WNO4g",
+    "published": "2025-11-12",
+    "verified": "2026-12-05T08:26:57.150642+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Kilo Code",
+    "learningNote": "Watch alongside the written exercise: Triage a keyboard navigation defect."
+  },
+  {
+    "topic": "opencode",
+    "id": "uZGDO0L-Dr4",
+    "url": "https://www.youtube.com/watch?v=uZGDO0L-Dr4",
+    "title": "OpenCode Tutorial for Beginners: Setup, Agents, Skills & MCP",
+    "channel": "Leon van Zyl",
+    "channelId": "UCtevzRsHEKhs-RK8pAqwSyQ",
+    "published": "2026-05-05",
+    "verified": "2026-12-05T08:26:57.282788+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": false
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "OpenCode",
+    "learningNote": "Watch alongside the written exercise: Create a repeatable import check."
+  },
+  {
+    "topic": "deepseek",
+    "id": "_CXwZ5xyFno",
+    "url": "https://www.youtube.com/watch?v=_CXwZ5xyFno",
+    "title": "DeepSeek-R1 Crash Course",
+    "channel": "freeCodeCamp.org",
+    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+    "published": "2025-01-28",
+    "verified": "2026-12-05T08:26:57.417888+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "DeepSeek",
+    "learningNote": "Historical R1 course for model context, not a walkthrough of current endpoints or pricing."
+  },
+  {
+    "topic": "abacus-deepagent",
+    "id": "QfPJyzflkAI",
+    "url": "https://www.youtube.com/watch?v=QfPJyzflkAI",
+    "title": "What Is DeepAgent (Abacus AI)? 🧠 Full Tutorial & App Building Example",
+    "channel": "Wanderloots",
+    "channelId": "UCFiU1vIpPD3lQltke_18m3A",
+    "published": "2025-10-18",
+    "verified": "2026-12-05T08:26:57.394721+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Beginner",
+    "group": "Platforms",
+    "subject": "Abacus AI DeepAgent",
+    "learningNote": "Shows earlier DeepAgent branding; use the current Abacus AI Agent how-to for setup."
+  },
+  {
+    "topic": "cursor-update",
+    "id": "Yu6zWJ-xh9E",
+    "url": "https://www.youtube.com/watch?v=Yu6zWJ-xh9E",
+    "title": "Cursor is now Grok Build",
+    "channel": "Grok Build",
+    "channelId": "UC6YYHJzM6PhZ2Yey9BQiUaw",
+    "published": "2026-12-02",
+    "verified": "2026-12-05T08:27:07.196065+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "ar",
+        "automatic": true
+      },
+      {
+        "lang": "bn",
+        "automatic": true
+      },
+      {
+        "lang": "nl",
+        "automatic": true
+      },
+      {
+        "lang": "en",
+        "automatic": true
+      },
+      {
+        "lang": "fr",
+        "automatic": true
+      },
+      {
+        "lang": "de",
+        "automatic": true
+      },
+      {
+        "lang": "iw",
+        "automatic": true
+      },
+      {
+        "lang": "hi",
+        "automatic": true
+      },
+      {
+        "lang": "id",
+        "automatic": true
+      },
+      {
+        "lang": "it",
+        "automatic": true
+      },
+      {
+        "lang": "ja",
+        "automatic": true
+      },
+      {
+        "lang": "ko",
+        "automatic": true
+      },
+      {
+        "lang": "ml",
+        "automatic": true
+      },
+      {
+        "lang": "pl",
+        "automatic": true
+      },
+      {
+        "lang": "pt",
+        "automatic": true
+      },
+      {
+        "lang": "pa",
+        "automatic": true
+      },
+      {
+        "lang": "ru",
+        "automatic": true
+      },
+      {
+        "lang": "es",
+        "automatic": true
+      },
+      {
+        "lang": "ta",
+        "automatic": true
+      },
+      {
+        "lang": "te",
+        "automatic": true
+      },
+      {
+        "lang": "uk",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Cursor",
+    "learningNote": "Publisher announcement about the Cursor name change; pair it with the written walkthrough."
+  },
+  {
+    "topic": "windsurf-update",
+    "id": "bS_L25u4lZ0",
+    "url": "https://www.youtube.com/watch?v=bS_L25u4lZ0",
+    "title": "Devin Desktop Full Tour: One Place to Manage Every Coding Agent",
+    "channel": "Cognition",
+    "channelId": "UCk_Il3HoK3qTz1tvzyphozg",
+    "published": "2026-06-05",
+    "verified": "2026-12-05T08:27:08.683288+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Intermediate",
+    "group": "Platforms",
+    "subject": "Windsurf",
+    "learningNote": "Current-product tour: compare local work with cloud delegation."
+  },
+  {
+    "topic": "roo-code",
+    "id": "qgqceCuhlRA",
+    "url": "https://www.youtube.com/watch?v=qgqceCuhlRA",
+    "title": "How to make Custom Modes in Roo Code | Detailed Tutorial",
+    "channel": "Roo Code",
+    "channelId": "UCfCnIRjGVRzwy8YqelcV13w",
+    "published": "2025-05-15",
+    "verified": "2026-12-05T08:27:08.829630+00:00",
+    "watchHttp": 200,
+    "playerStatus": "OK",
+    "oembedHttp": 200,
+    "embed": true,
+    "captions": [
+      {
+        "lang": "en",
+        "automatic": true
+      }
+    ],
+    "transcriptControl": true,
+    "level": "Migration lab",
+    "group": "Platforms",
+    "subject": "Roo Code",
+    "learningNote": "Historical demonstration only; do not install the discontinued extension."
+  }
+]

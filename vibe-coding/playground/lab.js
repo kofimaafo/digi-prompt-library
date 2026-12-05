@@ -1,0 +1,5 @@
+"use strict";
+const $=id=>document.getElementById(id), say=text=>{$('status').textContent=text;};
+function download(name,text,mime='text/plain'){const url=URL.createObjectURL(new Blob([text],{type:mime+';charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
+async function copyField(field){try{await navigator.clipboard.writeText(field.value);say('Copied to clipboard.');}catch{field.focus();field.select();say('Clipboard unavailable. The text is selected for manual copying.');}}
+$('year').textContent=new Date().getFullYear();$('theme').onclick=()=>{document.body.dataset.light=String(getComputedStyle(document.body).colorScheme!=='light');};let size=0;$('size').onclick=()=>{document.documentElement.style.fontSize=['100%','115%','130%'][size=(size+1)%3];};if('speechSynthesis' in window){$('speak').hidden=false;$('speak').onclick=()=>{speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(document.querySelector('h1').textContent+'. '+document.querySelector('.intro').textContent));};}

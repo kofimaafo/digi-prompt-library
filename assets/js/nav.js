@@ -7,6 +7,13 @@
     if (!header) return;
     var headerIn = header.querySelector('.hv-header-in');
     var nav = header.querySelector('.hv-nav');
+    var learningMenu = nav && nav.querySelector('.hv-dd-learn .hv-dd-panel');
+    if (learningMenu && !learningMenu.querySelector('a[href="/vibe-coding/"]')) {
+      var academy = document.createElement('a');
+      academy.href = '/vibe-coding/';
+      academy.textContent = 'Vibe Coding Academy';
+      learningMenu.appendChild(academy);
+    }
     if (nav && !nav.querySelector('a[href="/tasks/"]')) {
       var learnPanel = nav.querySelector('.hv-dd-learn .hv-dd-panel');
       if (learnPanel) {

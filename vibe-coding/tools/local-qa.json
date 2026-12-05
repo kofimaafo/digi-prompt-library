@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-05T09:08:07.785Z",
+  "guides": [
+    "codex",
+    "claude-code",
+    "google-ai-studio",
+    "google-antigravity",
+    "gemini-cli",
+    "cursor",
+    "windsurf",
+    "replit",
+    "lovable",
+    "bolt-new",
+    "v0",
+    "github-copilot",
+    "cline",
+    "roo-code",
+    "aider",
+    "kilo-code",
+    "opencode",
+    "deepseek",
+    "abacus-deepagent"
+  ],
+  "criteria": [
+    "HTTP 200",
+    "matching name",
+    "five practical steps",
+    "at least two official sources",
+    "companion video",
+    "no iframe before consent",
+    "no horizontal overflow at 390px"
+  ]
+}

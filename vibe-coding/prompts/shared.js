@@ -1,0 +1,2 @@
+'use strict';
+async function copyWorkbook(text,status,field){try{await navigator.clipboard.writeText(text);status.textContent='Copied to clipboard.';return true;}catch{const temp=field||document.createElement('textarea');if(!field){temp.value=text;status.before(temp);}temp.focus();temp.select();let ok=false;try{ok=document.execCommand('copy');}catch{}if(!field&&ok)temp.remove();status.textContent=ok?'Copied to clipboard.':'Clipboard unavailable. The text is selected; use your device’s Copy action.';return ok;}}

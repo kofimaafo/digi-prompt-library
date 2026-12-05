@@ -1,0 +1,35 @@
+// Fictional fixtures. A field is [visible label, initial text/number, optional choices].
+const project=(id,name,setting,action,...fields)=>({id,name,setting,action,fields});
+export const catalog=[
+ project('portfolio','Personal portfolio','Explore an Accra designer’s selected commissions.','View case study',['Commission','Makola signage',['Makola signage','Cape Coast posters']]),
+ project('corporate','Corporate website','A Tema logistics studio routes enquiries to its service desks.','Find service desk',['Service','Freight',['Freight','Warehousing','Distribution']]),
+ project('profit','Profit calculator','Estimate the margin on one week of market trading.','Calculate profit',['Revenue (GH₵)',1200],['Costs (GH₵)',900]),
+ project('expenses','Expense tracker','Keep a session ledger of fictional Mobile Money expenses.','Record expense',['Expense','Kumasi delivery'],['Amount (GH₵)',35]),
+ project('inventory','Inventory manager','Receive bags into a Tamale warehouse with 12 bags in opening stock.','Receive stock',['Bags received',4]),
+ project('restaurant','Restaurant menu','Build a meal order at a fictional Osu chop bar.','Add dish',['Dish','Waakye',['Waakye','Banku','Jollof']],['Servings',2]),
+ project('school','School dashboard','Review subject performance at a fictional Ho secondary school.','Review subject',['Subject','Science',['Science','Maths','History']]),
+ project('attendance','Attendance system','Mark attendance at a Cape Coast workshop.','Check in',['Learner alias','Learner A']),
+ project('appointments','Appointment booking system','Reserve a fictional slot at the Accra advice desk.','Reserve slot',['Slot','09:00',['09:00','10:00','11:00']],['Visitor alias','Guest A']),
+ project('invoice','Invoice generator','Draft an itemised service invoice for a Tema client.','Add invoice line',['Service','Artwork'],['Units',2],['Rate (GH₵)',90]),
+ project('crm','CRM dashboard','Track one Kumasi wholesale lead through a sales pipeline.','Update lead',['Business alias','Kente Studio'],['Stage','Contacted',['Contacted','Proposal','Won']]),
+ project('store','E-commerce storefront','Build a cart from a fictional Bolga craft shop; no checkout or charges.','Add to cart',['Product','Basket',['Basket','Fan']],['Quantity',1]),
+ project('chatbot','AI chatbot interface','An offline FAQ for a fictional Accra makerspace. No model or live agent.','Ask FAQ',['Question','When do you open?']),
+ project('agriculture','Agricultural advisory interface','A Northern Region farming calendar. General educational examples, not field diagnoses.','View field note',['Topic','Rainfall',['Rainfall','Storage','Records']]),
+ project('legal','Legal assistant interface','Organise a meeting with a Ghanaian legal professional. Educational checklist, not legal advice.','Build checklist',['Meeting topic','Lease',['Lease','Employment','Sale']]),
+ project('lms','Learning management dashboard','Track practice modules in an Accra digital skills cohort.','Complete module',['Module','Design',['Design','Code','Test']]),
+ project('events','Event management application','Allocate places at a fictional Takoradi demo night. Capacity: 40.','Reserve seats',['Group alias','Design club'],['Seats',3]),
+ project('property','Property management dashboard','Record a monthly rent payment for a fictional Tema unit. Monthly rent: GH₵800.','Record rent',['Amount (GH₵)',300]),
+ project('hotel','Hotel booking interface','Estimate a stay at a fictional Cape Coast guesthouse.','Estimate stay',['Room','Courtyard',['Courtyard','Ocean view']],['Nights',2]),
+ project('sales','Sales analytics dashboard','Compare two periods at a Kumasi retail cooperative.','Compare sales',['Previous sales (GH₵)',1000],['Current sales (GH₵)',1250]),
+ project('hr','Human resource dashboard','Review sample leave requests against an 18-day allowance.','Allocate leave',['Days requested',3]),
+ project('projects','Project management application','Move work through a Tamale studio’s delivery board.','Move task',['Task','Review wireframes'],['Column','In progress',['To do','In progress','Done']]),
+ project('budget','Budget planner','Plan a household budget in Ghana cedis.','Check balance',['Income (GH₵)',2800],['Essentials (GH₵)',1700],['Savings goal (GH₵)',400]),
+ project('grant','Grant proposal assistant','Outline a fictional community grant application in Ho.','Draft outline',['Initiative','Reading club'],['People served','Junior readers'],['Funding request (GH₵)',5000]),
+ project('support','Customer support dashboard','Triage a practice service ticket at a Tema help desk.','Triage ticket',['Summary','Delayed delivery'],['Severity','Standard',['Standard','Urgent']]),
+ project('office','Virtual office interface','Announce your presence in a distributed Accra team.','Set presence',['Alias','Member A'],['Availability','At desk',['At desk','In meeting','Away']]),
+ project('translation','Multilingual translation interface','Practise a small English-to-Twi phrasebook. Offline dictionary, not AI translation.','Translate phrase',['English phrase','Thank you']),
+ project('security','Cybersecurity dashboard','Review fictional defensive hygiene checks; no scanning.','Review control',['Control','Backups',['Backups','Updates','Access review']]),
+ project('insights','Business intelligence dashboard','Explore a fictional Ghana cooperative’s regional sales mix.','Inspect region',['Region','Ashanti',['Ashanti','Greater Accra','Northern']]),
+ project('agent','AI agent configuration interface','Design an offline bounded assistant specification. Nothing is executed or sent.','Build specification',['Purpose','Summarise meeting notes'],['Review','Human review',['Human review','Draft only']],['Maximum steps',3])
+];
+export const extras=[project('login','Demo login','Use the fictional alias Demo only. No password, account or authentication.','Try demo login',['Practice alias','Demo']),project('registration','Customer registration','Create a fictional profile in preview memory only. Do not enter personal data.','Create demo profile',['Fictional alias','Customer A']),project('navigation','Navigation menu','Choose a section of the practice site.','Open section',['Section','Overview',['Overview','Services','Contact']]),project('theme','Dark mode switch','Switch the current preview palette.','Toggle dark mode')];

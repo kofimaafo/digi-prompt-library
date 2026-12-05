@@ -1,0 +1,1 @@
+const test=require('node:test'),a=require('node:assert/strict');const fs=require('node:fs'),p=require('node:path');test('empty progress cannot earn certificate',()=>{const f=p.join(__dirname,'gates.js');a.ok(fs.existsSync(f),'missing local assessment gates');a.equal(require(f).eligible({}),false)});

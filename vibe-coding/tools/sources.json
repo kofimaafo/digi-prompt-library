@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "codex",
+    "index": 0,
+    "requested": "https://developers.openai.com/codex/quickstart",
+    "url": "https://learn.chatgpt.com/docs/quickstart",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.308871+00:00",
+    "sha256": "47b80db2a7cbe10dcbdd7181a6bef87527ace9eb5e829f3ce2b00c6b8a99952f",
+    "excerpt": "try Codex CLI or the Codex IDE extension . For remote work, choose Work in > Cloud on the web or in the desktop app, or open Codex on mobile. If the default environment is a"
+  },
+  {
+    "slug": "codex",
+    "index": 1,
+    "requested": "https://developers.openai.com/codex/pricing",
+    "url": "https://learn.chatgpt.com/docs/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.718918+00:00",
+    "sha256": "b6563ca69eba1799dc27345598d1963e1b8698f1c13fe67e3ab8cb6073df08d7",
+    "excerpt": "included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan ChatGPT Work and Codex share pricing, credits, and usage limits. Included usage: Your ChatGPT plan includes a"
+  },
+  {
+    "slug": "claude-code",
+    "index": 0,
+    "requested": "https://code.claude.com/docs/en/quickstart",
+    "url": "https://code.claude.com/docs/en/quickstart",
+    "status": 200,
+    "at": "2026-12-05T08:25:25.859658+00:00",
+    "sha256": "c22415417406e8745f891896ab7555c84beccb7351da2d10387d3df18ed10463",
+    "excerpt": "You can log in using any of these account types: Claude Pro, Max, Ultra, Team, or Enterprise (recommended) Claude Console (API access with pre-paid credits) Amazon Bedrock, Google "
+  },
+  {
+    "slug": "claude-code",
+    "index": 1,
+    "requested": "https://code.claude.com/docs/en/costs",
+    "url": "https://code.claude.com/docs/en/costs",
+    "status": 200,
+    "at": "2026-12-05T08:25:25.744811+00:00",
+    "sha256": "5776e37bbabe485ac1171006513ed9458d4d25f0f5a9547278bdd3c2fcbf8cbe",
+    "excerpt": "Add usage credits to your subscription Manage costs for your organization Report spend at your contracted rates Claude for Teams and Enterprise Claude Console Rate limit recomme"
+  },
+  {
+    "slug": "google-ai-studio",
+    "index": 0,
+    "requested": "https://ai.google.dev/gemini-api/docs/aistudio-build-mode",
+    "url": "https://aistudio.google.com/docs/aistudio-build-mode",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.180503+00:00",
+    "sha256": "4814cf19ac6106e9f8e6b52530c584ca1d800c12af40078dfb824f282d426afc",
+    "excerpt": "Start with a prompt**: In Build mode, use the input box to enter a description of what you want to build. Select AI Chips to add specific features like image generation or Google "
+  },
+  {
+    "slug": "google-ai-studio",
+    "index": 1,
+    "requested": "https://ai.google.dev/gemini-api/docs/pricing",
+    "url": "https://aistudio.google.com/docs/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.234018+00:00",
+    "sha256": "7b94a677b643ebbbf7a6ffcb31dfe7b4da5561034e3bb54c4fead6e1c8a8037a",
+    "excerpt": "Start building free of charge with generous limits, then scale up with prepaid and pay-as-you-go pricing for your production-ready applications. To compare reasoning depth, speed, and cost "
+  },
+  {
+    "slug": "google-antigravity",
+    "index": 1,
+    "requested": "https://antigravity.google/pricing",
+    "url": "https://antigravity.google/pricing/",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.363943+00:00",
+    "sha256": "1fb2bc6dbe19c5179b57774eb9d1eba7335972d9a8597ef9d099a790d3115ebf",
+    "excerpt": "Start building for free, scale daily agent workflows with Google AI Pro or Ultra, or deploy organization-wide on Google Cloud. Subscription plans Model details Quota & credits Workspa"
+  },
+  {
+    "slug": "gemini-cli",
+    "index": 0,
+    "requested": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/README.md",
+    "url": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/README.md",
+    "status": 200,
+    "at": "2026-12-05T08:25:25.695827+00:00",
+    "sha256": "1dcb655995df3a664a7052a0c25d73565d698bc95d8d8965ecad95ef7d2a4568",
+    "excerpt": "Enterprise Code Assist only:** Designed for **Gemini Code Assist Standard / Enterprise** licenses and **Code Assist for GitHub** on Google Cloud (your access remains unchanged). > - **No "
+  },
+  {
+    "slug": "cursor",
+    "index": 0,
+    "requested": "https://cursor.com/docs",
+    "url": "https://docs.grok.com/build",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.585541+00:00",
+    "sha256": "671ba784260505fc6ce67bb9b5273651af4594f7bb2a4e6a03f078ac75c79bd1",
+    "excerpt": "The Agents Window is the Grok Build desktop app, a coding agent for building ambitious software. Use it to understand your codebase, plan and build features, fix bugs, review changes, and work wi"
+  },
+  {
+    "slug": "cursor",
+    "index": 1,
+    "requested": "https://cursor.com/pricing",
+    "url": "https://grok.com/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.586276+00:00",
+    "sha256": "496f4695dd81fab3777d81fa872718e9b1c37539b18f2b0c8458f87119075de3",
+    "excerpt": "Limited Grok Build agent requests X features Post, reply, and follow Plus $ 8 /month Get Plus Everything in Free, and: Shared AI usage pool AI features Grok Chat Grok Build Grok API access X fe"
+  },
+  {
+    "slug": "windsurf",
+    "index": 0,
+    "requested": "https://docs.windsurf.com/windsurf/getting-started",
+    "url": "https://docs.devin.ai/desktop/getting-started",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.639030+00:00",
+    "sha256": "b26c195c2829dbaa5afe0173d629a096b6e5a283bb779badbbaf948266434467",
+    "excerpt": "Welcome to Devin Desktop - Devin Docs Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. S"
+  },
+  {
+    "slug": "windsurf",
+    "index": 1,
+    "requested": "https://windsurf.com/pricing",
+    "url": "https://devin.ai/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.093424+00:00",
+    "sha256": "03f1b424b2c02b48791ff3681e06bbf5aef0e07896df99e42443e2fe500ca0d6",
+    "excerpt": "What is included in the Free plan? The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions. Company Careers B"
+  },
+  {
+    "slug": "replit",
+    "index": 0,
+    "requested": "https://docs.replit.com/replitai/agent",
+    "url": "https://docs.replit.com/features/agent/overview",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.095003+00:00",
+    "sha256": "6177eb9bfb3efd220e693813d459032ea650833ac86aef70383f5dfb5ee6ff00",
+    "excerpt": "Describe what you want in everyday language. No code or technical knowledge required. Replit handles the rest, from planning to deployment. How to use Replit Getting started 1 Descri"
+  },
+  {
+    "slug": "replit",
+    "index": 1,
+    "requested": "https://replit.com/pricing",
+    "url": "https://replit.com/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.718539+00:00",
+    "sha256": "4321d771e4c7f87511ef4a7b53a3ac7614cc6f739ab471da161dc4b2d3ddb82d",
+    "excerpt": "Choose the best plan for you. Monthly Yearly Up to 10% off Core $20 $18 / month, billed annually For personal projects and simple apps. Up to 30 hours of chat on Free Mode Up to 60"
+  },
+  {
+    "slug": "lovable",
+    "index": 0,
+    "requested": "https://docs.lovable.dev/introduction/getting-started",
+    "url": "https://docs.lovable.dev/introduction/getting-started",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.929550+00:00",
+    "sha256": "e3ef5d607cbd56c0a9ae8219512c29e09918a9231e7eda0de0c989b0e953b0fb",
+    "excerpt": "Create an account Quick start Dashboard overview Enterprise Lovable platforms Use Lovable from other tools Build Projects Chats Automations The agent Context & instructions File"
+  },
+  {
+    "slug": "lovable",
+    "index": 1,
+    "requested": "https://lovable.dev/pricing",
+    "url": "https://lovable.dev/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:26.930393+00:00",
+    "sha256": "0b4309044bb122ae9d113fe2a8471d7fb47fa0b57c778b393c4107c11e3cb1ec",
+    "excerpt": "Starting to build on Lovable is free. The free plan includes a daily grant of 5 build credits (up to 30 a month), plus a monthly grant of 20 Cloud credits. It also grants monthly credits for AI fe"
+  },
+  {
+    "slug": "bolt-new",
+    "index": 0,
+    "requested": "https://support.bolt.new/building/quickstart",
+    "url": "https://support.bolt.new/get-started/quickstart",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.523311+00:00",
+    "sha256": "96d84b0325a9eff16e87a34611caeba2c4991760d954cc398392cc09b627ab50",
+    "excerpt": "Building Overview Start a project Choose an agent Attach files Work with images Make visual edits Use preview controls Use Code view Use skills Security Chat tools D"
+  },
+  {
+    "slug": "bolt-new",
+    "index": 1,
+    "requested": "https://support.bolt.new/account-and-subscription/tokens",
+    "url": "https://support.bolt.new/account/tokens",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.360376+00:00",
+    "sha256": "80d9ab334e002eae783591095041a1fea17f78b749ae8c4e862a722a69097b69",
+    "excerpt": "Free plan token reset If you’re on the Free plan, you can use up to 300K tokens a day and up to 1 million tokens a month. Your daily tokens reset each day at 00:00 UTC, and your mon"
+  },
+  {
+    "slug": "v0",
+    "index": 0,
+    "requested": "https://v0.dev/docs",
+    "url": "https://v0.app/docs",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.261626+00:00",
+    "sha256": "7e4816c26391544ef5470c2e045c6e8e8003bac9018cdb0242d372fab0e033c9",
+    "excerpt": "Quickstart tutorial to create your first project. Prompt Engineering Build faster in v0 with effective prompting. FAQs Find commonly asked questions about v0. Blog Stay up to date"
+  },
+  {
+    "slug": "v0",
+    "index": 1,
+    "requested": "https://v0.app/pricing",
+    "url": "https://v0.app/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.799864+00:00",
+    "sha256": "689cb2705a070475f253b8489a9d9920d02f7c0200011f3afe3421975b73fd17",
+    "excerpt": "Includes Free access to v0 Deploy apps to Vercel Edit visually with Design Mode Sync with GitHub 7 message/day limit Start Building Plus Popular $30 $ 90 /user/month Everything from Free"
+  },
+  {
+    "slug": "github-copilot",
+    "index": 0,
+    "requested": "https://docs.github.com/en/copilot/get-started/quickstart",
+    "url": "https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-on-github-com",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.860438+00:00",
+    "sha256": "4623460fa435eca68081d30021988f5824bce0d46632c00eb9e3f16a7963a611",
+    "excerpt": "GitHub Copilot is built into GitHub, so you can use it without installing anything. This quickstart takes about fifteen minutes and shows how to ask questions about a repository, request and revi"
+  },
+  {
+    "slug": "github-copilot",
+    "index": 1,
+    "requested": "https://docs.github.com/en/copilot/get-started/plans",
+    "url": "https://docs.github.com/en/copilot/get-started/plans",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.526964+00:00",
+    "sha256": "78cbef9a0c19f5d3a95e5658513a85bfe8496d576d87bce57b97bda710a3e824",
+    "excerpt": "Copilot Free users can continue to use Copilot Chat on GitHub.com and GitHub Mobile, and can upgrade to a paid plan to access Copilot in the cloud. GitHub AI Credits allowance by plan The fol"
+  },
+  {
+    "slug": "cline",
+    "index": 0,
+    "requested": "https://docs.cline.bot/getting-started/your-first-project",
+    "url": "https://docs.cline.bot/usage/ide",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.208828+00:00",
+    "sha256": "30257cd827124dacf6fcb2a86964564b3714943f6ed0fff72698cf244d1e9d9a",
+    "excerpt": "Step 1: Open a Project Folder Step 2: Open the Cline Panel Move Cline to the Right Sidebar Step 3: Give Cline a Task Step 4: Understand Plan Mode vs Act Mode If Cline is in Plan Mode If Cli"
+  },
+  {
+    "slug": "cline",
+    "index": 1,
+    "requested": "https://cline.bot/pricing",
+    "url": "https://cline.bot/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.801349+00:00",
+    "sha256": "0ed862392fa516bc3ead77d4256df62914dc9479557c1a0a276028bc15cf8dea",
+    "excerpt": "Cline is free for individual developers. Pay only for AI inference on a usage basis - no subscriptions, no vendor lock-in. Trusted by developers and leaders at Frequently asked questions Is Cline fre"
+  },
+  {
+    "slug": "roo-code",
+    "index": 0,
+    "requested": "https://raw.githubusercontent.com/RooCodeInc/Roo-Code/main/README.md",
+    "url": "https://raw.githubusercontent.com/RooCodeInc/Roo-Code/main/README.md",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.526790+00:00",
+    "sha256": "bcabc1221142dc7d7161d089dcd945bb50ff8d7498d7c6b8774b10a8cd5c164f",
+    "excerpt": "The Roo Code Extension was shut down on May 15th. - If you're looking for an alternative, check out [ZooCode](https://github.com/Zoo-Code-Org/Zoo-Code/) (a fork started by the Roo Code community) "
+  },
+  {
+    "slug": "aider",
+    "index": 0,
+    "requested": "https://aider.chat/docs/usage.html",
+    "url": "https://aider.chat/docs/usage.html",
+    "status": 200,
+    "at": "2026-12-05T08:25:27.965935+00:00",
+    "sha256": "f4f7f37523a363524b230088261ac4acc28810166427537abfb384eb8dcbfde8",
+    "excerpt": "Run aider with the source code files you want to edit. These files will be “added to the chat session”, so that aider can see their contents and edit them for you. They can be existing files or th"
+  },
+  {
+    "slug": "aider",
+    "index": 1,
+    "requested": "https://aider.chat/docs/install.html",
+    "url": "https://aider.chat/docs/install.html",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.195813+00:00",
+    "sha256": "94813b59ee4634dc763f37ed7fbd3bd67acc0a771780142b48c896d64a4cd774",
+    "excerpt": "Installation | aider Skip to main content aider Installation Optional steps Aider with docker GitHub Codespaces Replit Usage Tips In-chat commands Chat modes Tutorial video"
+  },
+  {
+    "slug": "kilo-code",
+    "index": 0,
+    "requested": "https://kilo.ai/docs",
+    "url": "https://kilo.ai/docs",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.124985+00:00",
+    "sha256": "72eaf4629233c6a7937dd41848af56d77c91b79803d5b7f49dd109be411cbfaa",
+    "excerpt": "Install Kilo Code VS Code Extension $ code --install-extension kilocode.kilo-code # Or install via CLI $ npm install -g @kilocode/cli 💬 Need help? Join our Discord 📝 Check out our Changelog 🐛 Fou"
+  },
+  {
+    "slug": "kilo-code",
+    "index": 1,
+    "requested": "https://kilo.ai/pricing",
+    "url": "https://kilo.ai/pricing",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.571767+00:00",
+    "sha256": "d9f00978a919749893439f9be28d8b56b1cf158eb7173e84235f7107bd9154fb",
+    "excerpt": "Start free as an individual, then add team collaboration or enterprise governance when you need it. Free & Open Source For every developer building with AI Free Usage is billed separately"
+  },
+  {
+    "slug": "opencode",
+    "index": 0,
+    "requested": "https://opencode.ai/docs/",
+    "url": "https://opencode.ai/docs/",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.002984+00:00",
+    "sha256": "ff2150b3a6c5b70c331e5a48a214a2af13a36fb2310d27ae38b9f36c6525c700",
+    "excerpt": "OpenCode is an open source coding agent. Itâs available as a terminal-based interface, desktop app, or web app. CLI curl homebrew npm bun pnpm yarn vite+ aur mise curl -fsSL https://opencode.ai/v2/"
+  },
+  {
+    "slug": "opencode",
+    "index": 1,
+    "requested": "https://opencode.ai/docs/zen/",
+    "url": "https://opencode.ai/docs/console/models/",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.196988+00:00",
+    "sha256": "808d60927e124d8fc47fa22b03f4103c4cd450a2bc10ec8b054315393e0e938f",
+    "excerpt": "Free models Auto-recharge and budgets Deprecated models Privacy For teams Background Goals Console models OpenCode Console provides a list of models tested and verified by"
+  },
+  {
+    "slug": "deepseek",
+    "index": 0,
+    "requested": "https://api-docs.deepseek.com/",
+    "url": "https://api-docs.deepseek.com/",
+    "status": 200,
+    "at": "2026-12-05T08:25:28.890094+00:00",
+    "sha256": "c92716c85660a2ffc5bcb154d7fda2d5cd6be905ded54c6ba7d738bba85023bc",
+    "excerpt": "DEEPSEEK_API_KEY environment variable in your terminal to your API key. curl python nodejs curl https://api.deepseek.com/chat/completions \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: "
+  },
+  {
+    "slug": "deepseek",
+    "index": 1,
+    "requested": "https://api-docs.deepseek.com/quick_start/pricing",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "status": 200,
+    "at": "2026-12-05T08:25:31.448863+00:00",
+    "sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+    "excerpt": "We bill model usage based on the total number of input and output tokens by the model. Model Details â MODEL deepseek-flash (1) deepseek-v4-pro BASE URL (OpenAI Format) https://"
+  },
+  {
+    "slug": "abacus-deepagent",
+    "index": 0,
+    "requested": "https://abacus.ai/help/deepagent",
+    "url": "https://abacus.ai/help/deepagent",
+    "status": 200,
+    "at": "2026-12-05T08:25:29.193612+00:00",
+    "sha256": "e023602f65b344c59bcfbe652d0e91ee27e8a0d8786b5412072464c9be99f2e8",
+    "excerpt": "DeepAgent is now Abacus AI Agent Abacus.AI ChatLLM & Abacus AI Agent Abacus AI Desktop Enterprise Platform Connectors Python SDK RouteLLM Case Studies Platform Updates Get Started Welcome to A"
+  },
+  {
+    "slug": "abacus-deepagent",
+    "index": 1,
+    "requested": "https://abacus.ai/help/chatllm-ai-super-assistant/faqs/billing",
+    "url": "https://abacus.ai/help/chatllm-ai-super-assistant/faqs/billing",
+    "status": 200,
+    "at": "2026-12-05T08:25:29.168722+00:00",
+    "sha256": "b01136d7c7474b2153aac7b6539c62cf427fd36ab648f4eab1f3f31f07d57d1f",
+    "excerpt": "A ChatLLM subscription is $10 per user per month. You will be billed $10 when you sign up. You can cancel anytime, and your subscription will stay active for the month. You can also "
+  },
+  {
+    "slug": "google-antigravity",
+    "index": 2,
+    "requested": "https://antigravity.google/docs/getting-started",
+    "url": "https://antigravity.google/docs/getting-started/",
+    "status": 200,
+    "at": "2026-12-05T08:26:27.505060+00:00",
+    "sha256": "509e700d2fa5410afa54421187b1a285efedaf7a86019f37e40c8946399382a3",
+    "excerpt": "Install & launch your first agent â Remote Control Drive desktop & CLI sessions from any browser â Agent Skills & Rules Reusable workflows & workspace instructions â Subagents & Teamwork "
+  },
+  {
+    "slug": "gemini-cli",
+    "index": 2,
+    "requested": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+    "url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+    "status": 200,
+    "at": "2026-12-05T08:26:28.312262+00:00",
+    "sha256": "38bad76fcf6a9d16a25c785be5fa79afefe21c953e18c79f12ba9f6a5a7b9c72",
+    "excerpt": "June 18, 2026, Gemini CLI and Gemini Code Assist IDE extensions will stop serving requests for Google AI Pro and Ultra, as well as those using it free of charge using "
+  },
+  {
+    "slug": "replit",
+    "index": 2,
+    "requested": "https://docs.replit.com/billing/plans/starter-plan",
+    "url": "https://docs.replit.com/billing/plans/starter-plan",
+    "status": 200,
+    "at": "2026-12-05T08:26:26.812701+00:00",
+    "sha256": "1bd496bf24ca91187ec445eab7b34de299462d07640b53c1f9abd5814c9c1993",
+    "excerpt": "Starter plan is no longer available to new builders. Learn what it includes if you’re on it, and how to try Replit Core. Copy page Copy page As of November 2026 , the Starter plan is no longer av"
+  },
+  {
+    "slug": "aider",
+    "index": 2,
+    "requested": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+    "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+    "status": 200,
+    "at": "2026-12-05T08:26:26.741756+00:00",
+    "sha256": "e40e05367ceacf7138a2605484bf7d1cb5a262d2dba03f52a5327c023b3cd0dc",
+    "excerpt": "Aider lets you pair program with LLMs to start a new project or build on your existing codebase. ## Features ### [Cloud and local LLMs](https://aider.chat/docs/llms.html) Aider works best"
+  },
+  {
+    "slug": "roo-code",
+    "index": 2,
+    "requested": "https://api.github.com/repos/RooCodeInc/Roo-Code",
+    "url": "https://api.github.com/repos/RooCodeInc/Roo-Code",
+    "status": 200,
+    "at": "2026-12-05T08:26:27.182993+00:00",
+    "sha256": "134652d0397d913c19e00c78ca14c034103d9efc608adde9f5bb48c7d27e9da6",
+    "excerpt": "\"archived\":true,\"disabled\":false,\"open_issues_count\":1024,\"license\":{\"key\":\"apache-2.0\",\"name\":\"Apache License 2.0\",\"spdx_id\":\"Apache-2.0\",\"url\":\"https://api.github.com/licens"
+  },
+  {
+    "slug": "codex",
+    "index": 2,
+    "requested": "https://developers.openai.com/codex/cli",
+    "url": "https://learn.chatgpt.com/docs/codex/cli",
+    "status": 200,
+    "at": "2026-12-05T08:26:27.343553+00:00",
+    "sha256": "eb8bbdb68ad49d3464a3f2209a8fab642374e476d25b8930ab6b43492e9c4ed2",
+    "excerpt": "Use Codex CLI when… You work from the terminal Explore, edit, and run a repository in one focused loop. You need scripting or CI Run a non-interactive command in a repeatable wor"
+  },
+  {
+    "slug": "abacus-deepagent",
+    "index": 2,
+    "requested": "https://abacus.ai/help/chatllm-ai-super-assistant/deepagent",
+    "url": "https://abacus.ai/help/chatllm-ai-super-assistant/deepagent",
+    "status": 200,
+    "at": "2026-12-05T08:26:27.228810+00:00",
+    "sha256": "78a329e2dd1f1ed9698460ef5d814981d4a600eeae44f4a66d3f97af02fd4332",
+    "excerpt": "Abacus AI Agent Apps How-to Mobile Apps Complex Coding Self Improving Tasks and Agents Presentations (PowerPoint) Design Research and Analysis Computer Use and Automation Voice Agents Stu"
+  },
+  {
+    "slug": "windsurf",
+    "index": 2,
+    "requested": "https://docs.devin.ai/desktop/introducing-devin-desktop",
+    "url": "https://docs.devin.ai/desktop/introducing-devin-desktop",
+    "status": 200,
+    "at": "2026-12-05T08:26:26.920800+00:00",
+    "sha256": "88ee9f1e8c522ec8bcbf761b0d1e32405c9bdf3f8b0bb3316ea69b8a9f26bcda",
+    "excerpt": "Run Devin on your machine, delegate tasks to the cloud, or connect a third-party agent through the Agent Client Protocol (ACP) . Manage them all from the Agent Command Center . Introduc"
+  },
+  {
+    "slug": "cursor",
+    "index": 2,
+    "requested": "https://cursor.com",
+    "url": "https://cursor.com/",
+    "status": 200,
+    "at": "2026-12-05T08:26:27.366601+00:00",
+    "sha256": "25333f668a7d2c76ce0669731c5477089ca03b49945aad5833ebd9ee7acda4d5",
+    "excerpt": "Cursor is your coding agent for building ambitious software. Download for macOS ⤓ Get started → Request a demo → Trusted every day by teams that build world-class software Agents turn ide"
+  }
+]

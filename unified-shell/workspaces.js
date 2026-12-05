@@ -4,7 +4,7 @@
   const D=document, home='https://digitransact.net', consultancy='https://ai.digitransact.net/';
   const fr=/^fr(?:-|$)/i.test(D.documentElement.lang), t=(en,frText)=>fr?frText:en;
   const groups = [
-    [t('Learn','Apprendre'), [[t('Foundations','Fondations'),fr?'/fr/ai-foundations/':'/ai-foundations/'],[t('Paths','Parcours'),'/paths/'],[t('Placement','Test de niveau'),'/placement/'],[t('Glossary','Glossaire'),'/ai-foundations/glossary/'],[t('Learn AI: your questions answered','Apprendre l’IA : vos questions'),'/answers/learn-ai/']]],
+    [t('Learn','Apprendre'), [[t('Foundations','Fondations'),fr?'/fr/ai-foundations/':'/ai-foundations/'],[t('Paths','Parcours'),'/paths/'],[t('Vibe Coding Academy','Vibe Coding Academy (anglais)'),'/vibe-coding/'],[t('Placement','Test de niveau'),'/placement/'],[t('Glossary','Glossaire'),'/ai-foundations/glossary/'],[t('Learn AI: your questions answered','Apprendre l’IA : vos questions'),'/answers/learn-ai/']]],
     [t('Academies','Académies'), [[t('Learning Centre','Centre d’apprentissage'),'/ai-learning'],[t('Prompt Academy','Académie du prompt'),'/academy'],[t('Agentic Academy','Académie des agents IA'),'/agentic-ai']]],
     [t('Build','Créer'), [[t('Prompt Library','Bibliothèque de prompts'),fr?'/fr/prompts/':'/prompts-index'],['Agent Studio','/agent-studio'],[t('Role-Play','Jeux de rôle'),'/roleplay/'],[t('Practical Tasks','Travaux pratiques'),'/tasks/']]],
     ['Organisations', [[t('Cohort Training','Formation en cohorte'),'/for-organisations/'],[t('Consultancy','Conseil'),consultancy],[t('Trainer Network','Réseau de formateurs'),'/trainers/']]]

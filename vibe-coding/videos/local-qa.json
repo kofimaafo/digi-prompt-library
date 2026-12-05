@@ -1,0 +1,295 @@
+{
+  "checked": "2026-12-05T09:09:09.401Z",
+  "context": "Local Chrome, mobile viewport, synthetic loopback origin. A failure to advance locally does not imply an unavailable watch page.",
+  "filters": "search, group, difficulty, combination, reset and zero matches passed",
+  "samples": [
+    {
+      "id": "lFXQkBvEe0o",
+      "topic": "foundations",
+      "iframe": "https://www.youtube-nocookie.com/embed/lFXQkBvEe0o?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.010794,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "kUMe1FH4CHE",
+      "topic": "html",
+      "iframe": "https://www.youtube-nocookie.com/embed/kUMe1FH4CHE?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.019115,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "GElCu2kUlRs",
+      "topic": "prompting",
+      "iframe": "https://www.youtube-nocookie.com/embed/GElCu2kUlRs?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.041427,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "BAjzkaCdRok",
+      "topic": "library",
+      "iframe": "https://www.youtube-nocookie.com/embed/BAjzkaCdRok?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.00712,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "DgUdCLX8qYQ",
+      "topic": "building",
+      "iframe": "https://www.youtube-nocookie.com/embed/DgUdCLX8qYQ?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.01362,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "CQywdSdi5iA",
+      "topic": "advanced",
+      "iframe": "https://www.youtube-nocookie.com/embed/CQywdSdi5iA?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.013511,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "ewtQY_RJrzs",
+      "topic": "production",
+      "iframe": "https://www.youtube-nocookie.com/embed/ewtQY_RJrzs?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.007851,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "nZrAgov_-D8",
+      "topic": "release",
+      "iframe": "https://www.youtube-nocookie.com/embed/nZrAgov_-D8?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.006564,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "YOp-e1GjZdA",
+      "topic": "responsible",
+      "iframe": "https://www.youtube-nocookie.com/embed/YOp-e1GjZdA?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.01061,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "kPfJ2BrBCMY",
+      "topic": "workflow",
+      "iframe": "https://www.youtube-nocookie.com/embed/kPfJ2BrBCMY?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.013634,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "SLhz2KmBh2Q",
+      "topic": "testing",
+      "iframe": "https://www.youtube-nocookie.com/embed/SLhz2KmBh2Q?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.007363,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "px7XlbYgk7I",
+      "topic": "codex",
+      "iframe": "https://www.youtube-nocookie.com/embed/px7XlbYgk7I?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.006451,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "6eBSHbLKuN0",
+      "topic": "claude-code",
+      "iframe": "https://www.youtube-nocookie.com/embed/6eBSHbLKuN0?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.036818,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "KwJwYIqDMLY",
+      "topic": "google-ai-studio",
+      "iframe": "https://www.youtube-nocookie.com/embed/KwJwYIqDMLY?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.046101,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "9eesXjCHlOo",
+      "topic": "google-antigravity",
+      "iframe": "https://www.youtube-nocookie.com/embed/9eesXjCHlOo?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.033673,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "zEMXCoqJodE",
+      "topic": "gemini-cli",
+      "iframe": "https://www.youtube-nocookie.com/embed/zEMXCoqJodE?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.04278,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "Tv8mLrLtyxo",
+      "topic": "cursor",
+      "iframe": "https://www.youtube-nocookie.com/embed/Tv8mLrLtyxo?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.007327,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "ObUJEGDHm34",
+      "topic": "windsurf",
+      "iframe": "https://www.youtube-nocookie.com/embed/ObUJEGDHm34?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.008182,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "TAXRZyGV1Dw",
+      "topic": "replit",
+      "iframe": "https://www.youtube-nocookie.com/embed/TAXRZyGV1Dw?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.044336,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "Vf2K0pcTLEo",
+      "topic": "lovable",
+      "iframe": "https://www.youtube-nocookie.com/embed/Vf2K0pcTLEo?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.056733,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "WLoDHfvdIWc",
+      "topic": "bolt-new",
+      "iframe": "https://www.youtube-nocookie.com/embed/WLoDHfvdIWc?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.057681,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "tFPGwS7Z0IA",
+      "topic": "v0",
+      "iframe": "https://www.youtube-nocookie.com/embed/tFPGwS7Z0IA?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.017359,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "n0NlxUyA7FI",
+      "topic": "github-copilot",
+      "iframe": "https://www.youtube-nocookie.com/embed/n0NlxUyA7FI?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.020695,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "UBqh6ud5LqY",
+      "topic": "cline",
+      "iframe": "https://www.youtube-nocookie.com/embed/UBqh6ud5LqY?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.016182,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "cTSvN0YLMgw",
+      "topic": "aider",
+      "iframe": "https://www.youtube-nocookie.com/embed/cTSvN0YLMgw?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.01093,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "AgMNjX9_AFE",
+      "topic": "kilo-code",
+      "iframe": "https://www.youtube-nocookie.com/embed/AgMNjX9_AFE?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.069136,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "uZGDO0L-Dr4",
+      "topic": "opencode",
+      "iframe": "https://www.youtube-nocookie.com/embed/uZGDO0L-Dr4?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.019332,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "_CXwZ5xyFno",
+      "topic": "deepseek",
+      "iframe": "https://www.youtube-nocookie.com/embed/_CXwZ5xyFno?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.007953,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "QfPJyzflkAI",
+      "topic": "abacus-deepagent",
+      "iframe": "https://www.youtube-nocookie.com/embed/QfPJyzflkAI?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.021269,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "Yu6zWJ-xh9E",
+      "topic": "cursor-update",
+      "iframe": "https://www.youtube-nocookie.com/embed/Yu6zWJ-xh9E?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.016939,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "bS_L25u4lZ0",
+      "topic": "windsurf-update",
+      "iframe": "https://www.youtube-nocookie.com/embed/bS_L25u4lZ0?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.004514,
+      "playerMessage": null,
+      "closed": true
+    },
+    {
+      "id": "qgqceCuhlRA",
+      "topic": "roo-code",
+      "iframe": "https://www.youtube-nocookie.com/embed/qgqceCuhlRA?cc_load_policy=1",
+      "advanced": true,
+      "seconds": 1.007846,
+      "playerMessage": null,
+      "closed": true
+    }
+  ]
+}

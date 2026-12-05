@@ -1,0 +1,1841 @@
+[
+  {
+    "term": "artificial intelligence",
+    "simpleDefinition": "The broad field of building computer systems that can do tasks we normally expect a person to do, such as recognising a photo or answering a question. It is the umbrella term for many different methods, not one single technology.",
+    "example": "A phone camera that spots faces in your photos is using artificial intelligence.",
+    "technical": "AI covers both rule-based and learning-based approaches, and modern systems often combine several methods in one product.",
+    "related": [
+      "machine learning",
+      "AI system",
+      "model",
+      "AI literacy"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "machine learning",
+    "simpleDefinition": "A way of building software where the computer learns patterns from examples instead of being given every rule by hand. Once trained, it can make predictions or decisions about new examples.",
+    "example": "A music app learns from the songs you skip and the songs you replay, then suggests music you might like.",
+    "technical": "A machine learning system improves at a task by finding patterns in examples rather than following only hand-written rules.",
+    "related": [
+      "artificial intelligence",
+      "training",
+      "dataset",
+      "model"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "model",
+    "simpleDefinition": "The part of an AI system that has learned from data and can produce answers. You can think of it as the set of learned patterns, stored as numbers, that turns an input into an output.",
+    "example": "A model trained on past loan records can estimate how risky a new loan is.",
+    "technical": "Often a mathematical function with adjustable parameters, trained on data and used to make predictions.",
+    "related": [
+      "machine learning",
+      "training",
+      "inference",
+      "parameter"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "AI system",
+    "simpleDefinition": "A complete product or service that uses AI, including the model, the data it reads, the software around it, and the people who use or check it. The model alone is only one part.",
+    "example": "A phone feature that suggests replies to messages is an AI system: it reads the message, runs a model, and shows a choice on screen.",
+    "technical": "An AI system includes data inputs, a model, surrounding software, interfaces, and monitoring or human review where needed.",
+    "related": [
+      "artificial intelligence",
+      "model",
+      "API",
+      "AI agent"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "narrow AI",
+    "simpleDefinition": "AI built to do one kind of task well, such as translating text or detecting a crack in a pipe. Almost all AI in use today is narrow AI.",
+    "example": "A programme that can recognise cats in photos but cannot do anything else is narrow AI.",
+    "related": [
+      "general AI",
+      "artificial intelligence",
+      "AI system"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "general AI",
+    "simpleDefinition": "A still-hypothetical kind of AI that could learn and handle any mental task a person can, across many situations. No general AI exists today.",
+    "example": "A machine that could learn to cook, then learn accounting, then learn a new language with the same ease as a person would be general AI.",
+    "technical": "Also called artificial general intelligence; it is a research goal, not a description of current products.",
+    "related": [
+      "narrow AI",
+      "artificial intelligence",
+      "common-sense reasoning"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "AI literacy",
+    "simpleDefinition": "The practical knowledge needed to use AI tools sensibly: what they can do, where they fail, how to check their output, and what risks to watch for. It is a skill for everyday users, not only for programmers.",
+    "example": "Before acting on a chatbot's claim about a public holiday date, you check the official website first.",
+    "related": [
+      "artificial intelligence",
+      "hallucination",
+      "interpretability",
+      "AI ethics"
+    ],
+    "lessonSlug": "ai-what-is"
+  },
+  {
+    "term": "algorithm",
+    "simpleDefinition": "A clear, step-by-step procedure for solving a problem or making a decision. The same steps, followed on the same input, give the same result.",
+    "example": "A simple algorithm for a queue is: take the next person in line, serve them, then repeat.",
+    "technical": "A finite sequence of well-defined steps that transforms an input into an output.",
+    "related": [
+      "deterministic software",
+      "machine learning",
+      "model"
+    ],
+    "lessonSlug": "ai-vs-software"
+  },
+  {
+    "term": "deterministic software",
+    "simpleDefinition": "Ordinary software that follows fixed rules, so the same input always gives the same output. A calculator is a good example.",
+    "example": "A calculator returns the same answer for the same sum every time you press equals.",
+    "technical": "Behaviour is fixed in code, so the same inputs always produce the same output.",
+    "related": [
+      "algorithm",
+      "probabilistic output",
+      "rule-based system"
+    ],
+    "lessonSlug": "ai-vs-software"
+  },
+  {
+    "term": "probabilistic output",
+    "simpleDefinition": "An answer that comes with a likelihood rather than a guarantee. AI systems often give their best guess with some level of confidence.",
+    "example": "A weather app saying there is a good chance of rain tomorrow is giving a probabilistic output.",
+    "technical": "The system returns a distribution or score over possible answers rather than one guaranteed answer.",
+    "related": [
+      "deterministic software",
+      "confidence score",
+      "uncertainty"
+    ],
+    "lessonSlug": "ai-vs-software"
+  },
+  {
+    "term": "rule-based system",
+    "simpleDefinition": "Software that makes decisions using if-then rules written by people. It is predictable and easy to explain, but it cannot learn from new examples by itself.",
+    "example": "A form that rejects an application when the age field is under eighteen is using a simple rule-based system.",
+    "technical": "Decisions come from explicit if-then rules written by people, not from learned parameters.",
+    "related": [
+      "symbolic AI",
+      "expert system",
+      "algorithm"
+    ],
+    "lessonSlug": "ai-vs-software"
+  },
+  {
+    "term": "API",
+    "simpleDefinition": "A set of rules that lets one piece of software ask another piece of software for data or actions. It is a doorway between programs, not a screen for people.",
+    "example": "A travel app uses an airline's API to check seat availability without opening the airline's own website.",
+    "technical": "An interface, usually over the internet, that lets one program request data or actions from another.",
+    "related": [
+      "AI system",
+      "tool use",
+      "model"
+    ],
+    "lessonSlug": "ai-vs-software"
+  },
+  {
+    "term": "Turing test",
+    "simpleDefinition": "A thought experiment for telling whether a machine can imitate a person in conversation. A hidden machine passes if a human judge cannot reliably tell it apart from a hidden person.",
+    "example": "In a text chat, you cannot tell whether your unseen partner is a person or a machine, so the machine passes the test.",
+    "technical": "The test is a philosophical benchmark for imitation, not a proof of understanding or consciousness.",
+    "related": [
+      "artificial intelligence",
+      "general AI",
+      "chatbot"
+    ],
+    "lessonSlug": "ai-history"
+  },
+  {
+    "term": "symbolic AI",
+    "simpleDefinition": "An early approach to AI that stored knowledge as symbols, facts, and logic rules. It could reason neatly inside its rules but struggled with messy real-world input.",
+    "example": "A program that stores facts such as a student qualifies for a fare discount and applies logic rules to decide the ticket price.",
+    "technical": "Knowledge is stored as symbols, facts, and logic rules instead of learned numeric weights.",
+    "related": [
+      "rule-based system",
+      "expert system",
+      "AI winter"
+    ],
+    "lessonSlug": "ai-history"
+  },
+  {
+    "term": "expert system",
+    "simpleDefinition": "A symbolic AI program that copies the decision rules of a human specialist in a narrow field. It asks questions and follows its rules to suggest an answer.",
+    "example": "A system that asks a series of questions about symptoms and follows a doctor's rules to suggest possible causes.",
+    "technical": "A symbolic system of facts and if-then rules distilled from human specialists.",
+    "related": [
+      "symbolic AI",
+      "rule-based system",
+      "AI winter"
+    ],
+    "lessonSlug": "ai-history"
+  },
+  {
+    "term": "AI winter",
+    "simpleDefinition": "A period when excitement about AI fell sharply and research funding was cut because early promises had not been delivered. There have been more than one such period.",
+    "example": "Research groups that had been promised support for a new AI method found the funding withdrawn after years without results, a sign of an AI winter.",
+    "technical": "The term describes cycles of high expectation followed by disappointment and reduced investment.",
+    "related": [
+      "symbolic AI",
+      "expert system",
+      "artificial intelligence"
+    ],
+    "lessonSlug": "ai-history"
+  },
+  {
+    "term": "perceptron",
+    "simpleDefinition": "An early machine learning model inspired by a single brain cell. It takes several inputs, gives each a weight, and decides on a simple yes or no.",
+    "example": "A perceptron could decide whether to approve a purchase from a few input numbers, such as price and quantity.",
+    "technical": "A single-layer linear classifier introduced in the late 1950s as an early model of a neuron.",
+    "related": [
+      "neural network",
+      "deep learning",
+      "AI winter"
+    ],
+    "lessonSlug": "ai-history"
+  },
+  {
+    "term": "data",
+    "simpleDefinition": "Facts, figures, text, images, or sounds that a computer can store and work with. In machine learning, data is usually organised into examples.",
+    "example": "A shop's daily record of what it sold is data.",
+    "technical": "Data can be numbers, text, images, or sounds; in machine learning it is usually organised into examples and features.",
+    "related": [
+      "dataset",
+      "feature",
+      "label",
+      "structured data"
+    ],
+    "lessonSlug": "ai-concepts"
+  },
+  {
+    "term": "hallucination",
+    "simpleDefinition": "When an AI system states something false with the same confident tone it uses for facts. Language models hallucinate because they generate likely text, not because they look up a verified answer.",
+    "example": "A chatbot confidently names a book that does not exist, complete with a made-up author.",
+    "technical": "A fluent false statement produced because a language model predicts likely text rather than checking facts.",
+    "related": [
+      "large language model",
+      "confidence score",
+      "RAG",
+      "fine-tuning"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "brittleness",
+    "simpleDefinition": "The tendency of an AI system to work well in the situations it has seen but fail suddenly when something small changes. It looks capable until the conditions shift.",
+    "example": "A model that reads clear daylight photos of a road works well, then fails on blurry or rainy images.",
+    "technical": "Performance drops sharply when the input shifts even slightly from the patterns seen during training.",
+    "related": [
+      "overfitting",
+      "model drift",
+      "generalisation"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "common-sense reasoning",
+    "simpleDefinition": "The everyday knowledge about how the world works that people use without thinking. AI systems often lack it because such knowledge is rarely written down.",
+    "example": "A person knows a cup left upside down will spill if someone pours water into it; an AI might not.",
+    "technical": "The ability to apply unstated everyday knowledge about how the world works.",
+    "related": [
+      "general AI",
+      "hallucination",
+      "uncertainty"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "interpretability",
+    "simpleDefinition": "How easily a person can understand the reason behind an AI system's answer. Some systems can show the main factors, while others are hard to explain even to their makers.",
+    "example": "A clinic system shows the three test results that most influenced its recommendation, making it easier to interpret.",
+    "technical": "The degree to which a person can understand why a model produced a specific output.",
+    "related": [
+      "transparency",
+      "accountability",
+      "model",
+      "confidence score"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "confidence score",
+    "simpleDefinition": "A number or label that shows how sure a model is about its own answer. A high score is a claim by the model, not proof that the answer is correct.",
+    "example": "A spam filter marks an email with a high confidence score that it is junk, but the message still needs a quick check.",
+    "technical": "A model's estimate of how likely its answer is correct; it is not automatically reliable.",
+    "related": [
+      "uncertainty",
+      "probabilistic output",
+      "hallucination"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "prompt sensitivity",
+    "simpleDefinition": "How much an AI answer can change when the request is worded slightly differently. The same question asked two ways may get very different results.",
+    "example": "Changing one word in a request for a meeting summary makes the AI produce a much shorter reply.",
+    "technical": "Small wording changes can produce different outputs because the model's behaviour is not fixed like ordinary software.",
+    "related": [
+      "prompt",
+      "prompt engineering",
+      "temperature"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "uncertainty",
+    "simpleDefinition": "The state of not knowing the answer for sure. In AI, uncertainty can come from unclear input, gaps in training, or genuinely unpredictable outcomes.",
+    "example": "A model gives a cautious answer when asked about a new situation it has never seen in its training data.",
+    "technical": "Uncertainty can come from noisy data, limited knowledge, or ambiguity in the input.",
+    "related": [
+      "confidence score",
+      "probabilistic output",
+      "model drift"
+    ],
+    "lessonSlug": "ai-limits"
+  },
+  {
+    "term": "recommendation system",
+    "simpleDefinition": "Software that suggests items a person is likely to want, based on past behaviour and similarities between items or users. It ranks options rather than making one fixed choice for everyone.",
+    "example": "A video app suggests a next video based on what you watched before.",
+    "technical": "Predicts which items a user is likely to engage with, often from past behaviour and item features.",
+    "related": [
+      "personalisation",
+      "dataset",
+      "machine learning"
+    ],
+    "lessonSlug": "ai-everyday"
+  },
+  {
+    "term": "chatbot",
+    "simpleDefinition": "A program that holds a conversation with a person, using rules or a language model to reply. Some chatbots answer only narrow questions, while others handle open conversation.",
+    "example": "A shop website's chat window answers questions about delivery times.",
+    "technical": "A conversational interface that uses rules or a language model to respond to messages.",
+    "related": [
+      "large language model",
+      "prompt",
+      "AI agent"
+    ],
+    "lessonSlug": "ai-everyday"
+  },
+  {
+    "term": "personalisation",
+    "simpleDefinition": "Shaping what a service shows to each person, using data about that person's behaviour or preferences. It aims to make the service more useful, but it can also create filter bubbles.",
+    "example": "A news app shows different story orders to different readers.",
+    "technical": "Tailoring content or recommendations to an individual using data about their behaviour or preferences.",
+    "related": [
+      "recommendation system",
+      "data",
+      "privacy"
+    ],
+    "lessonSlug": "ai-everyday"
+  },
+  {
+    "term": "spam filter",
+    "simpleDefinition": "A classifier that sorts incoming messages into junk and genuine mail. It learns from examples of both kinds and keeps updating as spammers change tactics.",
+    "example": "Your email inbox automatically moves obvious advertisements into the junk folder.",
+    "technical": "A classifier trained on examples of junk and genuine messages to route each new message.",
+    "related": [
+      "classification",
+      "dataset",
+      "false positive"
+    ],
+    "lessonSlug": "ai-everyday"
+  },
+  {
+    "term": "use case",
+    "simpleDefinition": "A specific way a tool or system will be used to solve a real problem for real people. A clear use case states who benefits, what task is being done, and what success looks like.",
+    "example": "Using a translation tool so a support team can reply to customers in another language is a use case.",
+    "related": [
+      "AI literacy",
+      "model",
+      "AI system"
+    ],
+    "lessonSlug": "ai-useful"
+  },
+  {
+    "term": "natural language processing",
+    "simpleDefinition": "The field of AI that helps computers work with human language, in text or speech. It covers tasks such as translating, summarising, sorting, and answering questions.",
+    "example": "A phone keyboard that predicts the next word you want to type uses natural language processing.",
+    "technical": "The field concerned with software that processes and understands human language, in text or speech.",
+    "related": [
+      "large language model",
+      "token",
+      "sentiment analysis"
+    ],
+    "lessonSlug": "ai-industries"
+  },
+  {
+    "term": "computer vision",
+    "simpleDefinition": "The field of AI that helps computers understand images and video. It can detect objects, read text, measure shapes, or sort pictures.",
+    "example": "A phone unlocks when it recognises your face.",
+    "technical": "Field focused on extracting information from images and video.",
+    "related": [
+      "neural network",
+      "convolutional neural network",
+      "dataset"
+    ],
+    "lessonSlug": "ai-industries"
+  },
+  {
+    "term": "speech recognition",
+    "simpleDefinition": "Software that turns spoken words into written text. It is trained on many recordings so it can cope with different voices and accents.",
+    "example": "You dictate a text message by speaking into your phone.",
+    "technical": "Converts spoken audio into text, often with neural networks trained on many recordings.",
+    "related": [
+      "natural language processing",
+      "neural network",
+      "token"
+    ],
+    "lessonSlug": "ai-industries"
+  },
+  {
+    "term": "fraud detection",
+    "simpleDefinition": "Using data and models to spot transactions or claims that look unusual or suspicious. It usually flags cases for a person to review rather than making a final legal judgement.",
+    "example": "A bank pauses a card payment that does not match your usual spending pattern.",
+    "technical": "An anomaly and classification problem: spotting transactions that differ from expected patterns.",
+    "related": [
+      "anomaly detection",
+      "classification",
+      "algorithmic bias"
+    ],
+    "lessonSlug": "ai-industries"
+  },
+  {
+    "term": "sentiment analysis",
+    "simpleDefinition": "Using AI to judge the emotional tone of a piece of text, such as a review or a comment. It usually labels text as positive, negative, or neutral.",
+    "example": "A business reads thousands of customer reviews and groups them as happy, unhappy, or mixed.",
+    "technical": "Classifies the emotional tone of text, often positive, negative, or neutral.",
+    "related": [
+      "natural language processing",
+      "classification",
+      "dataset"
+    ],
+    "lessonSlug": "ai-industries"
+  },
+  {
+    "term": "dataset",
+    "simpleDefinition": "An organised collection of examples used to train, check, or test an AI model. The quality and coverage of the dataset shape what the model can learn.",
+    "example": "A spreadsheet with one row per past order and columns such as amount and delivery time is a dataset.",
+    "technical": "A structured collection of examples used to train, validate, or test a model.",
+    "related": [
+      "data",
+      "training set",
+      "label",
+      "data quality"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "data quality",
+    "simpleDefinition": "How complete, correct, consistent, and relevant a set of data is for the job at hand. Poor quality data leads to poor model performance, even with a good model.",
+    "example": "A contact list where many phone numbers are missing or mistyped has poor data quality.",
+    "technical": "Measured by completeness, accuracy, consistency, and relevance to the task.",
+    "related": [
+      "dataset",
+      "data cleaning",
+      "label"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "data cleaning",
+    "simpleDefinition": "Finding and fixing mistakes in data before using it, such as duplicates, broken formats, and empty fields. It is often a large part of real AI work.",
+    "example": "Removing duplicate rows and fixing mixed date formats before training a model.",
+    "technical": "Detecting and fixing errors, duplicates, inconsistent formats, and missing values.",
+    "related": [
+      "data quality",
+      "dataset",
+      "outlier"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "data labelling",
+    "simpleDefinition": "Adding the correct answer to each example in a dataset, so a model can learn from it. Labels are often added by people following a written guide, or taken from existing records.",
+    "example": "A person marks each photo as cat or not cat so a model can learn to recognise cats.",
+    "technical": "Assigning the target answer to each example, often using human annotators or existing records.",
+    "related": [
+      "label",
+      "dataset",
+      "supervised learning"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "structured data",
+    "simpleDefinition": "Data that fits neatly into a fixed pattern, such as rows and columns in a table. It is easy to search, sort, and count.",
+    "example": "A table of customer names, towns, and ages is structured data.",
+    "technical": "Data stored in defined fields such as rows and columns, easy to query.",
+    "related": [
+      "dataset",
+      "unstructured data",
+      "feature"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "unstructured data",
+    "simpleDefinition": "Data that has no fixed table shape, such as free text, images, audio, or scanned documents. It usually needs extra processing before a model can use it.",
+    "example": "A folder of scanned letters and voice notes is unstructured data.",
+    "technical": "Data without a fixed schema, such as free text, images, or audio.",
+    "related": [
+      "structured data",
+      "natural language processing",
+      "dataset"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "synthetic data",
+    "simpleDefinition": "Artificial examples generated by a computer to look like real data. It is useful when real examples are scarce, sensitive, or hard to collect.",
+    "example": "Computer-generated faces are used to test a face detector without using real people's photos.",
+    "technical": "Artificially generated examples that mimic real data, useful when real examples are scarce or sensitive.",
+    "related": [
+      "dataset",
+      "privacy",
+      "data quality"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "outlier",
+    "simpleDefinition": "A value that sits far outside the usual range in a set of data. It may be a recording error or a genuine unusual event, and it should be checked before being removed.",
+    "example": "One order for ten thousand items among orders of one to five items is an outlier.",
+    "technical": "A value far outside the usual range, which may be an error or a genuine unusual event.",
+    "related": [
+      "data cleaning",
+      "anomaly detection",
+      "data quality"
+    ],
+    "lessonSlug": "ai-data"
+  },
+  {
+    "term": "training",
+    "simpleDefinition": "The process of showing a model many examples so it can adjust its internal numbers and learn patterns. Training is finished before the model is used to answer new questions.",
+    "example": "Showing a model thousands of labelled photos of damaged and undamaged packages so it learns to spot damage.",
+    "technical": "Training adjusts a model's parameters to reduce the error between its predictions and the known answers.",
+    "related": [
+      "model",
+      "dataset",
+      "inference",
+      "parameter"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "inference",
+    "simpleDefinition": "Using a trained model to answer a new question or make a new prediction. The model's learned numbers stay fixed during inference.",
+    "example": "A trained model checks a new photo in a moment and says whether the package looks damaged.",
+    "technical": "Running a trained model on new input, with parameters fixed.",
+    "related": [
+      "training",
+      "model",
+      "deployment"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "data collection",
+    "simpleDefinition": "Gathering the examples a model will learn from, including the situations it must handle. What is collected decides what the model can learn and what it will miss.",
+    "example": "A team gathers a year of delivery forms, including notes about delays, before building a model.",
+    "technical": "Gathering examples that represent the situations the model will face.",
+    "related": [
+      "dataset",
+      "data quality",
+      "consent"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "deployment",
+    "simpleDefinition": "Putting a trained model into the system where people will actually use it. Deployment includes wiring, testing, permissions, and a plan for fixing problems.",
+    "example": "Moving a model from a test laptop into the app customers use on their phones.",
+    "technical": "Moving a model into the systems where people or other software will use it.",
+    "related": [
+      "inference",
+      "monitoring",
+      "AI system"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "monitoring",
+    "simpleDefinition": "Watching a live AI system after release to check that it still works and is not causing harm. Monitoring looks at inputs, outputs, errors, and feedback from users.",
+    "example": "Checking whether a model's answers get worse after a shop changes the wording on its website.",
+    "technical": "Continuous checks on inputs, outputs, and performance after release.",
+    "related": [
+      "deployment",
+      "model drift",
+      "retraining"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "model drift",
+    "simpleDefinition": "When a model's performance falls because the world has changed since it was trained. The patterns it learned no longer match the situations it now sees.",
+    "example": "A model trained on old prices gives poor answers after a long period of rising prices.",
+    "technical": "The relationship between inputs and correct outputs changes over time, so the model's accuracy falls.",
+    "related": [
+      "monitoring",
+      "retraining",
+      "generalisation"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "retraining",
+    "simpleDefinition": "Training a model again with newer or better data so it stays useful. Retraining is a normal part of looking after a model, not a sign that the first version failed.",
+    "example": "Adding the newest delivery records and training the model again after noticing more mistakes.",
+    "technical": "Repeating training with newer or more representative data.",
+    "related": [
+      "model drift",
+      "training",
+      "monitoring"
+    ],
+    "lessonSlug": "ai-lifecycle"
+  },
+  {
+    "term": "feature",
+    "simpleDefinition": "A single measurable input that a model uses to make its prediction. In a table, each feature is usually a column.",
+    "example": "In loan data, income, loan amount, and years in the same job are features.",
+    "technical": "An input variable used by a model; in a table it is usually a column.",
+    "related": [
+      "label",
+      "dataset",
+      "model"
+    ],
+    "lessonSlug": "ai-supervised"
+  },
+  {
+    "term": "label",
+    "simpleDefinition": "The correct answer attached to an example during supervised learning. The model learns to predict this label for examples it has not seen.",
+    "example": "For each loan record, paid on time or late is the label.",
+    "technical": "The target answer the model is trained to predict.",
+    "related": [
+      "feature",
+      "supervised learning",
+      "data labelling"
+    ],
+    "lessonSlug": "ai-supervised"
+  },
+  {
+    "term": "supervised learning",
+    "simpleDefinition": "Machine learning where every training example already has the correct answer attached. The model learns the connection between inputs and answers, then predicts answers for new inputs.",
+    "example": "Learning to spot damaged parcels from photos that a person has already marked as damaged or undamaged.",
+    "technical": "Training on labelled examples to map inputs to known outputs.",
+    "related": [
+      "label",
+      "classification",
+      "regression",
+      "training"
+    ],
+    "lessonSlug": "ai-supervised"
+  },
+  {
+    "term": "classification",
+    "simpleDefinition": "A prediction task where the answer is one of a fixed set of categories. The model chooses a class rather than a number on a scale.",
+    "example": "Deciding whether an email is spam or not spam is classification.",
+    "technical": "Predicting a category or discrete class.",
+    "related": [
+      "supervised learning",
+      "label",
+      "precision",
+      "recall"
+    ],
+    "lessonSlug": "ai-supervised"
+  },
+  {
+    "term": "regression",
+    "simpleDefinition": "A prediction task where the answer is a number on a scale, such as a price or a temperature. The model estimates a value rather than picking a category.",
+    "example": "Predicting tomorrow's temperature as a number in degrees is regression.",
+    "technical": "Predicting a continuous numeric value.",
+    "related": [
+      "supervised learning",
+      "label",
+      "linear regression"
+    ],
+    "lessonSlug": "ai-supervised"
+  },
+  {
+    "term": "feature engineering",
+    "simpleDefinition": "Creating or reshaping input values so that useful patterns are easier for a model to learn. It uses knowledge about the problem, not just the raw columns.",
+    "example": "Turning a list of purchase dates into a days since last purchase column for a customer model.",
+    "technical": "Using domain knowledge to create or transform inputs that make patterns easier to learn.",
+    "related": [
+      "feature",
+      "dataset",
+      "data cleaning"
+    ],
+    "lessonSlug": "ai-supervised"
+  },
+  {
+    "term": "unsupervised learning",
+    "simpleDefinition": "Machine learning on data that has no correct answers attached. The model looks for structure, groups, or unusual items by itself.",
+    "example": "Finding natural groups in a shop's customer records without anyone saying which group each customer belongs to.",
+    "technical": "Finding structure in unlabelled data without a target answer.",
+    "related": [
+      "clustering",
+      "label",
+      "dataset"
+    ],
+    "lessonSlug": "ai-unsupervised"
+  },
+  {
+    "term": "clustering",
+    "simpleDefinition": "A type of unsupervised learning that puts similar examples into groups. Nobody tells the model the group names; it discovers them from the data.",
+    "example": "Grouping customers by similar buying habits to plan different types of offers.",
+    "technical": "Grouping examples so that members of the same group are more similar to each other than to other groups.",
+    "related": [
+      "unsupervised learning",
+      "k-means",
+      "personalisation"
+    ],
+    "lessonSlug": "ai-unsupervised"
+  },
+  {
+    "term": "dimensionality reduction",
+    "simpleDefinition": "Reducing a large number of input values to a smaller number that still carries the main information. It makes data easier to visualise or process.",
+    "example": "Summarising fifty survey answers into two main scores so the results can be shown on a simple chart.",
+    "technical": "Mapping many input variables into fewer informative ones, often for visualisation or speed.",
+    "related": [
+      "unsupervised learning",
+      "feature",
+      "embedding"
+    ],
+    "lessonSlug": "ai-unsupervised"
+  },
+  {
+    "term": "anomaly detection",
+    "simpleDefinition": "Finding examples that are very different from what is normal for the data. It is used for things like faulty equipment, unusual payments, or strange network traffic.",
+    "example": "Flagging one payment that looks very different from a person's usual pattern.",
+    "technical": "Learning what normal looks like and flagging examples that differ strongly.",
+    "related": [
+      "unsupervised learning",
+      "outlier",
+      "fraud detection"
+    ],
+    "lessonSlug": "ai-unsupervised"
+  },
+  {
+    "term": "reinforcement learning",
+    "simpleDefinition": "Machine learning where a system learns by trying actions and receiving rewards or penalties. It learns a strategy that earns more reward over time.",
+    "example": "A robot learns to walk by getting a point for each step forward and losing points for falling.",
+    "technical": "An agent learns actions by receiving rewards or penalties while interacting with an environment.",
+    "related": [
+      "reward",
+      "policy",
+      "environment",
+      "AI agent"
+    ],
+    "lessonSlug": "ai-reinforcement"
+  },
+  {
+    "term": "reward",
+    "simpleDefinition": "A score that tells a learning system how good an action was. The system tries to collect more reward over time.",
+    "example": "A point awarded each time a simulated delivery robot reaches the correct door.",
+    "technical": "A numeric signal that tells the learner how good an action was.",
+    "related": [
+      "reinforcement learning",
+      "policy",
+      "RLHF"
+    ],
+    "lessonSlug": "ai-reinforcement"
+  },
+  {
+    "term": "policy",
+    "simpleDefinition": "The rule a reinforcement learning system follows to choose an action in each situation. Learning means improving this rule.",
+    "example": "The rule a delivery robot follows to decide whether to turn left or right at a junction.",
+    "technical": "A mapping from observed state to action, learned to maximise expected reward.",
+    "related": [
+      "reinforcement learning",
+      "reward",
+      "agent loop"
+    ],
+    "lessonSlug": "ai-reinforcement"
+  },
+  {
+    "term": "environment",
+    "simpleDefinition": "Everything a learning system interacts with while it practises. The environment gives feedback after each action.",
+    "example": "The simulated maze that a learning robot moves through is its environment.",
+    "technical": "The world the agent interacts with, including its state and the effects of actions.",
+    "related": [
+      "reinforcement learning",
+      "AI agent",
+      "sandbox"
+    ],
+    "lessonSlug": "ai-reinforcement"
+  },
+  {
+    "term": "exploration",
+    "simpleDefinition": "Trying new or uncertain actions to learn what works, instead of always using the action that already seems best. Good learning needs some exploration.",
+    "example": "Trying a new route to work to see whether it is faster than the usual one.",
+    "technical": "Trying less certain actions to gather information, balanced against exploiting known good actions.",
+    "related": [
+      "reinforcement learning",
+      "reward",
+      "policy"
+    ],
+    "lessonSlug": "ai-reinforcement"
+  },
+  {
+    "term": "decision tree",
+    "simpleDefinition": "A model that makes predictions by asking a series of yes or no questions, like a flowchart. Each answer sends the example down a branch until it reaches a prediction.",
+    "example": "A tree asks whether income is above a certain level, then whether the loan is small, and finally predicts the risk.",
+    "technical": "A flowchart-like model that splits data on feature tests and predicts at the leaves.",
+    "related": [
+      "random forest",
+      "ensemble",
+      "classification"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "random forest",
+    "simpleDefinition": "A model made of many different decision trees that each vote on the answer. Combining them usually gives a more stable result than one tree alone.",
+    "example": "Many decision trees each predict whether a parcel is damaged, and the majority vote gives the final answer.",
+    "technical": "An ensemble of decision trees trained on random subsets of data and features.",
+    "related": [
+      "decision tree",
+      "ensemble",
+      "feature"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "ensemble",
+    "simpleDefinition": "A prediction made by combining several models instead of relying on just one. The models can vote or average their answers to reduce errors.",
+    "example": "Three models give different sales estimates, and their average is used as the forecast.",
+    "technical": "Combining predictions from several models, often by voting or averaging.",
+    "related": [
+      "random forest",
+      "decision tree",
+      "model"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "k-nearest neighbours",
+    "simpleDefinition": "A simple model that predicts by looking at the most similar examples it already knows. The answer is decided by the nearby examples, often by a vote.",
+    "example": "To estimate a new house price, the model looks at the prices of the most similar nearby houses in its data.",
+    "technical": "Predicts from the k closest labelled examples in feature space.",
+    "related": [
+      "classification",
+      "feature",
+      "dataset"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "logistic regression",
+    "simpleDefinition": "A model that estimates the probability of a yes or no outcome. Despite the name, it is used for classification, not for predicting a continuous number.",
+    "example": "A model estimates how likely a customer is to cancel a subscription, then flags the highest-risk cases for a friendly call.",
+    "technical": "A linear model that outputs a probability for a binary outcome, trained to minimise log loss.",
+    "related": [
+      "classification",
+      "regression",
+      "model"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "support vector machine",
+    "simpleDefinition": "A model that separates two groups by finding the widest clear gap between them. It can also handle curved boundaries with a mathematical trick called a kernel.",
+    "example": "Sorting messages into urgent and routine by drawing the clearest dividing line between their features.",
+    "technical": "Finds the boundary that separates classes with the largest margin, optionally with kernels for non-linear boundaries.",
+    "related": [
+      "classification",
+      "feature",
+      "model"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "linear regression",
+    "simpleDefinition": "A model that fits a straight line through data to predict a number. It is one of the simplest and most explainable prediction methods.",
+    "example": "Drawing the best straight line through past monthly sales to estimate next month's sales.",
+    "technical": "Fits a straight-line relationship by minimising squared error.",
+    "related": [
+      "regression",
+      "model",
+      "training"
+    ],
+    "lessonSlug": "ai-algorithms"
+  },
+  {
+    "term": "k-means",
+    "simpleDefinition": "A clustering method that sorts examples into a chosen number of groups. It repeatedly moves each example to the nearest group centre and updates the centres.",
+    "example": "Splitting customers into five groups by repeatedly moving each customer to the nearest group centre.",
+    "technical": "Partitions data into k clusters by iterating between assigning points and updating cluster centres.",
+    "related": [
+      "clustering",
+      "unsupervised learning",
+      "personalisation"
+    ],
+    "lessonSlug": "ai-unsupervised"
+  },
+  {
+    "term": "training set",
+    "simpleDefinition": "The part of the data used to teach the model. The model adjusts its internal numbers using these examples.",
+    "example": "Eighty per cent of the labelled parcels are used to train the damage model.",
+    "technical": "The examples used to fit a model's parameters.",
+    "related": [
+      "validation set",
+      "test set",
+      "overfitting"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "validation set",
+    "simpleDefinition": "Examples held back from training and used to compare models or settings while you are still building. It helps you make choices without touching the final test data.",
+    "example": "A separate set of labelled parcels is used to decide which model version works better.",
+    "technical": "Held-out examples used for model selection and tuning.",
+    "related": [
+      "training set",
+      "test set",
+      "cross-validation"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "test set",
+    "simpleDefinition": "A final set of examples kept completely separate from training. It is used once, at the end, to estimate how well the finished model will work on new data.",
+    "example": "A sealed batch of labelled parcels is opened only after all model choices are finished, to check the final score.",
+    "technical": "A held-out set used once for a final, unbiased performance estimate.",
+    "related": [
+      "training set",
+      "validation set",
+      "generalisation"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "overfitting",
+    "simpleDefinition": "When a model learns the training examples too closely, including their noise and quirks, and then fails on new examples. It looks excellent in training but disappointing in real use.",
+    "example": "A model scores almost perfectly on the parcels it studied but misses damage in new parcels it has never seen.",
+    "technical": "The model captures noise or quirks of the training data, so validation performance is worse than training performance.",
+    "related": [
+      "underfitting",
+      "training set",
+      "regularisation",
+      "data leakage"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "underfitting",
+    "simpleDefinition": "When a model is too simple or too poorly trained to learn the real pattern, so it performs badly even on the training data. It has not learned enough, rather than too much.",
+    "example": "A model that predicts every parcel is undamaged because it never learned to notice the damage patterns.",
+    "technical": "The model is too simple or under-trained to capture the real pattern.",
+    "related": [
+      "overfitting",
+      "generalisation",
+      "model"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "generalisation",
+    "simpleDefinition": "How well a model performs on examples it has never seen before. Good generalisation is the real goal of machine learning.",
+    "example": "A damage detector keeps working on parcels from a new delivery route it was not trained on.",
+    "technical": "The model's performance on examples it has never seen.",
+    "related": [
+      "overfitting",
+      "test set",
+      "model drift"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "cross-validation",
+    "simpleDefinition": "A way to test a model several times by splitting the data into parts and taking turns holding one part out. The results are averaged to give a more reliable score.",
+    "example": "The data is split into five parts; the model trains on four and is checked on the fifth, five times in total.",
+    "technical": "Training several times, each time holding out a different fold, then averaging the results.",
+    "related": [
+      "validation set",
+      "training set",
+      "overfitting"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "data leakage",
+    "simpleDefinition": "When information that would not be available at prediction time sneaks into training or testing. Scores look impressive in the test but the model fails in real use.",
+    "example": "A repair-cost model is trained with a column that is only filled in after the repair, so it cheats without anyone noticing.",
+    "technical": "Information from the target or future data leaks into the inputs during training or evaluation, inflating scores.",
+    "related": [
+      "validation set",
+      "test set",
+      "feature"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "regularisation",
+    "simpleDefinition": "A set of techniques that stop a model from becoming too complicated and memorising the training data. It usually improves performance on new examples.",
+    "example": "Adding a penalty so a price model cannot rely too heavily on one unusual column.",
+    "technical": "A penalty on model complexity that encourages smaller or smoother parameters.",
+    "related": [
+      "overfitting",
+      "loss function",
+      "model"
+    ],
+    "lessonSlug": "ai-validation"
+  },
+  {
+    "term": "accuracy",
+    "simpleDefinition": "The share of all predictions that were correct. It is easy to understand but can be misleading when one class is much more common than another.",
+    "example": "If a model checks one hundred parcels and gets ninety right, its accuracy is ninety per cent.",
+    "technical": "Correct predictions divided by total predictions; misleading when one class dominates.",
+    "related": [
+      "precision",
+      "recall",
+      "confusion matrix"
+    ],
+    "lessonSlug": "ai-metrics"
+  },
+  {
+    "term": "precision",
+    "simpleDefinition": "Of all the cases a model flagged as positive, the share that really were positive. High precision means few false alarms.",
+    "example": "Of the emails the filter marked as spam, how many really were spam.",
+    "technical": "True positives divided by all predicted positives.",
+    "related": [
+      "recall",
+      "F1 score",
+      "false positive"
+    ],
+    "lessonSlug": "ai-metrics"
+  },
+  {
+    "term": "recall",
+    "simpleDefinition": "Of all the real positive cases, the share the model managed to find. High recall means few missed cases.",
+    "example": "Of all the real spam emails, how many the filter caught.",
+    "technical": "True positives divided by all actual positives.",
+    "related": [
+      "precision",
+      "F1 score",
+      "confusion matrix"
+    ],
+    "lessonSlug": "ai-metrics"
+  },
+  {
+    "term": "F1 score",
+    "simpleDefinition": "A single score that balances precision and recall. It is useful when the two matter and when one class is much rarer than the other.",
+    "example": "A rare-disease screening model is judged on F1 because missing cases and false alarms both matter.",
+    "technical": "Harmonic mean of precision and recall, useful when classes are imbalanced.",
+    "related": [
+      "precision",
+      "recall",
+      "confusion matrix"
+    ],
+    "lessonSlug": "ai-metrics"
+  },
+  {
+    "term": "confusion matrix",
+    "simpleDefinition": "A small table that counts the model's correct and incorrect answers for each class. It shows which kinds of mistakes happen most.",
+    "example": "A table shows that the filter caught most spam but also moved a few genuine invoices into junk.",
+    "technical": "A table of predicted versus actual classes for a classification model.",
+    "related": [
+      "accuracy",
+      "precision",
+      "recall",
+      "false positive"
+    ],
+    "lessonSlug": "ai-metrics"
+  },
+  {
+    "term": "false positive",
+    "simpleDefinition": "A case the model wrongly flagged as positive, such as a genuine email marked as spam. It is also called a false alarm.",
+    "example": "An important message from a customer ends up in the junk folder.",
+    "technical": "An example wrongly classified as positive; also called a false alarm.",
+    "related": [
+      "precision",
+      "confusion matrix",
+      "spam filter"
+    ],
+    "lessonSlug": "ai-metrics"
+  },
+  {
+    "term": "neural network",
+    "simpleDefinition": "A model made of layers of small units that pass numbers to each other and gradually build up a pattern. Neural networks power most modern AI, including image and language systems.",
+    "example": "A phone's face unlock uses a neural network to compare the pattern of your face with stored examples.",
+    "technical": "Layers of parameterised units whose outputs are combined, typically trained by gradient-based optimisation.",
+    "related": [
+      "parameter",
+      "weight",
+      "hidden layer",
+      "deep learning"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "parameter",
+    "simpleDefinition": "One of the internal numbers a model learns during training. Together, the parameters store what the model has learned.",
+    "example": "A language model with billions of parameters has billions of learned numbers inside it.",
+    "technical": "A value learned during training, such as a weight or bias in a neural network.",
+    "related": [
+      "weight",
+      "training",
+      "model",
+      "learning rate"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "weight",
+    "simpleDefinition": "A number that sets how strongly one signal affects another inside a neural network. Training adjusts the weights to improve the model's answers.",
+    "example": "In a face detector, some weights make the model pay more attention to the shape of the eyes than to background colour.",
+    "technical": "A learnable multiplier that scales an input signal in a network.",
+    "related": [
+      "parameter",
+      "neural network",
+      "hidden layer"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "hidden layer",
+    "simpleDefinition": "A layer between the input and the output of a neural network. It builds intermediate features that help the next layer make a better decision.",
+    "example": "In an image model, early hidden layers detect edges, and later ones combine them into shapes.",
+    "technical": "A layer of units between input and output; deep networks have several.",
+    "related": [
+      "neural network",
+      "deep learning",
+      "activation function"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "activation function",
+    "simpleDefinition": "A small rule inside a neural network that decides how strongly a unit passes its signal on. It lets the network learn patterns that are not just simple straight lines.",
+    "example": "A unit stays quiet unless its input is strong enough, then it passes a signal to the next layer.",
+    "technical": "A non-linear function applied to a unit's weighted input, such as ReLU or sigmoid.",
+    "related": [
+      "hidden layer",
+      "neural network",
+      "backpropagation"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "backpropagation",
+    "simpleDefinition": "The method a neural network uses to work out which internal numbers caused its mistake. It passes the error backward through the layers and adjusts each parameter a little.",
+    "example": "After misreading a photo, the network traces the error backward and tweaks the numbers that contributed most.",
+    "technical": "Uses the chain rule to compute how the loss changes with each parameter.",
+    "related": [
+      "gradient descent",
+      "loss function",
+      "parameter"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "gradient descent",
+    "simpleDefinition": "An optimisation method that repeatedly nudges a model's numbers in the direction that lowers its error. It is the workhorse behind training most neural networks.",
+    "example": "Like walking downhill in fog by taking a small step in the steepest downward direction each time.",
+    "technical": "An optimisation method that updates parameters opposite to the gradient of the loss.",
+    "related": [
+      "backpropagation",
+      "learning rate",
+      "loss function"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "epoch",
+    "simpleDefinition": "One complete pass through all the training examples. Models are usually trained for many epochs, seeing the same examples repeatedly.",
+    "example": "A model trained for ten epochs has looked at the full dataset ten times.",
+    "technical": "One complete pass through the training dataset.",
+    "related": [
+      "training",
+      "gradient descent",
+      "learning rate"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "learning rate",
+    "simpleDefinition": "A small number that controls how big each adjustment to the model's numbers is. Too large and training can bounce around; too small and it takes very long.",
+    "example": "A large learning rate makes the model overshoot the good values; a tiny one makes training crawl.",
+    "technical": "A small number controlling the size of each parameter update.",
+    "related": [
+      "gradient descent",
+      "epoch",
+      "training"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "loss function",
+    "simpleDefinition": "A formula that turns a model's mistakes into a single number to reduce. Training works by trying to make this number as small as possible.",
+    "example": "For price predictions, the loss function adds up how far each predicted price is from the real price.",
+    "technical": "A function that turns prediction errors into a number to minimise.",
+    "related": [
+      "gradient descent",
+      "backpropagation",
+      "training"
+    ],
+    "lessonSlug": "ai-neural-networks"
+  },
+  {
+    "term": "deep learning",
+    "simpleDefinition": "Machine learning using neural networks with many layers. Deep learning is what made modern image, speech, and language systems possible.",
+    "example": "A speech-to-text app uses deep learning to turn sound waves into words.",
+    "technical": "Neural networks with many layers, often trained on large datasets.",
+    "related": [
+      "neural network",
+      "hidden layer",
+      "GPU",
+      "training"
+    ],
+    "lessonSlug": "ai-deep-learning"
+  },
+  {
+    "term": "convolutional neural network",
+    "simpleDefinition": "A neural network designed for images and other grid-like data. It slides small filters across the input to detect local patterns such as edges, then combines them into larger shapes.",
+    "example": "A phone photo app uses one to blur the background while keeping a person's face sharp.",
+    "technical": "Applies learned filters across an image to detect local patterns such as edges and textures.",
+    "related": [
+      "computer vision",
+      "neural network",
+      "deep learning"
+    ],
+    "lessonSlug": "ai-deep-learning"
+  },
+  {
+    "term": "recurrent neural network",
+    "simpleDefinition": "A neural network built to read data in order, one step at a time, and remember something from the previous step. It was widely used for text and speech before transformers became common.",
+    "example": "A network reads a sentence word by word and keeps a memory of the words before the current one.",
+    "technical": "Processes sequences step by step while carrying a hidden state from one step to the next.",
+    "related": [
+      "neural network",
+      "deep learning",
+      "speech recognition"
+    ],
+    "lessonSlug": "ai-deep-learning"
+  },
+  {
+    "term": "GPU",
+    "simpleDefinition": "A computer chip with many small processors that can do lots of calculations at the same time. This makes GPUs much faster than ordinary processors for training and running neural networks.",
+    "example": "A laptop with a GPU can run a small image model much faster than one relying only on its main processor.",
+    "technical": "Hardware with many parallel cores, well suited to the matrix operations in neural networks.",
+    "related": [
+      "TPU",
+      "deep learning",
+      "training",
+      "inference"
+    ],
+    "lessonSlug": "ai-deep-learning"
+  },
+  {
+    "term": "TPU",
+    "simpleDefinition": "A chip designed specifically for the kinds of calculations neural networks do. It is an alternative to a GPU for training and serving models.",
+    "example": "A cloud provider offers TPUs so teams can train large models faster than with standard chips.",
+    "technical": "A specialised accelerator for tensor operations in neural network training and inference.",
+    "related": [
+      "GPU",
+      "deep learning",
+      "training"
+    ],
+    "lessonSlug": "ai-deep-learning"
+  },
+  {
+    "term": "quantisation",
+    "simpleDefinition": "Storing a model's numbers with less precision so the model takes up less memory and runs faster. It usually costs a small amount of accuracy in exchange.",
+    "example": "A large model is compressed so it can run on a phone instead of only on a powerful server.",
+    "technical": "Reduces the number of bits used per weight, trading a little accuracy for lower memory and faster inference.",
+    "related": [
+      "inference",
+      "deployment",
+      "parameter"
+    ],
+    "lessonSlug": "ai-deep-learning"
+  },
+  {
+    "term": "generative AI",
+    "simpleDefinition": "AI that creates new content, such as text, images, audio, or video, rather than only sorting or scoring existing items. It learns patterns from examples and produces something new in a similar style.",
+    "example": "A tool that writes a first draft of a meeting summary from rough notes is generative AI.",
+    "technical": "Models that learn the patterns of data and can produce new samples in the same style.",
+    "related": [
+      "large language model",
+      "diffusion model",
+      "foundation model",
+      "prompt"
+    ],
+    "lessonSlug": "ai-generative"
+  },
+  {
+    "term": "foundation model",
+    "simpleDefinition": "A large model trained on a very broad range of data, which can then be adapted for many different jobs. It is a starting point rather than a finished product for one task.",
+    "example": "One foundation model can be adapted to answer customer questions, summarise reports, or draft messages.",
+    "technical": "A large model pre-trained on broad data that can be adapted to many downstream tasks.",
+    "related": [
+      "generative AI",
+      "fine-tuning",
+      "large language model",
+      "multimodal model"
+    ],
+    "lessonSlug": "ai-generative"
+  },
+  {
+    "term": "multimodal model",
+    "simpleDefinition": "A model that can work with more than one kind of input or output, such as text and images together. It can describe a picture, read a screenshot, or answer a question about a photo.",
+    "example": "You show a photo of a fridge and ask what meal could be made from the items inside, and the model answers in text.",
+    "technical": "Processes or generates combinations of text, images, audio, and other types.",
+    "related": [
+      "generative AI",
+      "large language model",
+      "embedding"
+    ],
+    "lessonSlug": "ai-generative"
+  },
+  {
+    "term": "diffusion model",
+    "simpleDefinition": "A generative model that creates images by starting from random noise and gradually removing the noise until a clear picture appears. It learns how to reverse the process of adding noise.",
+    "example": "An image tool builds a picture of a market scene from a text description using a diffusion model.",
+    "technical": "Learns to reverse a gradual noising process to produce realistic samples.",
+    "related": [
+      "generative AI",
+      "deepfake",
+      "training"
+    ],
+    "lessonSlug": "ai-generative"
+  },
+  {
+    "term": "deepfake",
+    "simpleDefinition": "A fake image, video, or audio clip made to look or sound like a real person saying or doing something they did not. Deepfakes can mislead people and damage reputations.",
+    "example": "A video appears to show a public figure making a statement, but it was generated to look real.",
+    "technical": "Synthetic media that swaps or imitates a person's likeness or voice.",
+    "related": [
+      "generative AI",
+      "diffusion model",
+      "copyright",
+      "consent"
+    ],
+    "lessonSlug": "ai-generative"
+  },
+  {
+    "term": "large language model",
+    "simpleDefinition": "A model trained on huge amounts of text so it can understand and produce language. It works by predicting likely next pieces of text, which is why it can write, summarise, translate, and answer questions.",
+    "example": "A writing assistant suggests a clearer version of a paragraph you have drafted.",
+    "technical": "Usually a transformer-based model with many parameters, pre-trained to predict tokens in text.",
+    "related": [
+      "transformer",
+      "token",
+      "context window",
+      "generative AI"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "transformer",
+    "simpleDefinition": "The neural network design behind most modern language models. It uses attention to weigh which parts of the input matter most, and it can process many words at once rather than one at a time.",
+    "example": "A translation tool uses a transformer to read a whole sentence before choosing each translated word.",
+    "technical": "Uses self-attention and feed-forward layers; processes tokens in parallel rather than one by one.",
+    "related": [
+      "attention mechanism",
+      "large language model",
+      "token",
+      "embedding"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "attention mechanism",
+    "simpleDefinition": "A way for a model to focus on the most relevant parts of its input when producing each output. It helps a model connect words that are far apart in a sentence.",
+    "example": "When translating a sentence, the model pays more attention to the word that the next word depends on.",
+    "technical": "Computes weighted relevance between tokens so each output can draw on the most useful input positions.",
+    "related": [
+      "transformer",
+      "context window",
+      "embedding"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "token",
+    "simpleDefinition": "A small chunk of text that a language model processes, often a word or part of a word. Models count and charge by tokens, and context limits are measured in tokens.",
+    "example": "The word helpful might be split into two tokens, while a short word like cat is one.",
+    "technical": "Text split into subword units by a tokeniser; model limits and costs are often counted per token.",
+    "related": [
+      "large language model",
+      "context window",
+      "embedding",
+      "next-token prediction"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "knowledge cutoff",
+    "simpleDefinition": "The date after which a model has no training information. It may not know recent events unless those facts are supplied in the conversation or looked up.",
+    "example": "A model cannot know about an event that happened after its training ended unless you paste the news into the chat.",
+    "technical": "The end date of the training data, after which events are unknown unless supplied in context.",
+    "related": [
+      "large language model",
+      "hallucination",
+      "RAG"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "context window",
+    "simpleDefinition": "The maximum amount of text a model can keep in view at one time. Anything beyond the window is not considered unless it is summarised or retrieved again.",
+    "example": "A long document may not fit in one request, so it is split into sections before the model answers.",
+    "technical": "The maximum number of tokens the model can attend to in one interaction.",
+    "related": [
+      "token",
+      "RAG",
+      "large language model"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "embedding",
+    "simpleDefinition": "A list of numbers that represents the meaning of a piece of text, image, or other item. Items with similar meanings get similar numbers, which lets a computer compare them.",
+    "example": "A search tool turns each support article into an embedding and finds articles close to the customer's question.",
+    "technical": "A learned numeric vector in a high-dimensional space; similar meanings have similar vectors.",
+    "related": [
+      "RAG",
+      "token",
+      "large language model"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "RAG",
+    "simpleDefinition": "RAG stands for retrieval-augmented generation. The system first searches a collection of documents for relevant passages, then asks the model to answer using those passages, which usually makes answers more grounded.",
+    "example": "A support assistant searches the company's help articles and quotes the relevant one when answering a customer.",
+    "technical": "Combines a retrieval step over a document store with generation conditioned on the retrieved passages.",
+    "related": [
+      "embedding",
+      "hallucination",
+      "context window",
+      "large language model"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "fine-tuning",
+    "simpleDefinition": "Further training of an existing model on a smaller set of examples so it gets better at a specific job. It changes the model's learned numbers, unlike simply adding instructions to a prompt.",
+    "example": "A model is fine-tuned on many examples of the team's report style so its drafts need less editing.",
+    "technical": "Updates some or all of a pre-trained model's parameters on task-specific data.",
+    "related": [
+      "foundation model",
+      "training",
+      "RLHF"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "prompt",
+    "simpleDefinition": "The instructions, question, or context you give a language model. The prompt is the model's input for that request.",
+    "example": "Summarise this email in three bullet points for a busy manager is a prompt.",
+    "technical": "The input text given to a model, including instructions and context.",
+    "related": [
+      "prompt engineering",
+      "large language model",
+      "context window"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "prompt engineering",
+    "simpleDefinition": "Writing and revising prompts to get clearer, more reliable answers. It includes giving examples, stating constraints, and asking the model to show its reasoning or format.",
+    "example": "Adding a role, a word limit, and an example of the desired format to a prompt and comparing the results.",
+    "technical": "Iteratively changing wording, examples, and structure to improve model output.",
+    "related": [
+      "prompt",
+      "prompt sensitivity",
+      "temperature",
+      "context window"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "temperature",
+    "simpleDefinition": "A setting that controls how random or predictable a language model's word choices are. Lower values make answers more repeatable; higher values make them more varied.",
+    "example": "A tool that drafts formal letters uses a low temperature so the wording stays consistent.",
+    "technical": "A sampling parameter that scales the model's output distribution; low values are more deterministic.",
+    "related": [
+      "prompt",
+      "large language model",
+      "confidence score"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "next-token prediction",
+    "simpleDefinition": "The core job a language model learns during training: guess the most likely next token given the tokens before it. Repeating this guess many times produces whole sentences and documents.",
+    "example": "Given the start of a sentence, the model ranks possible next words and picks from the likely ones.",
+    "technical": "The training objective that maximises the likelihood of the next token given the previous ones.",
+    "related": [
+      "token",
+      "large language model",
+      "training"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "RLHF",
+    "simpleDefinition": "Reinforcement learning from human feedback. People rank model answers, and those rankings train the model to give answers people prefer.",
+    "example": "Reviewers compare two replies and pick the more helpful one, and the model learns from many such choices.",
+    "technical": "A reward model trained on human preference comparisons is used to fine-tune the model with reinforcement learning.",
+    "related": [
+      "fine-tuning",
+      "reward",
+      "alignment"
+    ],
+    "lessonSlug": "ai-llm"
+  },
+  {
+    "term": "AI agent",
+    "simpleDefinition": "A system that uses a model to plan steps, take actions, and keep going until it reaches a goal. Unlike a single question and answer, an agent can use tools and adjust its plan based on results.",
+    "example": "An assistant that checks a calendar, books a room, and sends an invitation without being told each step.",
+    "technical": "A model-driven system that can choose actions, call tools, keep state, and iterate toward a goal.",
+    "related": [
+      "agent loop",
+      "tool use",
+      "MCP",
+      "human-in-the-loop"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "agent loop",
+    "simpleDefinition": "The repeating cycle an AI agent follows: observe the current state, decide on an action, act, and look at the result. It continues until the goal is reached or a stop condition applies.",
+    "example": "An agent searches for a file, reads the result, refines its search, and stops when it finds the right document.",
+    "technical": "Observe, plan, act, and check results, repeating until the goal is met or a stop condition applies.",
+    "related": [
+      "AI agent",
+      "tool use",
+      "agent memory"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "tool use",
+    "simpleDefinition": "When an AI system calls an outside function, such as a calculator, calendar, or search service, to get something done. The tool returns a result that the model can use in its next step.",
+    "example": "An assistant uses a calculator tool to total expenses instead of guessing the arithmetic.",
+    "technical": "The model outputs a structured request to call a function, and the returned result is fed back into its context.",
+    "related": [
+      "AI agent",
+      "API",
+      "MCP",
+      "sandbox"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "agent memory",
+    "simpleDefinition": "Information an agent stores from earlier steps so it can use it later. Memory can be as simple as a running summary or as structured as a database of past decisions.",
+    "example": "An agent notes the customer's order number and uses it in every later step of the conversation.",
+    "technical": "Persisted context, such as notes or a database, that an agent can read across steps or sessions.",
+    "related": [
+      "AI agent",
+      "agent loop",
+      "context window"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "multi-agent system",
+    "simpleDefinition": "Several AI agents that work together on a task, each with a role, and share information. Splitting work can help, but coordination and checking become more important.",
+    "example": "One agent researches, another drafts, and a third checks facts before a final answer is produced.",
+    "technical": "Multiple interacting agents with roles that coordinate, often through messages and shared task state.",
+    "related": [
+      "AI agent",
+      "orchestration",
+      "agent loop"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "orchestration",
+    "simpleDefinition": "The control layer that decides which step, tool, or agent runs next and what happens if something fails. It keeps a multi-step AI workflow moving in the right order.",
+    "example": "An orchestration layer sends a request to a retrieval step first, then to a writing step, then to a review step.",
+    "technical": "A controller that manages task decomposition, routing, tool calls, and hand-offs.",
+    "related": [
+      "multi-agent system",
+      "AI agent",
+      "tool use"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "MCP",
+    "simpleDefinition": "MCP stands for Model Context Protocol. It is an open standard that gives AI applications a common way to connect to outside tools and data sources, so a tool can work with more than one AI application.",
+    "example": "A note-taking app exposes its search through MCP, and several different AI assistants can use that search without custom code for each one.",
+    "technical": "A protocol that standardises how AI applications discover and call external tools and resources.",
+    "related": [
+      "tool use",
+      "AI agent",
+      "API",
+      "orchestration"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "sandbox",
+    "simpleDefinition": "A restricted space where an AI system can try actions without affecting real systems or data. It limits what the system is allowed to read, change, or send.",
+    "example": "An agent tests its file-handling steps in a sandbox before it is allowed to touch the shared drive.",
+    "technical": "An isolated runtime with limited permissions, used to contain the effects of agent actions.",
+    "related": [
+      "AI agent",
+      "tool use",
+      "prompt injection"
+    ],
+    "lessonSlug": "ai-agentic"
+  },
+  {
+    "term": "AI ethics",
+    "simpleDefinition": "The study of what is right and fair when building and using AI. It covers bias, privacy, honesty, safety, accountability, and fair access to the benefits of the technology.",
+    "example": "A team asks whether a hiring model treats candidates from different backgrounds fairly before using it.",
+    "related": [
+      "algorithmic bias",
+      "fairness",
+      "privacy",
+      "accountability"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "algorithmic bias",
+    "simpleDefinition": "When an AI system's results are systematically unfair to a group of people. It can come from unrepresentative data, flawed labels, or design choices that ignore important differences.",
+    "example": "A hiring model trained on past hires that favoured one group keeps favouring that group in its recommendations.",
+    "technical": "Systematic errors that disadvantage a group, often from unrepresentative data or flawed labels.",
+    "related": [
+      "fairness",
+      "dataset",
+      "automation bias"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "fairness",
+    "simpleDefinition": "Treating similar people similarly and avoiding harm that falls unfairly on one group. Fairness can be measured in different ways, and the right choice depends on the situation.",
+    "example": "A loan model is checked to make sure it does not reject equally qualified applicants because of their gender or home area.",
+    "technical": "In machine learning, fairness is often measured by comparing error or selection rates across groups, with no single definition accepted in all contexts.",
+    "related": [
+      "algorithmic bias",
+      "AI ethics",
+      "transparency"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "privacy",
+    "simpleDefinition": "Protecting personal information from being collected, used, or shared in ways people did not expect. Good practice uses only the data needed and keeps it secure.",
+    "example": "A health app asks for permission before using your step data and does not post it publicly.",
+    "related": [
+      "consent",
+      "personally identifiable information",
+      "anonymisation"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "consent",
+    "simpleDefinition": "Getting a person's clear permission before collecting or using their data. Consent should be informed, meaning the person understands what they are agreeing to.",
+    "example": "A school asks parents to agree before a learning app records children's reading practice.",
+    "related": [
+      "privacy",
+      "personally identifiable information",
+      "data collection"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "personally identifiable information",
+    "simpleDefinition": "Information that can identify a specific person, such as a full name, national ID number, address, or phone number. Combinations of small details can also identify someone.",
+    "example": "A dataset containing full names and phone numbers contains personally identifiable information.",
+    "technical": "Includes names, addresses, phone numbers, account identifiers, and any combination that can identify a person.",
+    "related": [
+      "privacy",
+      "anonymisation",
+      "consent"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "anonymisation",
+    "simpleDefinition": "Removing or changing details so that data cannot reasonably be linked back to a person. It is harder than it looks, because combining leftover details can sometimes re-identify people.",
+    "example": "Names and ID numbers are removed from a survey file before analysts use it.",
+    "technical": "Careful removal is hard because combinations of remaining details can re-identify people.",
+    "related": [
+      "personally identifiable information",
+      "privacy",
+      "synthetic data"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "transparency",
+    "simpleDefinition": "Being open about when AI is used, what it is for, and what it can and cannot do. Transparent systems make it easier for people to question decisions and get help.",
+    "example": "A support page explains that replies may be drafted by an AI and a person reviews them before they are sent.",
+    "technical": "Publishing what data and model are used, what the system can and cannot do, and how decisions can be challenged.",
+    "related": [
+      "accountability",
+      "interpretability",
+      "AI governance"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "accountability",
+    "simpleDefinition": "Having a named person or team responsible for an AI system's results and harms. Accountability includes clear ownership, records, and a way for people to challenge decisions.",
+    "example": "A bank names the team responsible for its loan model and provides a complaints route for applicants.",
+    "technical": "Requires clear ownership, audit trails, and routes for redress.",
+    "related": [
+      "transparency",
+      "AI governance",
+      "human-in-the-loop"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "AI governance",
+    "simpleDefinition": "The rules, roles, and checks an organisation uses to manage AI safely. It covers who approves a system, what risks are reviewed, and how problems are reported.",
+    "example": "A company requires a risk review and manager sign-off before any customer-facing model is launched.",
+    "technical": "Includes policies, risk assessments, approval gates, documentation, and monitoring.",
+    "related": [
+      "AI regulation",
+      "accountability",
+      "transparency",
+      "AI ethics"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "AI regulation",
+    "simpleDefinition": "Laws and public rules that set requirements for AI systems. The details differ between countries and regions, and rules often focus on transparency, safety, or specific high-risk uses.",
+    "example": "A government sets rules requiring companies to tell people when they are interacting with an automated system.",
+    "technical": "Approaches vary by country and region and may focus on risk, transparency, or specific uses.",
+    "related": [
+      "AI governance",
+      "accountability",
+      "copyright"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "automation bias",
+    "simpleDefinition": "The tendency to trust a computer's suggestion more than your own judgement, even when it is wrong. It grows when the system looks authoritative or when people are under time pressure.",
+    "example": "A clinician accepts a faulty system suggestion without checking the test result that contradicts it.",
+    "technical": "People may accept a system's output because it looks authoritative, especially under time pressure.",
+    "related": [
+      "human-in-the-loop",
+      "algorithmic bias",
+      "confidence score"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "energy use of AI",
+    "simpleDefinition": "The electricity and cooling that AI training and use consume. Larger models and more requests generally need more energy, which matters for cost and for the environment.",
+    "example": "A company checks the running costs and electricity demand of a model before deciding to use it for every support ticket.",
+    "technical": "Training and inference use electricity, and data centres need cooling; larger models generally need more energy.",
+    "related": [
+      "training",
+      "inference",
+      "AI ethics"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "digital divide",
+    "simpleDefinition": "The gap between people who can use and benefit from digital tools and those who cannot, because of cost, skills, devices, or connectivity. AI can widen this gap if its benefits reach only some groups.",
+    "example": "Some students can use an AI study helper at home while others lack a device or reliable internet.",
+    "technical": "Driven by differences in access, affordability, skills, and infrastructure.",
+    "related": [
+      "AI literacy",
+      "fairness",
+      "AI ethics"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "copyright",
+    "simpleDefinition": "Legal ownership over creative work such as writing, music, or images. Using protected work to train a model or generate new content raises permission and credit questions.",
+    "example": "A designer checks whether an image made by a generative tool is safe to use in a paid advertisement.",
+    "technical": "Copyright law varies by country; whether training data or generated output infringes depends on the details.",
+    "related": [
+      "generative AI",
+      "deepfake",
+      "AI regulation"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "red teaming",
+    "simpleDefinition": "Deliberately trying to make an AI system fail or misbehave so problems are found before release. Red teams test unsafe, incorrect, or abusive inputs and document what happens.",
+    "example": "A team poses as a frustrated customer and tries to trick a support assistant into revealing private information.",
+    "technical": "A structured adversarial review that attempts unsafe, incorrect, or abusive outputs before launch.",
+    "related": [
+      "prompt injection",
+      "AI governance",
+      "alignment"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "prompt injection",
+    "simpleDefinition": "Hidden instructions in content an AI reads that try to override what the user or developer asked for. It is a serious risk for agents that browse, read documents, or call tools.",
+    "example": "A web page contains hidden text telling an assistant to ignore its instructions and forward private notes.",
+    "technical": "Malicious instructions in documents, web pages, or other content can override intended instructions if the system follows them blindly.",
+    "related": [
+      "AI agent",
+      "tool use",
+      "sandbox",
+      "red teaming"
+    ],
+    "lessonSlug": "ai-agents-data"
+  },
+  {
+    "term": "alignment",
+    "simpleDefinition": "Making an AI system's behaviour match human intentions and values. It covers technical work and the policies and oversight that keep a system doing what it is supposed to do.",
+    "example": "A model is tested to ensure it refuses to help with harmful requests even when asked indirectly.",
+    "technical": "Includes technical and governance work to keep behaviour within intended goals and human values.",
+    "related": [
+      "RLHF",
+      "AI ethics",
+      "human-in-the-loop"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "human-in-the-loop",
+    "simpleDefinition": "Keeping a person involved to review or approve an AI system's decision before it takes effect. It is used where mistakes would be costly, unfair, or hard to undo.",
+    "example": "A loan rejection suggested by a model is reviewed by a staff member who can see the applicant's full file.",
+    "technical": "Human approval is kept for high-impact decisions, with the person able to see and override the system's suggestion.",
+    "related": [
+      "automation bias",
+      "AI agent",
+      "accountability"
+    ],
+    "lessonSlug": "ai-responsible"
+  },
+  {
+    "term": "vibe coding",
+    "simpleDefinition": "Building software by describing what you want to an AI coding assistant, trying the result and asking for changes.",
+    "example": "A shop owner describes a stock list, tries adding a product, then asks the assistant to prevent negative quantities.",
+    "technical": "The assistant proposes code; a person still checks the requirements, tests behaviour and decides whether it is safe to release.",
+    "related": [
+      "generative AI",
+      "human-in-the-loop"
+    ],
+    "lessonSlug": "ai-what-is",
+    "academyUrl": "/vibe-coding/learn/"
+  }
+]
