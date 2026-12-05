@@ -37,6 +37,8 @@ html[data-vc-theme=dark] .cy-toggle .sun{display:none}
 .cy-flow li{display:flex;align-items:center;gap:.4rem;padding:.45rem .8rem;background:var(--card);border:1px solid var(--line);border-radius:999px}
 .cy-flow li+li::before{content:"→";color:var(--gold);margin-inline-end:.2rem}
 .cy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.7rem;margin:1rem 0;padding:0;list-style:none}
+.cy-grid>li{display:flex;min-width:0}
+.cy-grid>li>.cy-card{flex:1}
 .cy-card{display:grid;gap:.35rem;align-content:start;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.55rem;text-decoration:none;color:var(--ink);transition:transform .18s ease,box-shadow .18s ease}
 .cy-card:hover,.cy-card:focus-visible{transform:translateY(-3px);box-shadow:var(--cy-shadow)}
 .cy-card svg{width:1.35rem;height:1.35rem;color:var(--link)}
