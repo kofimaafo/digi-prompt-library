@@ -8,6 +8,25 @@
   // ---------- helpers ----------
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.from((root || document).querySelectorAll(sel)); }
+  function bindCopy(button, text) {
+    if (!button) return;
+    var label = button.textContent, timer;
+    button.addEventListener('click', async function () {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(text);
+        else {
+          var ta = document.createElement('textarea');
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          try { if (!document.execCommand('copy')) throw Error('copy'); }
+          finally { ta.remove(); button.focus(); }
+        }
+        button.textContent = 'Copied';
+      } catch (e) { button.textContent = 'Select and copy the text'; }
+      clearTimeout(timer); timer = setTimeout(function () { button.textContent = label; }, 1800);
+    });
+  }
+  var guidePrompt = $('#guide-prompt');
+  if (guidePrompt) { bindCopy($('#copy-btn'), guidePrompt.textContent); return; }
   function getParam(name) {
     var m = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
     return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
@@ -298,27 +317,7 @@
     $('#prompt-text').textContent = rec.Prompt || '';
     $('#prompt-input').textContent = rec.InputRequired || '—';
 
-    // copy button
-    var copyBtn = $('#copy-btn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function () {
-        var txt = rec.Prompt || '';
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(txt).then(function () {
-            copyBtn.textContent = 'Copied';
-            setTimeout(function () { copyBtn.textContent = 'Copy prompt'; }, 1600);
-          });
-        } else {
-          var ta = document.createElement('textarea');
-          ta.value = txt;
-          document.body.appendChild(ta);
-          ta.select();
-          try { document.execCommand('copy'); copyBtn.textContent = 'Copied'; } catch (e) {}
-          document.body.removeChild(ta);
-          setTimeout(function () { copyBtn.textContent = 'Copy prompt'; }, 1600);
-        }
-      });
-    }
+    bindCopy($('#copy-btn'), rec.Prompt || '');
 
     var back = $('#back-link');
     if (back) back.href = 'category.html?cat=' + encodeURIComponent(rec.Category);
