@@ -11,10 +11,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 from shell import BASE, page  # noqa: E402
-import prompts_a, prompts_b  # noqa: E402
+import prompts_a, prompts_b, prompts_c, prompts_d  # noqa: E402
 
-PROMPTS = prompts_a.PROMPTS + prompts_b.PROMPTS
-CATEGORIES = prompts_a.CATEGORIES + prompts_b.CATEGORIES
+PROMPTS = prompts_a.PROMPTS + prompts_b.PROMPTS + prompts_c.PROMPTS + prompts_d.PROMPTS
+CATEGORIES = prompts_a.CATEGORIES + prompts_b.CATEGORIES + prompts_c.CATEGORIES + prompts_d.CATEGORIES
 PROMPTS.sort(key=lambda p: CATEGORIES.index(p["cat"]))
 OUT = ROOT / "ai-cybersecurity" / "prompts" / "index.html"
 VAR = re.compile(r"\{\{([a-z_]+)\}\}")

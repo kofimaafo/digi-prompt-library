@@ -104,7 +104,7 @@ html[data-vc-theme=dark] .cy-toggle .sun{display:none}
 
 /* Prompt library */
 .pr-list{display:grid;gap:.6rem;margin-block:1rem 2rem}
-.pr-card{border:1px solid var(--line);border-radius:.55rem;background:var(--card)}
+.pr-card{border:1px solid var(--line);border-radius:.55rem;background:var(--card);content-visibility:auto;contain-intrinsic-size:auto 72px}
 .pr-card>summary{display:flex;flex-wrap:wrap;gap:.35rem .7rem;align-items:baseline;padding:.8rem 1rem;font-weight:700;list-style:none;cursor:pointer}
 .pr-card>summary::-webkit-details-marker{display:none}
 .pr-cat{flex-basis:100%;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gold);font-weight:750}

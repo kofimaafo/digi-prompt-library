@@ -37,4 +37,4 @@ Layout and shared components are in `shell.py`. Rebuild after any content change
 
 ## Known gaps
 
-Built: levels 1 to 7, the prompt injection lab, the virtual SOC, the network simulator, the agent security playground and four practice exercises. Not built yet: prompt library, tools academy, assessment centre, policy generator, glossary, projects, video hub and certificates. Unbuilt pages are not linked, so there are no dead links.
+Built: levels 1 to 7, the prompt injection lab, the virtual SOC, the network simulator, the agent security playground and four practice exercises. Not built yet: tools academy, assessment centre, policy generator, glossary, projects, video hub and certificates. Unbuilt pages are not linked, so there are no dead links.

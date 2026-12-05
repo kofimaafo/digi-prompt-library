@@ -82,6 +82,14 @@ def hub():
   <li class="cy-card-wide"><a class="cy-card" href="/ai-cybersecurity/practice/">{icon("users")}<span class="cy-tag">Practice</span><strong>Four short exercises</strong><span>Spot phishing, test a passphrase, verify against a deepfake and classify data.</span></a></li>
 </ul>
 </section>
+<section class="cy-section" id="library" data-reveal>
+<h2>Use it at work</h2>
+<p class="cy-lede">Take the material into a real task: draft a policy, assess a vendor, prepare a board paper or run a triage.</p>
+<ul class="cy-grid">
+  <li><a class="cy-card" href="/ai-cybersecurity/prompts/">{icon("file")}<span class="cy-tag">Library</span><strong>Cybersecurity prompt library</strong><span>200 defensive prompts with variables, worked examples and limitations. Copy or customise each one.</span></a></li>
+  <li><a class="cy-card" href="/ai-cybersecurity/level-7/#frameworks">{icon("layers")}<span class="cy-tag">Reference</span><strong>Frameworks in plain English</strong><span>NIST, OWASP, MITRE, ISO and Ghanaian law, each linked to its primary source.</span></a></li>
+</ul>
+</section>
 <section class="cy-section" id="standards" data-reveal>
 <h2>Standards behind the material</h2>
 <p class="cy-lede">The course follows widely used public guidance. Level 7 summarises each framework and links to the primary source.</p>
