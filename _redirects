@@ -1,4 +1,6 @@
 /answers/learn-ai/links.md /answers/learn-ai/index.html 404!
+/education/ /local-ai/ 301
+/education/index.html /local-ai/ 301
 # Send the old Netlify address to the main domain (keeps SEO on digitransact.net)
 https://digipromptlibrary.netlify.app/* https://digitransact.net/:splat 301!
 http://digipromptlibrary.netlify.app/* https://digitransact.net/:splat 301!
