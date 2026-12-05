@@ -1,6 +1,7 @@
 """Prompt library expansion, batch 1 of 6: 60 prompts across the new academies."""
 from pathlib import Path
 from shell import *
+import data_prompts2
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "prompts"
@@ -70,6 +71,8 @@ P = [
     ("Deployment security review", "Engineering", "Review this deployment plan for prompt injection, data leakage, tool permissions and logging gaps: {PLAN}", "PLAN"),
 ]
 
+P = P + data_prompts2.P2
+
 CATS = []
 for _, c, _, _ in P:
     if c not in CATS:
@@ -88,7 +91,7 @@ def hub():
     body = f"""
 <section class="cy-section">
 {strip([("layers", f"{len(P)} prompts", "Batch 1 of the 600-prompt expansion"), ("search", "Search and filter", "By category, in the page"),
-        ("check-circle", "Copy ready", "Curly brackets mark what you replace"), ("refresh", "Batch 2 next", "100 at a time")])}
+        ("check-circle", "Copy ready", "Curly brackets mark what you replace"), ("refresh", "More batches to follow", "Written, not padded")])}
 <p class="cy-lede">Original prompts for the new academies. Replace anything in curly brackets with your own facts, and check the output before using it.</p>
 <div class="edu-actions">
   <label class="cy-small" for="pr-search">Search</label>
@@ -101,7 +104,7 @@ def hub():
     return page("Prompt library: batch one | DigiTransact AI",
                 f"{len(P)} original prompts for local AI, visual, audio, agribusiness, banking, supply chain, journalism, executive and engineering work.",
                 "/prompts/", body, kicker="Prompt library", h1="Prompts you can <em>use today</em>",
-                lede=f"Batch one: {len(P)} prompts across the new academies, each with variables you replace.",
+                lede=f"{len(P)} prompts across the new academies, each with variables you replace.",
                 scripts=["/prompts/prompts.js"], current="/prompts/")
 
 
