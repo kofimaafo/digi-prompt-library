@@ -185,6 +185,13 @@ PATHS = {
 }
 
 
+TOOL = {
+    "supply-chain": ("/supply-chain/estimator/", "wallet", "Landed cost estimator", "Goods, freight, insurance, duty, clearance and inland delivery, totalled per unit."),
+    "journalism": ("/journalism/checklist/", "check-circle", "Claim verification workspace", "Turn a claim into checks, source requirements and a downloadable source log."),
+    "executive": ("/executive/roi/", "chart", "AI investment calculator", "Payback and three-year return from hours saved, review time and one-off costs."),
+}
+
+
 def hub(key):
     d = PATHS[key]
     route = [(f"{d['path']}{m[0]}/", m[1], m[3], f"{len(m[4])} lessons") for m in d["mods"]]
@@ -198,8 +205,8 @@ def hub(key):
 <section class="cy-section">
 <h2>How this path is assessed</h2>
 <p>Each lesson ends with a question you should be able to answer from the text. The capstone for this path is a one-page brief to a decision maker, using the evidence from the modules.</p>
-{callout("No tool on this path yet",
-         "Unlike agribusiness and banking, this path has no interactive calculator. The working method is a written brief. A template will follow with the studio work.")}
+<p class="cy-kicker">Practice</p><h2>{esc(TOOL[key][2])}</h2>
+{cards([(TOOL[key][0], TOOL[key][1], "Tool", TOOL[key][2], TOOL[key][3])])}
 </section>"""
     return page(f"{d['h1'].replace('<em>', '').replace('</em>', '')} | Industry path | DigiTransact AI",
                 d["lede"], d["path"], body, kicker="Industry path", h1=d["h1"], lede=d["lede"], current=d["path"])
