@@ -1,0 +1,217 @@
+/* Mobile compatibility layer. Loaded last so it can resolve legacy header rules. */
+html { scroll-padding-top: 96px; }
+img, svg, video, iframe { max-width: 100%; }
+body { overflow-wrap: break-word; }
+
+.hv-menu-toggle { display: none; }
+
+@media (max-width: 1280px) {
+  body { padding-bottom: 80px; }
+  html body .hv-header .hv-header-in { flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 8px; padding-bottom: 8px; height: auto; }
+  html body .hv-header .hv-brand { flex: 0 1 auto; min-width: 0; }
+  html body .hv-header .auth-slot { order: 1; margin-left: 0; }
+  html body .hv-header .auth-signin { min-height: 44px; min-width: 44px; justify-content: center; font-size: 14px; }
+  html body .hv-header .hv-cta { display: none !important; }
+  html body .hv-header .hv-menu-toggle {
+    display: inline-flex; order: 2; align-items: center; justify-content: center; gap: 8px;
+    min-width: 44px; min-height: 44px; margin-left: auto; padding: 8px 16px;
+    border: 1px solid var(--color-border); border-radius: 10px;
+    background: var(--color-surface); color: var(--color-text); font: inherit; font-size: var(--text-sm); font-weight: 700; cursor: pointer;
+  }
+  html body .hv-header .hv-menu-toggle:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+  html body .hv-header .hv-menu-text { display: none; }
+  html.nav-enhanced body .hv-header .hv-nav { display: none; order: 4; flex: 1 0 100%; width: 100%; max-width: 100%; margin: 8px 0 0; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); overflow-x: visible; overflow-y: auto; max-height: min(70vh, 560px); flex-wrap: nowrap; flex-direction: column; align-items: stretch; gap: 0; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; -webkit-mask-image: none; mask-image: none; }
+  html.nav-enhanced body .hv-header.menu-open .hv-nav { display: flex; }
+  html body .hv-header .hv-nav > a,
+  html body .hv-header .hv-dd > summary { display: flex; align-items: center; min-height: 44px; padding: 8px 16px; white-space: normal; font-size: 14px; letter-spacing: 0; text-transform: none; border-radius: 8px; background: transparent; }
+  html body .hv-header .hv-nav > a:hover,
+  html body .hv-header .hv-dd > summary:hover { background: var(--color-surface-raised); }
+  html body .hv-header .hv-dd { position: static; }
+  html body .hv-header .hv-dd > summary { justify-content: space-between; }
+  html body .hv-header .hv-dd-panel { position: static; width: 100%; max-width: none; display: none; grid-template-columns: 1fr; gap: 0; padding: 0 8px 8px; border: 0; border-radius: 0; box-shadow: none; background: transparent; }
+  html body .hv-header .hv-dd-panel::before { display: none; }
+  html body .hv-header .hv-dd[open] .hv-dd-panel { display: grid; }
+  html body .hv-header .hv-dd-panel a { min-height: 44px; display: flex; align-items: center; padding: 8px 16px; font-size: 14px; }
+  html body .hv-header .hv-nav-start { border-radius: 8px; padding: 8px 16px !important; }
+  html body .hv-header .hv-nav > a.active::after { display: none; }
+  html body.pm .hv-header .hv-header-in { flex-wrap: wrap; gap: 8px; min-height: 0; padding-top: 8px; }
+  html body.pm .hv-header .hv-nav { width: 100%; margin: 8px 0 0; padding: 8px 0; overflow-x: visible; overflow-y: auto; flex-wrap: nowrap; mask-image: none; -webkit-mask-image: none; }
+}
+
+@media (max-width: 640px) {
+  html body .wrap { padding-left: 16px; padding-right: 16px; }
+  html body .page-head h1,
+  html body .af-hero h1,
+  html body .af-lesson h1,
+  html body .vh-hero h1,
+  html body .auth-card h1,
+  html body .page-head h1, html body .af-hero h1, html body .af-lesson h1, html body .vh-hero h1, html body .auth-card h1, html body .pm-hero h1 { font-size: 32px !important; line-height: 1.16 !important; overflow-wrap: anywhere; word-break: break-word; hyphens: auto; }
+  html body .page-head h1 { font-size: 32px !important; }
+  html body .prompt-text,
+  html body .pt-finished,
+  html body pre,
+  html body code { overflow-wrap: anywhere; word-break: break-word; }
+  html body .pt-btn,
+  html body .pm-btn,
+  html body .hv-gold-btn,
+  html body .hv-ghost-btn,
+  html body .a11y-btn { min-height: 44px; }
+  html body .a11y-readbar-part { max-width: 100%; }
+  html body .a11y-readbar-part button,
+  html body .a11y-readbar-part select { min-height: 44px; }
+  html body .crumbs a { display: inline-flex; align-items: center; min-height: 32px; }
+  html body .auth-card h1 { font-size: 32px !important; }
+  html body .auth-note { margin-left: 0; margin-right: 0; }
+  html body.auth-page .pwa-toggle,
+  html body.auth-page .pwa-status { display: none; }
+  html body .site-contact-line { padding-left: 16px; padding-right: 16px; overflow-wrap: anywhere; }
+  html body .site-footer { padding-bottom: 16px; }
+  html body .vh-toolbar input,
+  html body .vh-toolbar select,
+  html body .auth-field input,
+  html body .auth-field select { font-size: 16px; }
+  html body .vh-hero { padding-top: 24px; }
+  html body .vh-stat strong { font-size: var(--text-xl); }
+}
+
+@media (max-width: 640px) {
+  html body .hv-footer-in { align-items: flex-start; gap: 16px; }
+  html body .hv-footer-note { flex: 1 1 100%; margin: 0; }
+  html body .hv-footer-links { flex-wrap: wrap; width: 100%; margin-left: 0; gap: 8px 16px; }
+  html body .hv-footer-sep { display: none; }
+  html body .hv-footer-links a { display: inline-flex; align-items: center; min-height: 32px; }
+  html body .site-contact-line { line-height: 1.8; }
+}
+@media (max-width: 520px) {
+  html body .hv-header .hv-brand-text small { display: none; }
+  html body .hv-header .hv-brand-text strong { font-size: 14px; }
+  html body .hv-header .hv-logo { width: 28px; height: 28px; }
+  html body .hv-header .auth-signin { padding: 0 8px; font-size: 14px; }
+  html body .hv-header .a11y-open-btn { min-width: 44px; min-height: 44px; }
+  html body .hv-header .hv-menu-toggle { padding: 8px; }
+  html body .a11y-readbar { padding: 8px 16px; }
+}
+/* Mobile refinements after first-pass review. */
+@media (max-width: 980px) {
+  html body .hv-footer-in { align-items: flex-start; gap: 16px; }
+  html body .hv-footer-note { flex: 1 1 100%; margin: 0; }
+  html body .hv-footer-links { flex-wrap: wrap; width: 100%; margin-left: 0; gap: 8px 16px; }
+  html body .hv-footer-links a { display: inline-flex; align-items: center; min-height: 40px; }
+  html body .hv-footer-sep { display: none; }
+  html body .hv-header .hv-brand { min-height: 44px; }
+}
+@media (max-width: 640px) {
+  html body .a11y-readbar button,
+  html body .a11y-readbar select { min-height: 44px; }
+  html body .aca-tabs { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-right: 24px; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  html body .aca-tabs::-webkit-scrollbar { display: none; }
+  html body .aca-tabs > * { flex: 0 0 auto; }
+}
+@media (max-width: 520px) {
+  html body .aca-theme-btn,
+  html body .agt-theme { display: none; }
+  html body .hv-header .auth-signin { min-width: 40px; padding: 0 8px; }
+}
+
+.auth-mobile-signin { display: none; }
+@media (max-width: 340px) {
+  html.nav-enhanced body .hv-header .auth-slot .auth-signin { display: none; }
+  html body .hv-header .hv-nav .auth-mobile-signin { display: flex; align-items: center; min-height: 44px; padding: 8px 16px; color: var(--color-text); font-weight: 700; text-decoration: none; }
+}
+
+@media (max-width: 640px) {
+  html body input, html body select, html body textarea { font-size: 16px; }
+  html body .a11y-readbar select, html body .a11y-readbar input { min-height: 44px; font-size: 16px; }
+  html body .pwa-toggle { left: 8px; bottom: 8px; padding: 8px 16px; }
+  html body #pwa-install { right: 8px; bottom: 8px; }
+  html body .pwa-status { left: 8px; bottom: 60px; }
+}
+
+/* Header: keep the menu control on the first row. Injected streak/language
+   controls previously wrapped it into a corner below the header. */
+@media (max-width: 1280px) {
+  html body .hv-header .pg-header-badge { display: none !important; }
+  html body .hv-header .auth-slot { display: none !important; }
+  html body .hv-header .hv-menu-toggle { order: 2; margin-left: auto; }
+}
+@media (max-width: 760px) {
+  html body .hv-header .i18n-switcher { display: none !important; }
+}
+@media (max-width: 1280px) and (min-width: 761px) {
+  html body .hv-header .hv-header-in { flex-wrap: wrap; }
+  html body .hv-header .hv-brand { max-width: 55vw; }
+}
+
+/* Wide desktop: the learning streak is the first item to drop when the header runs out of room. */
+@media (min-width: 1281px) and (max-width: 1700px) {
+  html body .hv-header .pg-header-badge { display: none !important; }
+}
+
+/* Keep the header on one row at every width. Language remains in the footer
+   and in the Learn menu. */
+html body .hv-header .i18n-switcher { display: none !important; }
+
+
+/* Read-aloud toolbar on mobile: one compact Listen control, below the hero. */
+@media (max-width: 700px) {
+  html body .a11y-readbar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin: 16px;
+    padding: 8px;
+  }
+  html body .a11y-read-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid rgba(42, 53, 72, 0.25);
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  html body .a11y-readbar[data-open="true"] .a11y-read-toggle {
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
+  html body .a11y-readbar-controls { display: none; width: 100%; }
+  html body .a11y-readbar[data-open="true"] .a11y-readbar-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  html body .a11y-readbar-label { display: none; }
+  html body .a11y-readbar button,
+  html body .a11y-readbar select { min-height: 44px; }
+
+  /* Floating PWA/offline chrome must not cover the hero search or CTA. */
+  html body .pwa-toggle,
+  html body #pwa-install,
+  html body .pwa-status,
+  html body .offline-badge {
+    position: static !important;
+    inset: auto !important;
+    margin: 8px 16px;
+    max-width: calc(100% - 32px);
+  }
+  html body #pg-celebration { display: none !important; }
+  html body .offline-badge { display: none !important; }
+  html body .a11y-read-toggle { min-height: 44px !important; }
+  html body .pm-routes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0 8px; }
+  html body .pm-routes .pm-btn { min-height: 48px; padding: 8px; font-size: 14px; }
+
+  /* Prevent long catalogue labels widening the page at 390px. */
+  html body .pm-tools,
+  html body .pm-tool { min-width: 0; max-width: 100%; width: 100%; }
+  html body .pm-tool span,
+  html body .pm-tool strong { overflow-wrap: anywhere; }
+  html body { overflow-x: clip; }
+}

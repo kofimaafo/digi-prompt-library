@@ -1,0 +1,302 @@
+/* DigiTransact AI Education Centre — restrained colour system.
+   60% neutral canvas · 30% secondary surfaces · 10% accent reserved for primary CTAs.
+   One primary (blue), one accent (gold), semantic success/error only. */
+:root {
+  --color-bg: #0B1220;
+  --color-surface: #141C2B;
+  --color-surface-raised: #1B2536;
+  --color-text: #F5F7FB;
+  --color-muted: #A8B3C7;
+  --color-border: #2A3548;
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  --color-accent: #D9A441;
+  --color-accent-ink: #1A1204;
+  --color-success: #22C55E;
+  --color-error: #EF4444;
+  --color-warning: #F59E0B;
+}
+html, body {
+  background: var(--color-bg) !important;
+  color: var(--color-text);
+}
+body, h1, h2, h3, h4, h5, h6, p, li, dt, dd, blockquote, figcaption, label,
+table, th, td, input, select, textarea, button {
+  border-color: var(--color-border);
+}
+:where(.pm-section, .pm-light, .pm-dark, .pm-dark-2, .hv-hero, .pm-hero,
+.page-head, .path-hero, .af-hero, .hero, .academy-hero, .studio-hero) {
+  background-color: var(--color-bg) !important;
+  background-image: none !important;
+  color: var(--color-text);
+}
+:where(.pm-hero::before, .pm-hero::after, .hv-hero::before, .hv-hero::after) {
+  background: none !important;
+}
+:where(.hv-header, .hv-footer, .pm-header, .pm-footer, .site-header, .site-footer,
+.hv-card, .path-card, .af-level, .af-module, .af-lab, .af-term-card, .af-progress-card,
+.aca-card, .aca-lesson-card, .aca-lib-card, .agt-card, .ail-card, .cat-card,
+.prompt-card, .st-card, .stat-card, .wc-card, .answer-prompts li, .pm-way, .pm-path,
+.pm-prompt, .pm-cat, .pm-tool, .pm-card-demo, .pm-close-card, .pm-head, .hv-dd-panel,
+.discovery-panel, .path-progress-card, .path-region-panel) {
+  background: var(--color-surface) !important;
+  background-image: none !important;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+:where(a) { color: var(--color-primary); }
+:where(a:hover) { color: var(--color-primary-hover); }
+:where(.muted, .meta, .af-meta, .af-planned, small, .pm-eyebrow, .a11y-help,
+.answer-meta, .prompt-guide .meta) { color: var(--color-muted) !important; }
+:where(.pm-eyebrow, .gold, .pm-hero h1 em, em.gold) { color: var(--color-primary) !important; }
+:where(input, select, textarea) {
+  background-color: var(--color-surface-raised) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+:where(.pm-btn-gold, .hv-gold-btn, .hv-cta, .pt-primary, .aca-btn-gold, .agt-btn-gold,
+.wa-cta, .a11y-btn.primary) {
+  background: var(--color-accent) !important;
+  background-image: none !important;
+  color: var(--color-accent-ink) !important;
+  border-color: var(--color-accent) !important;
+}
+:where(.pm-btn-line, .hv-ghost-btn, .pt-btn, .a11y-btn, .aca-btn, .aca-btn-quiet,
+.agt-btn, .ail-btn) {
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+:where(.pm-chip, .pm-chip-gold, .pm-way-num, .pm-badge, .badge) {
+  background: var(--color-surface-raised) !important;
+  color: var(--color-muted) !important;
+  border-color: var(--color-border) !important;
+}
+:where(.success, .is-success, [data-status="success"], .status-success) {
+  color: var(--color-success) !important;
+}
+:where(.error, .is-error, [data-status="error"], .status-error, [role="alert"]) {
+  color: var(--color-error) !important;
+}
+:where(.warning, .is-warning, [data-status="warning"], .status-warning) {
+  color: var(--color-warning) !important;
+}
+:focus-visible {
+  outline-color: var(--color-primary) !important;
+}
+::selection {
+  background: var(--color-primary);
+  color: var(--color-text);
+}
+
+/* Text hierarchy: neutral text by default; primary only for links/emphasis. */
+body, h1, h2, h3, h4, h5, h6, p, li, dt, dd, blockquote, figcaption, label, legend, th, td, summary {
+  color: var(--color-text) !important;
+}
+:where(.muted, .meta, .af-meta, .af-planned, small, .pm-eyebrow, .a11y-help,
+.answer-meta, .prompt-guide .meta, .pm-way-num, .pm-chip, .badge) {
+  color: var(--color-muted) !important;
+}
+:where(a.hv-card, a.pm-way, a.pm-prompt, a.pm-cat, a.pm-tool, a.pm-path, a.path-card,
+a.hv-prompt-card, a.prompt-card) {
+  color: var(--color-text) !important;
+}
+:where(a.hv-card, a.pm-way, a.pm-prompt, a.pm-cat, a.pm-tool, a.pm-path, a.path-card,
+a.hv-prompt-card, a.prompt-card) h1,
+:where(a.hv-card, a.pm-way, a.pm-prompt, a.pm-cat, a.pm-tool, a.pm-path, a.path-card,
+a.hv-prompt-card, a.prompt-card) h2,
+:where(a.hv-card, a.pm-way, a.pm-prompt, a.pm-cat, a.pm-tool, a.pm-path, a.path-card,
+a.hv-prompt-card, a.prompt-card) h3 {
+  color: var(--color-text) !important;
+}
+:where(.pm-btn-gold, .hv-gold-btn, .hv-cta, .pt-primary, .aca-btn-gold, .agt-btn-gold,
+.wa-cta, .a11y-btn.primary, .a11y-btn.primary *) {
+  color: var(--color-accent-ink) !important;
+}
+:where(.pm-btn-line, .hv-ghost-btn, .pt-btn, .a11y-btn, .aca-btn, .aca-btn-quiet,
+.agt-btn, .ail-btn) {
+  color: var(--color-text) !important;
+}
+
+/* Resolve legacy design tokens into the restrained palette. */
+:root {
+  --bg: var(--color-bg);
+  --bg-2: var(--color-surface);
+  --panel: var(--color-surface);
+  --panel-2: var(--color-surface-raised);
+  --line: var(--color-border);
+  --text: var(--color-text);
+  --muted: var(--color-muted);
+  --gold: var(--color-primary);
+  --gold-soft: var(--color-primary);
+  --gold-pale: var(--color-primary);
+  --accent: var(--color-primary);
+  --accent-2: var(--color-primary);
+  --accent-3: var(--color-primary);
+  --teal: var(--color-primary);
+  --violet: var(--color-primary);
+  --good: var(--color-success);
+  --warn: var(--color-warning);
+  --bad: var(--color-error);
+  --hv-900: var(--color-bg);
+  --hv-800: var(--color-surface);
+  --hv-700: var(--color-surface);
+  --hv-600: var(--color-surface-raised);
+  --hv-500: var(--color-surface-raised);
+  --hv-gold: var(--color-primary);
+  --hv-gold-pale: var(--color-primary);
+  --hv-text: var(--color-text);
+  --hv-muted: var(--color-muted);
+  --hv-line: var(--color-border);
+  --hv-ink: var(--color-bg);
+}
+body.pm {
+  --ink: var(--color-bg);
+  --ink-2: var(--color-surface);
+  --ink-3: var(--color-surface-raised);
+  --line-dark: var(--color-border);
+  --ivory: var(--color-surface);
+  --paper: var(--color-surface);
+  --line-light: var(--color-border);
+  --text-dark: var(--color-text);
+  --muted-dark: var(--color-muted);
+  --text-light: var(--color-text);
+  --muted-light: var(--color-muted);
+  --gold: var(--color-primary);
+  --gold-2: var(--color-primary);
+  --gold-ink: var(--color-primary);
+  --blue: var(--color-primary);
+}
+.agt-page {
+  --agt-bg: var(--color-bg);
+  --agt-panel: var(--color-surface);
+  --agt-panel2: var(--color-surface-raised);
+  --agt-line: var(--color-border);
+  --agt-text: var(--color-text);
+  --agt-muted: var(--color-muted);
+  --agt-strong: var(--color-text);
+  --agt-gold: var(--color-primary);
+  --agt-goldp: var(--color-primary);
+  --agt-input: var(--color-surface-raised);
+  --agt-ok: var(--color-success);
+  --agt-warn: var(--color-warning);
+  --agt-bad: var(--color-error);
+}
+.aca-page, .academy-page {
+  --aca-bg: var(--color-bg);
+  --aca-panel: var(--color-surface);
+  --aca-panel-2: var(--color-surface-raised);
+  --aca-line: var(--color-border);
+  --aca-text: var(--color-text);
+  --aca-muted: var(--color-muted);
+  --aca-strong: var(--color-text);
+  --aca-gold: var(--color-primary);
+  --aca-gold-pale: var(--color-primary);
+  --aca-input: var(--color-surface-raised);
+  --aca-ok: var(--color-success);
+  --aca-warn: var(--color-warning);
+  --aca-bad: var(--color-error);
+}
+.ail-page { --ail-bg: var(--color-bg); --ail-panel: var(--color-surface); --ail-panel2: var(--color-surface-raised); --ail-line: var(--color-border); --ail-text: var(--color-text); --ail-muted: var(--color-muted); --ail-strong: var(--color-text); --ail-gold: var(--color-primary); --ail-goldp: var(--color-primary); --ail-input: var(--color-surface-raised); --ail-ok: var(--color-success); --ail-warn: var(--color-warning); --ail-bad: var(--color-error); }
+:where(.pm-search, .pm-filter) { background: var(--color-surface) !important; border-color: var(--color-border) !important; }
+:where(.pm-search input, .pm-search select, .pm-filter input, .pm-filter select) { background: var(--color-surface-raised) !important; color: var(--color-text) !important; border-color: var(--color-border) !important; }
+:where(.pm-float, .pm-float-b) { background: var(--color-surface-raised) !important; color: var(--color-text) !important; }
+:where(.pm-stats) { background: var(--color-surface) !important; }
+:where(.a11y-readbar, .a11y-readbar button, .a11y-readbar select) { background: var(--color-surface-raised) !important; color: var(--color-text) !important; border-color: var(--color-border) !important; }
+:where(.hv-nav a, .hv-nav summary) { color: var(--color-muted) !important; }
+:where(.hv-nav a:hover, .hv-nav summary:hover, .hv-nav a.active) { color: var(--color-text) !important; }
+
+:where(.pwa-toggle, .a11y-open-btn) {
+  background: var(--color-surface-raised) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+:where(.offline-badge) {
+  background: var(--color-surface-raised) !important;
+  color: var(--color-success) !important;
+  border-color: var(--color-success) !important;
+}
+:where(.a11y-readbar .a11y-speech-status) { color: var(--color-muted) !important; }
+
+/* Secondary actions stay on neutral surfaces; accent is for primary CTAs only. */
+.pt-btn:not(.pt-primary),
+.pm-btn:not(.pm-btn-gold):not(.pm-btn-line),
+.a11y-btn:not(.primary),
+.aca-btn:not(.aca-btn-gold),
+.agt-btn:not(.agt-btn-gold),
+.ail-btn,
+.hv-ghost-btn {
+  background: var(--color-surface-raised) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+:where(.prompt-text, .prompt-box, .prompt-detail, .prompt-guide) { color: var(--color-text) !important; }
+:where(.prompt-text code, .prompt-guide code) { color: var(--color-muted) !important; }
+
+html[data-a11y-theme="light"] {
+  --color-bg: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #EEF1F6;
+  --color-text: #111827;
+  --color-muted: #4B5563;
+  --color-border: #D1D5DB;
+  --color-primary: #1D4ED8;
+  --color-primary-hover: #1E40AF;
+  --color-accent: #B7791F;
+  --color-accent-ink: #1A1204;
+  --color-success: #15803D;
+  --color-error: #B91C1C;
+  --color-warning: #B45309;
+}
+html[data-a11y-theme="light"] :where(.prompt-text, .prompt-text *, pre, code) {
+  background: var(--color-surface-raised) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+
+/* Light-theme primary CTAs keep the accent; all other actions remain neutral. */
+html[data-a11y-theme="light"] :is(.pm-btn-gold, .hv-gold-btn, .hv-cta, .pt-primary,
+.aca-btn-gold, .agt-btn-gold, .wa-cta, .a11y-btn.primary) {
+  background: var(--color-accent) !important;
+  color: var(--color-accent-ink) !important;
+  border-color: var(--color-accent) !important;
+}
+html[data-a11y-theme="light"] :is(.pm-btn, .pt-btn, .a11y-btn, .aca-btn, .agt-btn, .ail-btn)
+  :not(.pt-primary):not(.pm-btn-gold):not(.hv-cta):not(.a11y-btn.primary):not(.aca-btn-gold):not(.agt-btn-gold) {
+  background: var(--color-surface-raised) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+.pm-hero::before, .pm-hero::after, .hv-hero::before, .hv-hero::after {
+  background: none !important;
+  background-image: none !important;
+}
+
+/* Final CTA guard: accent is used only here, always with the accessible ink. */
+.pm-btn-gold, .hv-gold-btn, .hv-cta, .pt-primary, .aca-btn-gold, .agt-btn-gold,
+.wa-cta, .a11y-btn.primary {
+  background: var(--color-accent) !important;
+  color: var(--color-accent-ink) !important;
+  border-color: var(--color-accent) !important;
+}
+html[data-a11y-theme="light"] .pm-btn-gold,
+html[data-a11y-theme="light"] .hv-gold-btn,
+html[data-a11y-theme="light"] .hv-cta,
+html[data-a11y-theme="light"] .pt-primary,
+html[data-a11y-theme="light"] .aca-btn-gold,
+html[data-a11y-theme="light"] .agt-btn-gold,
+html[data-a11y-theme="light"] .wa-cta,
+html[data-a11y-theme="light"] .a11y-btn.primary {
+  background: var(--color-accent) !important;
+  color: var(--color-accent-ink) !important;
+  border-color: var(--color-accent) !important;
+}
+
+.a11y-readbar-label { color: var(--color-text) !important; }
+
+.a11y-panel, dialog.a11y-panel { background: var(--color-surface) !important; color: var(--color-text) !important; border-color: var(--color-border) !important; }
+select option { background: var(--color-surface); color: var(--color-text); }
+
+.aca-subnav-wrap { background: var(--color-surface) !important; background-image: none !important; border-color: var(--color-border) !important; }
+
+.prose, .prose.cat-faq { background: var(--color-surface) !important; background-image: none !important; }
