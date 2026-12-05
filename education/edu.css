@@ -48,6 +48,9 @@
 .tool-out h4[data-tone=warn]{color:var(--cy-warn)}
 .tool-out h4[data-tone=bad]{color:var(--cy-bad)}
 .tool-out .edu-big{font-size:1.6rem;font-weight:800;letter-spacing:-.02em}
+/* Studio prompts and run sheets wrap instead of scrolling sideways on a phone. */
+#studio .tool-out pre,#storyboard .tool-out pre,#rights .tool-out pre,
+#script .tool-out pre,#dubbing .tool-out pre,#session .tool-out pre{white-space:pre-wrap;overflow-wrap:anywhere}
 .tool-out ul{margin:.4rem 0;padding-inline-start:1.1rem}
 .edu-chiprow{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0}
 .edu-chip{padding:.25rem .6rem;border-radius:999px;border:1px solid var(--line);font-size:.8rem;font-weight:700}

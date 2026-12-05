@@ -7,7 +7,7 @@
   const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
   const block = (title, text) => {
     const wrap = el('div');
-    wrap.append(el('h4', null, title));
+    wrap.append(el('p', 'cy-small', title));
     const pre = el('pre'); pre.textContent = text; pre.tabIndex = 0;
     wrap.append(pre);
     return wrap;
@@ -88,6 +88,136 @@
     out.append(el('h4', null, 'Subtitles (SRT)'));
     out.append(block('Save as .srt and check against the audio', srt));
     out.append(el('h4', null, 'Localisation checklist'));
+    out.append(ul);
+  }
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+  render();
+})();
+
+/* Dub length estimator: what a translation does to the running time. */
+(() => {
+  'use strict';
+  const form = document.querySelector('[data-dl-form]');
+  const out = document.querySelector('[data-dl-out]');
+  if (!form || !out) return;
+  const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+  const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
+
+  function render() {
+    const mins = clamp(Number(form.mins.value) || 0, 0, 600);
+    const secs = clamp(Number(form.secs.value) || 0, 0, 59);
+    const source = Math.round(mins * 60 + secs);
+    const expansion = clamp(Number(form.expansion.value) || 0, 0, 60);
+    const tolerance = clamp(Number(form.tolerance.value) || 0, 0, 30);
+    const lang = form.lang.value;
+
+    const dubbed = source * (1 + expansion / 100);
+    const over = dubbed - source;
+    const overPct = source ? (over / source) * 100 : 0;
+    const fits = overPct <= tolerance;
+    const cutShare = dubbed > 0 ? (over / dubbed) * 100 : 0;
+    const paceFactor = source > 0 ? dubbed / source : 1;
+    const perMinute = source > 0 ? over / (source / 60) : 0;
+
+    out.replaceChildren();
+    const verdict = el('h4', null, fits ? 'Fits the tolerance' : 'Over the tolerance');
+    verdict.dataset.tone = fits ? 'ok' : 'warn';
+    out.append(verdict);
+
+    if (!source) {
+      out.append(el('p', null, 'Enter the source duration to calculate.'));
+      return;
+    }
+
+    const head = el('p');
+    head.append(el('strong', null, `${mmss(source)} source → ${mmss(dubbed)} in ${lang}`));
+    head.append(document.createTextNode(` · ${over >= 0 ? '+' : ''}${over.toFixed(1)}s (${overPct.toFixed(1)}%) · ${perMinute.toFixed(1)}s per source minute.`));
+    out.append(head);
+
+    const pre = el('pre');
+    pre.textContent = [
+      `Source            ${mmss(source)} (${source}s)`,
+      `Expansion         ${expansion}% planning assumption`,
+      `Target language   ${lang}`,
+      `Dubbed estimate   ${mmss(dubbed)} (${dubbed.toFixed(1)}s)`,
+      `Overrun           ${over >= 0 ? '+' : ''}${over.toFixed(1)}s, ${overPct.toFixed(1)}%`,
+      `Tolerance         ${tolerance}% (${(source * tolerance / 100).toFixed(1)}s)`,
+      `Verdict           ${fits ? 'within tolerance' : 'exceeds tolerance'}`
+    ].join('\n');
+    pre.tabIndex = 0;
+    out.append(pre);
+
+    out.append(el('h4', null, 'Three ways to close the gap'));
+    const options = el('ul');
+    options.append(el('li', null, `Raise the pace by ${((paceFactor - 1) * 100).toFixed(1)}% to fit the original duration. Above about 10% listeners start to notice, so test it.`));
+    options.append(el('li', null, `Cut ${cutShare.toFixed(1)}% of the translated script, which is roughly ${Math.max(1, Math.round(cutShare / 100 * source / 2.5))} words at a natural pace.`));
+    options.append(el('li', null, `Keep the full translation and let the item run ${over.toFixed(1)}s longer, then re-cut the picture or shift what follows.`));
+    out.append(options);
+
+    out.append(el('p', 'cy-small', 'The expansion figure is a planning assumption, not a measurement. Time a 60-second sample in the real language pair before you commit to a locked cut.'));
+  }
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+  render();
+})();
+
+/* Session plan builder: a recording run sheet with clock times. */
+(() => {
+  'use strict';
+  const form = document.querySelector('[data-sp-form]');
+  const out = document.querySelector('[data-sp-out]');
+  if (!form || !out) return;
+  const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
+
+  function render() {
+    const raw = (form.start.value || '09:00').split(':');
+    const start = clamp(Number(raw[0]) || 0, 0, 23) * 60 + clamp(Number(raw[1]) || 0, 0, 59);
+    const segments = clamp(Math.round(Number(form.segments.value) || 3), 1, 12);
+    const segMin = clamp(Math.round(Number(form.segMin.value) || 25), 5, 120);
+    const buffer = clamp(Math.round(Number(form.buffer.value) || 10), 0, 60);
+    const guests = clamp(Math.round(Number(form.guests.value) || 2), 0, 8);
+
+    const clock = m => `${String(Math.floor((m % 1440) / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+    let t = start;
+    const rows = [];
+    for (let i = 1; i <= segments; i++) {
+      const from = t;
+      t += segMin;
+      rows.push(`${String(i).padStart(2, '0')}  ${clock(from)}-${clock(t)}  ${segMin} min  segment ${i}`);
+      if (i < segments && buffer) {
+        const bs = t;
+        t += buffer;
+        rows.push(`    ${clock(bs)}-${clock(t)}  ${buffer} min  buffer: reset, water, check levels`);
+      }
+    }
+    const totalMin = t - start;
+    const crosses = t >= 1440;
+
+    out.replaceChildren();
+    const head = el('p');
+    head.append(el('strong', null, `${clock(start)} to ${clock(t)} · ${totalMin} minutes booked · ${segments} segments · ${guests} guest${guests === 1 ? '' : 's'}`));
+    out.append(head);
+    if (crosses) out.append(el('p', 'cy-small', 'This plan runs past midnight. Check the venue and the team.'));
+
+    const pre = el('pre');
+    pre.textContent = `Session plan · ${clock(start)} start\n\n` + rows.join('\n') + `\n\nEnd ${clock(t)}. Booked ${totalMin} minutes including ${buffer} minute buffers.`;
+    pre.tabIndex = 0;
+    out.append(el('h4', null, 'Run sheet'));
+    out.append(pre);
+
+    const checks = [
+      `${guests} consent form${guests === 1 ? '' : 's'} signed before recording, with scope and withdrawal explained.`,
+      `${Math.max(1, guests + 1)} local recordings, one per microphone, not only the call recorder.`,
+      'Backup copied to a second drive before anyone leaves the room.',
+      `Files named ${clock(start).replace(':', '')}-segment-number-guest-name from the start, not afterwards.`,
+      'Levels checked on speech, not on a test tone, with peaks below clipping.',
+      'A five-minute test recording played back before the first real take.'
+    ];
+    const ul = el('ul'); checks.forEach(c => ul.append(el('li', null, c)));
+    out.append(el('h4', null, 'Before the first take'));
     out.append(ul);
   }
   form.addEventListener('input', render);

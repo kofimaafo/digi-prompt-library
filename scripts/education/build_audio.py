@@ -139,7 +139,7 @@ def module_page(i, m):
 def studio():
     body = f"""
 <section class="cy-section">
-<p class="cy-lede">Three tools in one page. Write a voiceover plan, split a transcript into timed subtitles, and build a localisation checklist. Nothing is uploaded and no voice is generated here.</p>
+<p class="cy-lede">Three tools in one page. Write a voiceover plan, split a transcript into timed subtitles and build a localisation checklist; estimate what a dub does to the running time; then build a recording run sheet with clock times. Nothing is uploaded and no voice is generated here.</p>
 <div class="tool" id="script">
 <p class="cy-kicker">Tool one</p><h3>Voiceover and caption builder</h3>
 <form class="tool-form" data-vo-form>
@@ -153,13 +153,36 @@ def studio():
 </form>
 <div class="tool-out" data-vo-out aria-live="polite"><p class="cy-small">Edit the script to build the outputs.</p></div>
 </div>
+<div class="tool" id="dubbing">
+<p class="cy-kicker">Tool two</p><h3>Dub length estimator</h3>
+<form class="tool-form" data-dl-form>
+  <div class="tool-field"><label for="d-mins">Source duration, minutes</label><input id="d-mins" name="mins" type="number" min="0" max="600" value="3"></div>
+  <div class="tool-field"><label for="d-secs">Seconds</label><input id="d-secs" name="secs" type="number" min="0" max="59" value="0"></div>
+  <div class="tool-field"><label for="d-expansion">Expansion assumption (per cent)</label><input id="d-expansion" name="expansion" type="number" min="0" max="60" value="15"></div>
+  <div class="tool-field"><label for="d-tolerance">Overrun you can accept (per cent)</label><input id="d-tolerance" name="tolerance" type="number" min="0" max="30" value="5"></div>
+  <div class="tool-field"><label for="d-lang">Target language</label>
+    <select id="d-lang" name="lang"><option>English</option><option>Twi</option><option>Ga</option><option>Ewe</option><option>Dagbani</option><option>Hausa</option><option>Yoruba</option><option>Igbo</option><option>Swahili</option><option>Amharic</option><option>Oromo</option><option>French</option><option>Arabic</option><option>Pidgin</option></select></div>
+</form>
+<div class="tool-out" data-dl-out aria-live="polite"><p class="cy-small">Change a value to estimate the dubbed length.</p></div>
+</div>
+<div class="tool" id="session">
+<p class="cy-kicker">Tool three</p><h3>Session plan builder</h3>
+<form class="tool-form" data-sp-form>
+  <div class="tool-field"><label for="p-start">Start time</label><input id="p-start" name="start" type="time" value="09:00"></div>
+  <div class="tool-field"><label for="p-segments">Segments</label><input id="p-segments" name="segments" type="number" min="1" max="12" value="4"></div>
+  <div class="tool-field"><label for="p-segmin">Minutes per segment</label><input id="p-segmin" name="segMin" type="number" min="5" max="120" value="25"></div>
+  <div class="tool-field"><label for="p-buffer">Buffer between segments (minutes)</label><input id="p-buffer" name="buffer" type="number" min="0" max="60" value="10"></div>
+  <div class="tool-field"><label for="p-guests">Guests</label><input id="p-guests" name="guests" type="number" min="0" max="8" value="2"></div>
+</form>
+<div class="tool-out" data-sp-out aria-live="polite"><p class="cy-small">Change a value to rebuild the run sheet.</p></div>
+</div>
 {callout("No voice is generated",
          "This page writes the plan and the subtitle file. Generating audio needs a platform and, for a real person's voice, recorded consent. Always have a native speaker review a localised track.", "warn")}
 </section>"""
     return page("Audio production studio | DigiTransact AI",
-                "Build a voiceover plan, timed SRT subtitles and a localisation checklist from one script, in the browser.",
+                "Build a voiceover plan, timed SRT subtitles, a localisation checklist, a dub length estimate and a recording run sheet, in the browser.",
                 TOOLS_URL, body, kicker="Audio academy", h1="Audio production studio",
-                lede="Script to voiceover plan to subtitles to localisation checklist.", scripts=["/audio/studio.js"], current="/audio/")
+                lede="Script, subtitles, dub timing and a run sheet.", scripts=["/audio/studio.js"], current="/audio/")
 
 
 def build():

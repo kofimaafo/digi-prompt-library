@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Visual production studio | DigiTransact AI</title>
-<meta name="description" content="Build an image prompt, a video prompt with camera movement, a shot list line and a pre-publish checklist from one scene description.">
+<meta name="description" content="Build an image prompt, a video prompt and a shot list, time a storyboard, and run a rights and disclosure check, all in the browser.">
 <link rel="canonical" href="https://digitransact.net/visual/studio/">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DigiTransact AI Education Centre">
 <meta property="og:title" content="Visual production studio | DigiTransact AI">
-<meta property="og:description" content="Build an image prompt, a video prompt with camera movement, a shot list line and a pre-publish checklist from one scene description.">
+<meta property="og:description" content="Build an image prompt, a video prompt and a shot list, time a storyboard, and run a rights and disclosure check, all in the browser.">
 <meta property="og:url" content="https://digitransact.net/visual/studio/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/vibe-coding/academy.css">
@@ -29,12 +29,12 @@
 </header>
 <main id="main" class="cy-wrap">
 <section class="cy-hero"><p class="cy-kicker">Visual academy</p><h1>Visual production studio</h1>
-<p class="cy-deck">One brief in, four usable outputs out.</p></section>
+<p class="cy-deck">Prompt, shot list, storyboard timings and a rights check.</p></section>
 
 <section class="cy-section">
-<p class="cy-lede">Describe the scene once. The studio writes an image prompt, a video prompt with camera movement, a shot list line and a checklist you should pass before publishing.</p>
+<p class="cy-lede">Three tools on one page. Build an image prompt, a video prompt and a shot list from one scene, time a storyboard that adds up, then run a rights and disclosure check before you publish. Nothing is uploaded and no image is generated here.</p>
 <div class="tool" id="studio">
-<p class="cy-kicker">Studio</p><h3>Prompt and shot builder</h3>
+<p class="cy-kicker">Tool one</p><h3>Prompt and shot builder</h3>
 <form class="tool-form" data-vis-form>
   <div class="tool-field"><label for="v-subject">Subject and action</label><input id="v-subject" name="subject" value="a market trader arranging tomatoes"></div>
   <div class="tool-field"><label for="v-place">Setting</label><input id="v-place" name="place" value="an open-air market in Kumasi at sunrise"></div>
@@ -52,6 +52,35 @@
   <div class="tool-field"><label for="v-negative">Avoid</label><input id="v-negative" name="negative" value="text, logos, extra fingers, warped faces"></div>
 </form>
 <div class="tool-out" data-vis-out aria-live="polite"><p class="cy-small">Change a field to rebuild the prompts.</p></div>
+</div>
+<div class="tool" id="storyboard">
+<p class="cy-kicker">Tool two</p><h3>Storyboard builder</h3>
+<form class="tool-form" data-sb-form>
+  <div class="tool-field" style="grid-column:1/-1"><label for="s-brief">Scene or story, in steps</label><input id="s-brief" name="brief" value="a trader unpacks tomatoes at dawn, two customers buy, she counts cash, then she closes the stall"></div>
+  <div class="tool-field"><label for="s-shots">Frames</label><input id="s-shots" name="shots" type="number" min="3" max="12" value="6"></div>
+  <div class="tool-field"><label for="s-total">Total duration (seconds)</label><input id="s-total" name="total" type="number" min="6" max="180" value="30"></div>
+  <div class="tool-field"><label for="s-style">Style</label>
+    <select id="s-style" name="style"><option selected>documentary</option><option>cinematic</option><option>social advert</option><option>explainer</option></select></div>
+  <div class="tool-field"><label for="s-ratio">Aspect ratio</label>
+    <select id="s-ratio" name="ratio"><option value="16:9" selected>16:9 landscape</option><option value="9:16">9:16 vertical</option><option value="1:1">1:1 square</option><option value="4:5">4:5 portrait</option></select></div>
+</form>
+<div class="tool-out" data-sb-out aria-live="polite"><p class="cy-small">Change the brief to rebuild the storyboard.</p></div>
+</div>
+<div class="tool" id="rights">
+<p class="cy-kicker">Tool three</p><h3>Rights and disclosure check</h3>
+<form class="tool-form" data-rr-form>
+  <div class="tool-field"><label for="r-use">Where it will be used</label>
+    <select id="r-use" name="use"><option value="ad">Paid advertising</option><option value="editorial">Editorial or news</option><option value="social" selected>Organic social post</option><option value="internal">Internal or training</option></select></div>
+  <div class="tool-field"><label for="r-people">People in the image</label>
+    <select id="r-people" name="people"><option value="none">No people</option><option value="synthetic" selected>Synthetic people only</option><option value="consented">Real people with consent</option><option value="none-consent">Real people without consent</option></select></div>
+  <div class="tool-field"><label for="r-brands">Third-party brands or logos visible</label>
+    <select id="r-brands" name="brands"><option value="no" selected>No</option><option value="yes">Yes</option></select></div>
+  <div class="tool-field"><label for="r-place">Location</label>
+    <select id="r-place" name="place"><option value="public" selected>Public place</option><option value="private">Private property</option><option value="sacred">Site of cultural or religious importance</option></select></div>
+  <div class="tool-field"><label for="r-mislead">Could a viewer mistake this for a real event?</label>
+    <select id="r-mislead" name="mislead"><option value="no" selected>No</option><option value="yes">Yes</option></select></div>
+</form>
+<div class="tool-out" data-rr-out aria-live="polite"><p class="cy-small">Change a field to rebuild the check.</p></div>
 </div>
 <div class="cy-callout cy-callout-warn"><strong>What the studio cannot check</strong><p>It cannot tell whether the generated image is accurate, licensed for your use or acceptable to the community it depicts. That review stays with you.</p></div>
 </section>
