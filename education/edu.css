@@ -123,3 +123,12 @@
   .cy-toggle span{display:none}
   .edu-tabs{-webkit-mask-image:linear-gradient(to right,#000 92%,transparent);mask-image:linear-gradient(to right,#000 92%,transparent)}
 }
+
+/* Prompt library */
+.pr-prompt{min-width:0}
+.pr-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0;font-size:.9rem}
+
+@media (max-width:40rem){
+  #pr-search{max-width:100%!important;width:100%}
+  .edu-actions{min-width:0}
+}
