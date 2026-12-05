@@ -53,6 +53,7 @@ NAV = [
     ("/ai-cybersecurity/", "Academy"),
     ("/ai-cybersecurity/#levels", "Levels"),
     ("/ai-cybersecurity/#practice", "Labs"),
+    ("/ai-cybersecurity/prompts/", "Prompts"),
     ("/ai-cybersecurity/lab/prompt-injection/", "Injection lab"),
 ]
 

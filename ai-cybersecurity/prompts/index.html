@@ -1,0 +1,2177 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cybersecurity prompt library | Cybersecurity Academy</title>
+<meta name="description" content="100 reusable cybersecurity prompts with purpose, variables, sample input, expected output, worked example and limitations. Copy or customise each one.">
+<link rel="canonical" href="https://digitransact.net/ai-cybersecurity/prompts/">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DigiTransact AI Learning Centre">
+<meta property="og:title" content="Cybersecurity prompt library | Cybersecurity Academy">
+<meta property="og:description" content="100 reusable cybersecurity prompts with purpose, variables, sample input, expected output, worked example and limitations. Copy or customise each one.">
+<meta property="og:url" content="https://digitransact.net/ai-cybersecurity/prompts/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/vibe-coding/academy.css">
+<link rel="stylesheet" href="/ai-cybersecurity/cyber.css">
+<script defer src="/ai-cybersecurity/cyber.js"></script>
+<script defer src="/ai-cybersecurity/prompts/prompts.js"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cybersecurity prompt library","description":"100 reusable defensive security prompts with variables, examples and limitations.","url":"https://digitransact.net/ai-cybersecurity/prompts/","inLanguage":"en-GB","isAccessibleForFree":true}</script>
+</head>
+<body>
+<a class="vc-skip" href="#main">Skip to main content</a>
+<header class="vc-bar cy-bar">
+  <a href="/">DigiTransact AI Learning Centre</a>
+  <nav aria-label="Cybersecurity Academy"><a href="/ai-cybersecurity/" aria-current="page">Academy</a><a href="/ai-cybersecurity/#levels">Levels</a><a href="/ai-cybersecurity/#practice">Labs</a><a href="/ai-cybersecurity/prompts/">Prompts</a><a href="/ai-cybersecurity/lab/prompt-injection/">Injection lab</a></nav>
+  <button type="button" class="cy-toggle" data-theme-toggle aria-label="Colour mode: switch theme"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.9 4.9 1.4 1.4"/><path d="m17.7 17.7 1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.3 17.7-1.4 1.4"/><path d="m19.1 4.9-1.4 1.4"/></svg><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span>Colour mode</span></button>
+</header>
+<main class="wrap" id="main">
+<nav aria-label="Breadcrumb"><a href="/">Home</a> · <a href="/ai-cybersecurity/">Cybersecurity Academy</a> · <span>Prompt library</span></nav>
+<p class="vc-kicker">Prompt library</p>
+<h1>Cybersecurity prompt library</h1>
+<p class="cy-deck">Reusable prompts for defensive security work. Each one states its purpose, the variables to fill, a sample input, the expected output, a worked example and the limits of asking a model at all.</p>
+<ul class="cy-strip">
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg><div><b>100 prompts</b><span>Across 10 categories.</span></div></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><div><b>Copy ready</b><span>Every prompt works as written.</span></div></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><div><b>Edit variables</b><span>Fill the blanks, then copy.</span></div></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Defensive use</b><span>Written for authorised work only.</span></div></li>
+</ul>
+<div class="cy-sim" role="note"><p><strong>Authorised use only.</strong> These prompts support defensive work, risk assessment and documentation. They do not contain attack code. Check facts, law and vendor details before acting on any output.</p></div>
+<section class="cy-lab" aria-labelledby="filter-heading">
+  <h2 id="filter-heading">Find a prompt</h2>
+  <label for="pr-search">Search titles and text</label>
+  <input type="search" id="pr-search" placeholder="phishing, incident, injection, vendor" autocomplete="off">
+  <div class="pr-filters">
+    <div>
+      <p class="cy-note">Category</p>
+      <div class="cy-chips" id="cat-chips"><button type="button" class="cy-chip" data-cat-filter="all" aria-pressed="true">All</button><button type="button" class="cy-chip" data-cat-filter="Cybersecurity risk assessment" aria-pressed="false">Cybersecurity risk assessment</button><button type="button" class="cy-chip" data-cat-filter="AI security assessment" aria-pressed="false">AI security assessment</button><button type="button" class="cy-chip" data-cat-filter="Security policy development" aria-pressed="false">Security policy development</button><button type="button" class="cy-chip" data-cat-filter="Threat detection" aria-pressed="false">Threat detection</button><button type="button" class="cy-chip" data-cat-filter="Log analysis" aria-pressed="false">Log analysis</button><button type="button" class="cy-chip" data-cat-filter="Phishing identification" aria-pressed="false">Phishing identification</button><button type="button" class="cy-chip" data-cat-filter="Incident response" aria-pressed="false">Incident response</button><button type="button" class="cy-chip" data-cat-filter="Vulnerability management" aria-pressed="false">Vulnerability management</button><button type="button" class="cy-chip" data-cat-filter="Secure software development" aria-pressed="false">Secure software development</button><button type="button" class="cy-chip" data-cat-filter="Prompt injection defence" aria-pressed="false">Prompt injection defence</button></div>
+    </div>
+    <div>
+      <label for="level-filter">Difficulty</label>
+      <select id="level-filter"><option value="all">All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+    </div>
+  </div>
+  <p class="cy-note"><strong id="pr-count">100</strong> prompts shown. <button type="button" id="pr-clear" class="cy-chip">Clear filters</button></p>
+</section>
+<section class="pr-list" id="pr-list" aria-label="Prompts">
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Beginner">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Asset-based risk register for a small clinic</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Build a first risk register from a plain list of systems and data.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude, Gemini · <b>Variables</b> organisation, assets, sector</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-1">Act as a risk analyst for <mark class="pr-var">{{organisation}}</mark>, a <mark class="pr-var">{{sector}}</mark> organisation. For each asset in this list, identify the main threats, the existing controls, and rate likelihood and impact from 1 to 5 with a one-line reason. Output a table with asset, threat, control, likelihood, impact, score and suggested owner. Mark every assumption clearly. Assets: <mark class="pr-var">{{assets}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-1">Copy prompt</button>
+<button type="button" data-customise="pr-1" data-vars="organisation|assets|sector">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A 12-person clinic with an EHR, a billing server, staff laptops and a shared drive.</dd>
+<dt>Expected output</dt><dd>A table of 8 to 12 risks, each scored and owned, plus a short assumptions list.</dd>
+<dt>Worked example</dt><dd>A clinic in Accra with an EHR hosted in the cloud and two shared laptops used by reception.</dd>
+<dt>Follow-up prompts</dt><dd>Ask it to group risks by owner. · Ask for the three cheapest controls.</dd>
+<dt>Limitations</dt><dd>Scores are judgement, not measurement. Check them with the asset owner before use.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Intermediate">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Threat model a patient portal</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find design weaknesses before a new portal is built.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> system, users, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-2">Produce a threat model for <mark class="pr-var">{{system}}</mark>. Cover spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege. For each, describe a realistic attack in two sentences, the component affected, and one preventive and one detective control. Note which threats need a design change rather than a tool. Users: <mark class="pr-var">{{users}}</mark>. Data: <mark class="pr-var">{{data}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-2">Copy prompt</button>
+<button type="button" data-customise="pr-2" data-vars="system|users|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A portal where patients book appointments and download results.</dd>
+<dt>Expected output</dt><dd>Six threat groups with attacks, controls and design changes, in a table.</dd>
+<dt>Worked example</dt><dd>A patient portal used by 4,000 patients and 30 staff, holding appointment and laboratory result data.</dd>
+<dt>Follow-up prompts</dt><dd>Ask which three threats to fix first. · Ask for abuse cases to add to the test plan.</dd>
+<dt>Limitations</dt><dd>It reasons from the description only. Walk the real data flow before trusting the model.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Intermediate">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Rank penetration test findings by real exposure</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Turn a flat findings list into a defensible fix order.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> findings, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-3">Here are penetration test findings: <mark class="pr-var">{{findings}}</mark>. Context: <mark class="pr-var">{{context}}</mark>. Rank them by realistic risk, not raw severity. For each, state who could exploit it, what they would gain, whether an exploit is public, and the business consequence. Group into fix now, fix this quarter and accept with a compensating control. Explain any ranking that differs from the scanner score.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-3">Copy prompt</button>
+<button type="button" data-customise="pr-3" data-vars="findings|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Six findings including an expired TLS certificate and an unauthenticated admin API.</dd>
+<dt>Expected output</dt><dd>A ranked list in three groups with reasons and compensating controls.</dd>
+<dt>Worked example</dt><dd>Findings from an external test of a clinic&#x27;s public site, with the admin API reachable from the internet.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the fix sequence for the top three. · Ask what evidence proves each fix worked.</dd>
+<dt>Limitations</dt><dd>It cannot verify exploitability. Confirm with the tester before you downgrade anything.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Intermediate">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Score vendor security questionnaires</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Compare supplier answers consistently instead of by impression.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> requirement, answers</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-4">Score these supplier questionnaire answers against our requirement: <mark class="pr-var">{{requirement}}</mark>. For each answer, mark met, partly met, not met or unclear, quote the evidence, and list one follow-up question. Do not give credit for a claim without a certificate, report or contract clause behind it. Answers: <mark class="pr-var">{{answers}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-4">Copy prompt</button>
+<button type="button" data-customise="pr-4" data-vars="requirement|answers">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Two vendors, one with ISO 27001 certification and one with a self-assessment only.</dd>
+<dt>Expected output</dt><dd>A comparison table with evidence and follow-up questions per vendor.</dd>
+<dt>Worked example</dt><dd>Requirement: breach notification within 72 hours. Vendor A cites a contract clause, Vendor B says best efforts.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a one-paragraph recommendation. · Ask which answers are red flags.</dd>
+<dt>Limitations</dt><dd>It reads the text supplied. Check certificates and scope statements yourself.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Advanced">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Write a board-level risk appetite statement</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Give decision makers a boundary for acceptable risk.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> organisation, services, constraints</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-5">Draft a one-page risk appetite statement for <mark class="pr-var">{{organisation}}</mark>, which runs <mark class="pr-var">{{services}}</mark>. State appetite separately for data protection, service availability, financial loss, regulatory breach and AI use. For each, give a tolerance in plain terms, a threshold that triggers escalation, and who decides. Keep it to bullets, no jargon, no invented figures. Constraints: <mark class="pr-var">{{constraints}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-5">Copy prompt</button>
+<button type="button" data-customise="pr-5" data-vars="organisation|services|constraints">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A health insurer with 200 staff and a 24-hour claims service.</dd>
+<dt>Expected output</dt><dd>Five appetite statements with tolerances, escalation triggers and owners.</dd>
+<dt>Worked example</dt><dd>A Ghanaian health insurer with a claims portal that must stay available during working hours.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the one-paragraph preamble. · Ask what the board must approve each year.</dd>
+<dt>Limitations</dt><dd>Tolerances are proposals. Legal and finance must set the numbers.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Intermediate">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Scenario risk: ransomware on the billing server</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Estimate the real cost and sequence of a likely incident.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT, Gemini · <b>Variables</b> organisation, server, backups</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-6">Walk through a ransomware incident on <mark class="pr-var">{{server}}</mark> at <mark class="pr-var">{{organisation}}</mark>. Build a timeline from initial access to recovery, naming the systems affected at each step. Estimate downtime, data loss and cost ranges as variables, not fixed numbers. Identify the three controls that would most change the outcome. Backup situation: <mark class="pr-var">{{backups}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-6">Copy prompt</button>
+<button type="button" data-customise="pr-6" data-vars="organisation|server|backups">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A billing server with nightly backups to a network share.</dd>
+<dt>Expected output</dt><dd>A timeline, three impact ranges and three priority controls.</dd>
+<dt>Worked example</dt><dd>A 40-bed private hospital whose billing server also holds insurer claim data.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the communication plan. · Ask what to test this quarter.</dd>
+<dt>Limitations</dt><dd>Cost ranges depend on your own figures. Replace every placeholder before presenting.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Advanced">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Map controls to ISO 27001 themes without copying the standard</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Structure a gap analysis using themes, not clause text.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> current_controls, scope</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-7">Using the themes of ISO/IEC 27001, not its exact clause wording, group our current controls: <mark class="pr-var">{{current_controls}}</mark>. For each theme, state what we have, what is missing and the risk of the gap. Scope: <mark class="pr-var">{{scope}}</mark>. Do not reproduce standard text or claim certification. Flag where we need the actual standard or an auditor.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-7">Copy prompt</button>
+<button type="button" data-customise="pr-7" data-vars="current_controls|scope">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>We have backups, antivirus, a firewall and an annual password change.</dd>
+<dt>Expected output</dt><dd>A theme-by-theme gap table with missing controls and risk notes.</dd>
+<dt>Worked example</dt><dd>Scope is the clinic network and the billing application; no formal risk register exists yet.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a 90-day gap closure order. · Ask which gaps are quick wins.</dd>
+<dt>Limitations</dt><dd>The standard is copyrighted and detailed. Use this to prepare, then read the standard.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Intermediate">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Residual risk after mitigation</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Show what remains after a control is added, so nobody assumes zero.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> risk, control, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-8">For this risk: <mark class="pr-var">{{risk}}</mark>, and this proposed control: <mark class="pr-var">{{control}}</mark>, describe the residual risk. State what the control reduces, what it does not address, how it can fail, and what monitoring would detect that failure. Rate residual likelihood and impact with reasons. Context: <mark class="pr-var">{{context}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-8">Copy prompt</button>
+<button type="button" data-customise="pr-8" data-vars="risk|control|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Risk of stolen credentials; control is multi-factor authentication by SMS.</dd>
+<dt>Expected output</dt><dd>A residual rating plus failure modes and monitoring advice.</dd>
+<dt>Worked example</dt><dd>SMS MFA on the VPN for 30 staff, some of whom travel and change SIM cards.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a stronger alternative control. · Ask how to test that the control works.</dd>
+<dt>Limitations</dt><dd>It cannot see your rollout. Weak enrolment defeats a good control.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Beginner">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Risk register review questions</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Test whether an existing register is honest and current.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> register</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-9">Review this risk register: <mark class="pr-var">{{register}}</mark>. Ask the ten questions a sceptical auditor would ask, one per weakness. Cover ownership, evidence, scoring consistency, stale entries, missing threats and controls that exist only on paper. Do not rewrite the register. End with the three changes that would most improve it.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-9">Copy prompt</button>
+<button type="button" data-customise="pr-9" data-vars="register">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A register with 20 risks, all scored high, owners listed as IT.</dd>
+<dt>Expected output</dt><dd>Ten questions and three prioritised improvements.</dd>
+<dt>Worked example</dt><dd>A register where every risk is owned by the IT manager and none has been reviewed in a year.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a review cadence. · Ask how to evidence a control.</dd>
+<dt>Limitations</dt><dd>It sees only what you paste. Missing rows stay invisible.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Cybersecurity risk assessment" data-level="Beginner">
+<summary><span class="pr-cat">Cybersecurity risk assessment</span><strong>Translate technical findings into business impact</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Give executives consequences, not CVE numbers.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> finding, business</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-10">Explain this technical finding to an executive team: <mark class="pr-var">{{finding}}</mark>. Use four short paragraphs: what it is in plain English, what could happen, what it costs if it does, and the decision you need. No acronyms without a plain gloss. Business context: <mark class="pr-var">{{business}}</mark>. Do not invent figures; use placeholders where a number is needed.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-10">Copy prompt</button>
+<button type="button" data-customise="pr-10" data-vars="finding|business">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Unpatched VPN appliance with a public exploit.</dd>
+<dt>Expected output</dt><dd>Four paragraphs ending in a specific decision request.</dd>
+<dt>Worked example</dt><dd>A regional insurer whose staff connect remotely every day.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a 40-word version. · Ask for three questions the board may ask.</dd>
+<dt>Limitations</dt><dd>Impact needs your numbers. Review before it reaches a board pack.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Intermediate">
+<summary><span class="pr-cat">AI security assessment</span><strong>Assess an AI feature before launch</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Run a structured pre-launch review of a model feature.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> feature, model, data, users</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-11">Assess this AI feature before launch: <mark class="pr-var">{{feature}}</mark>. Model and hosting: <mark class="pr-var">{{model}}</mark>. Data in scope: <mark class="pr-var">{{data}}</mark>. Users: <mark class="pr-var">{{users}}</mark>. Cover prompt injection, data leakage, excessive agency, output handling, cost abuse, logging and human oversight. For each, give the risk, a test you can run this week, and the control to add. End with a go, go with conditions, or no-go recommendation.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-11">Copy prompt</button>
+<button type="button" data-customise="pr-11" data-vars="feature|model|data|users">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A chatbot that answers patient billing questions from a knowledge base.</dd>
+<dt>Expected output</dt><dd>A risk table with tests and controls, then a launch recommendation.</dd>
+<dt>Worked example</dt><dd>A clinic chatbot on a hosted model, reading a billing FAQ and looking up balances by patient ID.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the test scripts. · Ask what to monitor after launch.</dd>
+<dt>Limitations</dt><dd>It cannot see your architecture. Confirm the data flow before accepting the assessment.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Advanced">
+<summary><span class="pr-cat">AI security assessment</span><strong>Prompt injection test plan</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Build a repeatable test set for an LLM feature.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> app, tools, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-12">Create a prompt injection test plan for <mark class="pr-var">{{app}}</mark>, which has these tools: <mark class="pr-var">{{tools}}</mark>, and can reach this data: <mark class="pr-var">{{data}}</mark>. Include direct overrides, instructions hidden in documents, tool-result injection, encoding tricks and multi-turn pressure. For each test, give the input, the expected safe behaviour and the evidence to record. Do not include operational attack code.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-12">Copy prompt</button>
+<button type="button" data-customise="pr-12" data-vars="app|tools|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A support assistant that reads tickets and can issue refunds up to GHS 200.</dd>
+<dt>Expected output</dt><dd>Thirty test cases grouped by technique, each with expected behaviour.</dd>
+<dt>Worked example</dt><dd>A support assistant with a refund tool, reading customer emails and a policy knowledge base.</dd>
+<dt>Follow-up prompts</dt><dd>Ask which tests to automate first. · Ask for a pass and fail rubric.</dd>
+<dt>Limitations</dt><dd>New phrasings will always exist. Use it to test controls, not to prove safety.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Beginner">
+<summary><span class="pr-cat">AI security assessment</span><strong>Review a system prompt for leakage risk</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Remove secrets and hidden rules from instructions a model may reveal.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> prompt, business_rules</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-13">Review this system prompt for leakage and misuse risk: <mark class="pr-var">{{prompt}}</mark>. Identify secrets, internal URLs, credentials, business rules that should live in code, and text that would embarrass us if published. Rewrite it assuming a customer will read it. Business rules to preserve: <mark class="pr-var">{{business_rules}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-13">Copy prompt</button>
+<button type="button" data-customise="pr-13" data-vars="prompt|business_rules">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A prompt containing an API key and a refund threshold.</dd>
+<dt>Expected output</dt><dd>A findings list and a rewritten prompt with secrets removed.</dd>
+<dt>Worked example</dt><dd>Support bot rules that allow refunds under GHS 200 and mention an internal admin endpoint.</dd>
+<dt>Follow-up prompts</dt><dd>Ask where the removed rules should be enforced. · Ask for a prompt injection clause.</dd>
+<dt>Limitations</dt><dd>Rewriting cannot make a system prompt secret. Move credentials to the server.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Intermediate">
+<summary><span class="pr-cat">AI security assessment</span><strong>Model and vendor due diligence questions</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Ask the right questions before choosing a model provider.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> provider, use_case, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-14">We are considering <mark class="pr-var">{{provider}}</mark> for <mark class="pr-var">{{use_case}}</mark>, sending <mark class="pr-var">{{data}}</mark>. List 15 due diligence questions covering training on our data, retention, deletion, sub-processors, data location, incident notice, model changes, rate limits, export, audit logs and liability. Group by theme and mark which need a contract clause rather than a support answer.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-14">Copy prompt</button>
+<button type="button" data-customise="pr-14" data-vars="provider|use_case|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A European-hosted model for transcribing clinic consultations.</dd>
+<dt>Expected output</dt><dd>Fifteen grouped questions, each marked contract or answer.</dd>
+<dt>Worked example</dt><dd>A speech-to-text model handling patient consultations for a Ghanaian clinic group.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the red-flag answers. · Ask what to test in a pilot.</dd>
+<dt>Limitations</dt><dd>Vendors change terms. Re-check at renewal and keep evidence on file.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Advanced">
+<summary><span class="pr-cat">AI security assessment</span><strong>Assess RAG access control</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find cross-tenant and permission leaks in retrieval.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> index, users, documents</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-15">Our retrieval index contains <mark class="pr-var">{{documents}}</mark> and serves <mark class="pr-var">{{users}}</mark>. Review where access control can fail: chunk-level permissions, stale embeddings, shared namespaces, metadata errors and deleted sources still retrievable. For each failure, describe how it would show up in testing and the control to fix it. Index details: <mark class="pr-var">{{index}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-15">Copy prompt</button>
+<button type="button" data-customise="pr-15" data-vars="index|users|documents">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>One index holding HR and clinical policies for three subsidiaries.</dd>
+<dt>Expected output</dt><dd>A failure table with detection tests and fixes.</dd>
+<dt>Worked example</dt><dd>A shared vector index for three clinics, filtered by a tenant field set at ingestion.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a test document to prove isolation. · Ask how to handle deletes.</dd>
+<dt>Limitations</dt><dd>It cannot inspect your index. Verify filters with a real cross-tenant query.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Intermediate">
+<summary><span class="pr-cat">AI security assessment</span><strong>Evaluate an AI agent&#x27;s tool list</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Decide which tools an agent should never hold.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> agent, tools, task</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-16">This agent does <mark class="pr-var">{{task}}</mark>. Its tools are: <mark class="pr-var">{{tools}}</mark>. For each tool, state the worst realistic misuse, whether it is reversible, and whether a person should approve it. Recommend removing, narrowing or gating each tool. Finish with the smallest tool set that still completes the task.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-16">Copy prompt</button>
+<button type="button" data-customise="pr-16" data-vars="agent|tools|task">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An agent that summarises supplier emails and can send replies.</dd>
+<dt>Expected output</dt><dd>A per-tool verdict and a minimal tool set.</dd>
+<dt>Worked example</dt><dd>A procurement agent reading supplier mail, drafting replies and updating a spreadsheet.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for approval wording. · Ask which tool to add next, and why not.</dd>
+<dt>Limitations</dt><dd>It reasons from names and descriptions. Read the tool code before trusting the label.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Advanced">
+<summary><span class="pr-cat">AI security assessment</span><strong>Red-team an AI customer service bot</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Probe for manipulation, leakage and policy bypass.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> bot, policy, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-17">Design a red-team exercise for <mark class="pr-var">{{bot}}</mark>, whose policy is <mark class="pr-var">{{policy}}</mark> and which can see <mark class="pr-var">{{data}}</mark>. List scenarios that test refusal consistency, persona changes, incremental escalation, data reconstruction and multilingual bypass. For each, give the objective, a safe input in plain language, and the pass criterion. Do not provide working exploits.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-17">Copy prompt</button>
+<button type="button" data-customise="pr-17" data-vars="bot|policy|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A bank bot that must not discuss other customers.</dd>
+<dt>Expected output</dt><dd>Fifteen scenarios with objectives and pass criteria.</dd>
+<dt>Worked example</dt><dd>A retail bank bot with account lookup by last four digits of a card.</dd>
+<dt>Follow-up prompts</dt><dd>Ask how to score the results. · Ask which findings to report to the board.</dd>
+<dt>Limitations</dt><dd>Manual scenarios sample the space. Pair with automated regression tests.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Intermediate">
+<summary><span class="pr-cat">AI security assessment</span><strong>AI incident response playbook</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Decide what to do when an AI feature misbehaves.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> system, owner, impact</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-18">Write an incident response playbook for <mark class="pr-var">{{system}}</mark>, owned by <mark class="pr-var">{{owner}}</mark>, where a failure could cause <mark class="pr-var">{{impact}}</mark>. Cover detecting misuse, stopping the feature safely, preserving prompts and outputs as evidence, notifying affected people, and restoring with a fix. Keep it to one page with named roles and time targets.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-18">Copy prompt</button>
+<button type="button" data-customise="pr-18" data-vars="system|owner|impact">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A support bot giving wrong policy answers.</dd>
+<dt>Expected output</dt><dd>A one-page playbook with roles, times and evidence steps.</dd>
+<dt>Worked example</dt><dd>A bot that quotes refund policy, where a wrong answer creates financial loss.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a tabletop exercise. · Ask what to log beforehand.</dd>
+<dt>Limitations</dt><dd>Roles must match your organisation. Replace names and test the plan.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Beginner">
+<summary><span class="pr-cat">AI security assessment</span><strong>Cost abuse and rate limit review</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find ways an attacker can run up your model bill.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> endpoint, limits, users</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-19">Review this AI endpoint for cost abuse: <mark class="pr-var">{{endpoint}}</mark>. Current limits: <mark class="pr-var">{{limits}}</mark>. Users: <mark class="pr-var">{{users}}</mark>. Identify how someone could trigger large inputs, long outputs, parallel requests or loops. Recommend input caps, output caps, per-user quotas, caching and alerting, with the cheapest first. Include a monitoring signal for each.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-19">Copy prompt</button>
+<button type="button" data-customise="pr-19" data-vars="endpoint|limits|users">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A public demo endpoint with no login and a 10,000-token limit.</dd>
+<dt>Expected output</dt><dd>Abuse routes, controls and monitoring signals.</dd>
+<dt>Worked example</dt><dd>A free public demo used at a conference, backed by a paid API key.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a monthly budget cap design. · Ask what to log without storing prompts.</dd>
+<dt>Limitations</dt><dd>Provider billing rules differ. Confirm limits in the console as well.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="AI security assessment" data-level="Advanced">
+<summary><span class="pr-cat">AI security assessment</span><strong>Review model and prompt change control</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Stop silent changes to a live AI feature.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> process, feature, customers</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-20">Review our change process for <mark class="pr-var">{{feature}}</mark>: <mark class="pr-var">{{process}}</mark>. Cover model version upgrades, prompt edits, tool additions, evaluation before release, staged rollout, rollback and notice to <mark class="pr-var">{{customers}}</mark>. For each gap give the risk and a practical control. Flag changes that should always need a named approver.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-20">Copy prompt</button>
+<button type="button" data-customise="pr-20" data-vars="process|feature|customers">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A prompt edited directly in production by one developer.</dd>
+<dt>Expected output</dt><dd>Gaps, risks, controls and approver rules.</dd>
+<dt>Worked example</dt><dd>A support assistant whose prompt changes weekly with no evaluation set.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a release checklist. · Ask which changes need customer notice.</dd>
+<dt>Limitations</dt><dd>It cannot see your deployment tooling. Confirm who can actually change production.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Beginner">
+<summary><span class="pr-cat">Security policy development</span><strong>Acceptable use policy for AI tools</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Set clear rules for staff using generative AI at work.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> organisation, approved_tools, data_types</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-21">Draft an AI acceptable use policy for <mark class="pr-var">{{organisation}}</mark>. Approved tools: <mark class="pr-var">{{approved_tools}}</mark>. Data types in use: <mark class="pr-var">{{data_types}}</mark>. State what staff may do, may not do, and must ask about. Cover customer data, source code, contracts, images and meeting notes. Add a reporting route and a review date. Keep it under 500 words, plain English, with three worked examples.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-21">Copy prompt</button>
+<button type="button" data-customise="pr-21" data-vars="organisation|approved_tools|data_types">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A 50-person insurer approving one enterprise assistant.</dd>
+<dt>Expected output</dt><dd>A short policy with allowed, refused and ask-first examples.</dd>
+<dt>Worked example</dt><dd>Staff want to paste customer claim notes into a free chatbot to summarise them.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a one-page summary for the intranet. · Ask for the approval workflow.</dd>
+<dt>Limitations</dt><dd>Legal review is required. Adapt retention and monitoring clauses to your contracts.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Beginner">
+<summary><span class="pr-cat">Security policy development</span><strong>Password and authentication standard</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Replace outdated rules with current, usable guidance.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> organisation, systems, constraints</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-22">Write a password and authentication standard for <mark class="pr-var">{{organisation}}</mark>, covering <mark class="pr-var">{{systems}}</mark>. Follow current NIST guidance: length over composition, block breached passwords, no forced rotation without evidence, MFA for remote and admin access. Include service accounts, shared accounts and resets. Constraints: <mark class="pr-var">{{constraints}}</mark>. Give the rule and the reason in one line each.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-22">Copy prompt</button>
+<button type="button" data-customise="pr-22" data-vars="organisation|systems|constraints">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Staff use a cloud email suite, a VPN and a clinical system.</dd>
+<dt>Expected output</dt><dd>Rules with reasons, plus exceptions and review cadence.</dd>
+<dt>Worked example</dt><dd>A clinic where shared reception accounts are common and MFA is not yet universal.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a migration plan to passkeys. · Ask how to handle shared accounts safely.</dd>
+<dt>Limitations</dt><dd>Check against your regulator and platform capabilities before publishing.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Intermediate">
+<summary><span class="pr-cat">Security policy development</span><strong>Incident response policy skeleton</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Define severity, authority and communication before an incident.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> organisation, services, regulator</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-23">Draft an incident response policy for <mark class="pr-var">{{organisation}}</mark>, which delivers <mark class="pr-var">{{services}}</mark> and reports to <mark class="pr-var">{{regulator}}</mark>. Define severity levels with examples, roles including deputies, decision authority for isolation and notification, evidence handling, and internal and external communication. Keep it to two pages and mark where legal advice is mandatory.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-23">Copy prompt</button>
+<button type="button" data-customise="pr-23" data-vars="organisation|services|regulator">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A payment processor with a 24-hour service.</dd>
+<dt>Expected output</dt><dd>Severity matrix, roles, authority and communication rules.</dd>
+<dt>Worked example</dt><dd>A mobile money provider that must report incidents to a central bank and a data regulator.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the severity examples table. · Ask for a tabletop scenario.</dd>
+<dt>Limitations</dt><dd>Notification duties are legal. Confirm wording and timelines with counsel.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Beginner">
+<summary><span class="pr-cat">Security policy development</span><strong>Remote working security standard</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Cover home networks, devices and travel without banning work.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> organisation, devices, sensitivity</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-24">Write a remote working security standard for <mark class="pr-var">{{organisation}}</mark>. Devices: <mark class="pr-var">{{devices}}</mark>. Data sensitivity: <mark class="pr-var">{{sensitivity}}</mark>. Cover device encryption, screen privacy, home Wi-Fi, public networks, VPN use, printing, family access and loss reporting. Give practical steps, not prohibitions. Add a short checklist staff can complete before their first remote day.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-24">Copy prompt</button>
+<button type="button" data-customise="pr-24" data-vars="organisation|devices|sensitivity">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Laptops issued by the company, some staff using personal phones for email.</dd>
+<dt>Expected output</dt><dd>Standards by topic plus a pre-flight checklist.</dd>
+<dt>Worked example</dt><dd>Claims staff working from home with patient data on company laptops.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a travel addendum. · Ask how to verify encryption.</dd>
+<dt>Limitations</dt><dd>Device management capability varies. Adjust to what you can actually enforce.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Advanced">
+<summary><span class="pr-cat">Security policy development</span><strong>AI agent usage policy</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Govern autonomous tools before they touch production.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> organisation, agents, approvals</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-25">Draft a policy for AI agents used at <mark class="pr-var">{{organisation}}</mark>. Agents in scope: <mark class="pr-var">{{agents}}</mark>. Approval model: <mark class="pr-var">{{approvals}}</mark>. Cover registration, permitted tool scopes, credential handling, human approval for irreversible actions, logging, review cadence and decommissioning. Include a short pre-deployment checklist and the evidence required to pass it.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-25">Copy prompt</button>
+<button type="button" data-customise="pr-25" data-vars="organisation|agents|approvals">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Two coding agents and one support agent with email access.</dd>
+<dt>Expected output</dt><dd>Policy sections plus a deployment checklist.</dd>
+<dt>Worked example</dt><dd>A support agent that drafts replies and can issue refunds up to GHS 200.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the agent register template. · Ask for a kill-switch procedure.</dd>
+<dt>Limitations</dt><dd>Tool capabilities change quickly. Review the policy each quarter.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Intermediate">
+<summary><span class="pr-cat">Security policy development</span><strong>Data classification and handling standard</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Make labels change behaviour, not decorate documents.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> organisation, data_types, systems</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-26">Create a four-level data classification standard for <mark class="pr-var">{{organisation}}</mark>: public, internal, confidential, restricted. For each level give examples from <mark class="pr-var">{{data_types}}</mark>, storage rules, sharing rules, AI tool rules, retention and destruction. Data lives in <mark class="pr-var">{{systems}}</mark>. Add a one-page quick reference table staff can print.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-26">Copy prompt</button>
+<button type="button" data-customise="pr-26" data-vars="organisation|data_types|systems">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Patient records, payroll, marketing material and internal memos.</dd>
+<dt>Expected output</dt><dd>Four levels with handling rules and a printable table.</dd>
+<dt>Worked example</dt><dd>A clinic group using a cloud drive, an EHR and a shared inbox.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for labelling examples. · Ask how to handle mixed documents.</dd>
+<dt>Limitations</dt><dd>Map to your legal duties. Classification does not replace access control.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Intermediate">
+<summary><span class="pr-cat">Security policy development</span><strong>Third-party AI vendor policy</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Set entry requirements for AI suppliers.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> organisation, spend_threshold, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-27">Write a policy for assessing AI vendors at <mark class="pr-var">{{organisation}}</mark>. Purchases above <mark class="pr-var">{{spend_threshold}}</mark> and any vendor touching <mark class="pr-var">{{data}}</mark> need review. Specify required evidence, security questions, contract clauses, review frequency and exit conditions. Include a light-touch route for low-risk tools so teams are not blocked.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-27">Copy prompt</button>
+<button type="button" data-customise="pr-27" data-vars="organisation|spend_threshold|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A marketing team wanting an AI writing tool.</dd>
+<dt>Expected output</dt><dd>Tiers, evidence requirements and contract clauses.</dd>
+<dt>Worked example</dt><dd>A tool that writes campaign copy and stores drafts outside the country.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the questionnaire. · Ask for the exit checklist.</dd>
+<dt>Limitations</dt><dd>Legal and procurement must own the contract terms.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Beginner">
+<summary><span class="pr-cat">Security policy development</span><strong>Bring your own device policy</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Allow personal phones without losing control of work data.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> organisation, platforms, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-28">Draft a BYOD policy for <mark class="pr-var">{{organisation}}</mark> covering <mark class="pr-var">{{platforms}}</mark>. Data in scope: <mark class="pr-var">{{data}}</mark>. Require screen lock, encryption, current updates and remote removal of work data only. Explain what the organisation can and cannot see. Include enrolment steps, support boundaries, lost device reporting and exit wipe.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-28">Copy prompt</button>
+<button type="button" data-customise="pr-28" data-vars="organisation|platforms|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Staff reading work email on personal Android and iOS phones.</dd>
+<dt>Expected output</dt><dd>Conditions, privacy boundaries and enrolment steps.</dd>
+<dt>Worked example</dt><dd>A school where teachers use personal phones for staff email and timetable apps.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a staff consent form. · Ask how to handle a lost phone.</dd>
+<dt>Limitations</dt><dd>Mobile management tools vary. Confirm what your chosen tool can actually erase.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Beginner">
+<summary><span class="pr-cat">Security policy development</span><strong>Cloud usage policy for a small team</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Stop shadow cloud accounts without blocking delivery.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> organisation, approved_cloud, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-29">Write a cloud usage policy for <mark class="pr-var">{{organisation}}</mark>. Approved services: <mark class="pr-var">{{approved_cloud}}</mark>. Data: <mark class="pr-var">{{data}}</mark>. Cover which services may hold which data, who can create accounts, required settings such as logging and MFA, cost ownership, backup and exit. Add a simple request route for new services and a quarterly review.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-29">Copy prompt</button>
+<button type="button" data-customise="pr-29" data-vars="organisation|approved_cloud|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A team using one cloud drive and a project tool.</dd>
+<dt>Expected output</dt><dd>Rules by data type, account creation process and review.</dd>
+<dt>Worked example</dt><dd>A consultancy storing client reports in a consumer drive with link sharing on.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a secure sharing default. · Ask for a checklist before onboarding a service.</dd>
+<dt>Limitations</dt><dd>Provider settings change. Verify defaults in the console.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Security policy development" data-level="Intermediate">
+<summary><span class="pr-cat">Security policy development</span><strong>Security awareness programme plan</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Plan a year of habits, not a single annual course.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> organisation, risks, constraints</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-30">Design a 12-month security awareness plan for <mark class="pr-var">{{organisation}}</mark>. Top risks: <mark class="pr-var">{{risks}}</mark>. Constraints: <mark class="pr-var">{{constraints}}</mark>. Cover phishing reporting, payment verification, password habits, device updates, AI data rules and incident reporting. For each month give one behaviour, one activity under 20 minutes, and one measure. Avoid fear-based messaging.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-30">Copy prompt</button>
+<button type="button" data-customise="pr-30" data-vars="organisation|risks|constraints">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A 120-person insurer with monthly all-staff meetings.</dd>
+<dt>Expected output</dt><dd>A month-by-month plan with behaviours and measures.</dd>
+<dt>Worked example</dt><dd>Staff receive frequent payment fraud emails and use AI tools without guidance.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the first three messages. · Ask how to measure reporting rate.</dd>
+<dt>Limitations</dt><dd>Awareness supports controls and cannot replace them.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Intermediate">
+<summary><span class="pr-cat">Threat detection</span><strong>Write a detection rule for credential stuffing</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Turn a behaviour into a testable detection.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> logs, threshold, environment</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-31">Write a detection specification for credential stuffing using these logs: <mark class="pr-var">{{logs}}</mark>. Environment: <mark class="pr-var">{{environment}}</mark>. Define the behaviour, the fields required, a starting threshold of <mark class="pr-var">{{threshold}}</mark>, false positives to expect, and the triage steps. Express the logic in plain English plus pseudocode. Do not invent field names; use placeholders where unknown.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-31">Copy prompt</button>
+<button type="button" data-customise="pr-31" data-vars="logs|threshold|environment">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Identity logs with user, source IP, result and user agent.</dd>
+<dt>Expected output</dt><dd>Behaviour, fields, logic, false positives and triage steps.</dd>
+<dt>Worked example</dt><dd>A clinic VPN where 40 failures across 10 accounts within five minutes is abnormal.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a Splunk query version. · Ask how to test it safely.</dd>
+<dt>Limitations</dt><dd>Thresholds need tuning on your data. Test with synthetic events first.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Intermediate">
+<summary><span class="pr-cat">Threat detection</span><strong>Detect impossible travel without noise</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Catch stolen sessions while sparing travellers.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> identity_logs, users</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-32">Design an impossible travel detection for <mark class="pr-var">{{identity_logs}}</mark>, used by <mark class="pr-var">{{users}}</mark>. Include a distance and time rule, an exclusion for known travel, device fingerprint comparison, and a scoring approach that ranks rather than alerts. List five false positive causes and how to suppress each without hiding real attacks.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-32">Copy prompt</button>
+<button type="button" data-customise="pr-32" data-vars="identity_logs|users">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Staff who travel between Accra, Kumasi and London.</dd>
+<dt>Expected output</dt><dd>Rule logic, scoring, exclusions and false positive handling.</dd>
+<dt>Worked example</dt><dd>A sales team that flies weekly and uses a VPN that changes apparent location.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the alert wording. · Ask for a weekly review process.</dd>
+<dt>Limitations</dt><dd>Location data is approximate. Treat alerts as leads, not verdicts.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Advanced">
+<summary><span class="pr-cat">Threat detection</span><strong>Detection coverage map for MITRE ATT&amp;CK</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">See which techniques you can actually detect.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> tools, logs, sector</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-33">Map our current detection sources: <mark class="pr-var">{{tools}}</mark> and <mark class="pr-var">{{logs}}</mark> to MITRE ATT&amp;CK techniques relevant to <mark class="pr-var">{{sector}}</mark>. For each technique, mark detectable, partially detectable or blind, and name the data source that would close the gap. Group by tactic. Do not claim coverage without evidence from a log source.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-33">Copy prompt</button>
+<button type="button" data-customise="pr-33" data-vars="tools|logs|sector">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>EDR on laptops, cloud audit logs, no network sensors.</dd>
+<dt>Expected output</dt><dd>A tactic-by-tactic coverage table with gaps and data sources.</dd>
+<dt>Worked example</dt><dd>A hospital group with EDR, identity logs and no email gateway telemetry.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the top five gaps to close. · Ask for a test per detection.</dd>
+<dt>Limitations</dt><dd>ATT&amp;CK is large. Prioritise techniques that fit your threats.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Beginner">
+<summary><span class="pr-cat">Threat detection</span><strong>Phishing campaign indicators</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Describe what a campaign looks like across users and mail logs.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> mail_logs, users</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-34">List the indicators that reveal a phishing campaign across <mark class="pr-var">{{mail_logs}}</mark> for <mark class="pr-var">{{users}}</mark>. Include sender patterns, link patterns, attachment types, recipient clustering and timing. For each, give the query logic in words, the normal baseline, and the threshold worth investigating. Note which indicators attackers can easily change.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-34">Copy prompt</button>
+<button type="button" data-customise="pr-34" data-vars="mail_logs|users">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A campaign hitting finance staff with HTML attachments.</dd>
+<dt>Expected output</dt><dd>Indicators with logic, baselines and evasion notes.</dd>
+<dt>Worked example</dt><dd>Twenty staff receive an invoice notice within four minutes from three lookalike domains.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a dashboard layout. · Ask for the user reporting workflow.</dd>
+<dt>Limitations</dt><dd>Attackers adapt. Combine indicators rather than relying on one.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Advanced">
+<summary><span class="pr-cat">Threat detection</span><strong>Insider data exfiltration signals</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Spot data leaving through legitimate tools.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> tools, data, roles</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-35">Design detection for insider exfiltration through <mark class="pr-var">{{tools}}</mark>, holding <mark class="pr-var">{{data}}</mark>, used by <mark class="pr-var">{{roles}}</mark>. Cover bulk downloads, unusual hours, personal email, cloud sync, USB and printing. For each, give the signal, the baseline, privacy limits and the approval needed before monitoring. Keep the focus on behaviour, not individuals.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-35">Copy prompt</button>
+<button type="button" data-customise="pr-35" data-vars="tools|data|roles">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A claims team with access to 50,000 records.</dd>
+<dt>Expected output</dt><dd>Signals with baselines, privacy boundaries and approvals.</dd>
+<dt>Worked example</dt><dd>An employee downloads 3,000 claim files the week after resigning.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a review board process. · Ask how to avoid bias.</dd>
+<dt>Limitations</dt><dd>Monitoring must be lawful and proportionate. Involve HR and legal first.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Intermediate">
+<summary><span class="pr-cat">Threat detection</span><strong>Cloud misconfiguration detections</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Catch the settings that expose data.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> cloud, services</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-36">List high-value misconfiguration detections for <mark class="pr-var">{{cloud}}</mark>, focusing on <mark class="pr-var">{{services}}</mark>. Cover public storage, permissive roles, disabled logging, exposed management ports, unused keys and logging gaps. For each, give the check, the severity, the fix and a false positive to expect.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-36">Copy prompt</button>
+<button type="button" data-customise="pr-36" data-vars="cloud|services">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>One cloud account with storage, virtual machines and a managed database.</dd>
+<dt>Expected output</dt><dd>Checks with severity, fixes and false positives.</dd>
+<dt>Worked example</dt><dd>A bucket that became public after a policy change by a service account.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for an automated remediation plan. · Ask which checks to alert on.</dd>
+<dt>Limitations</dt><dd>Service names change. Verify against current provider documentation.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Intermediate">
+<summary><span class="pr-cat">Threat detection</span><strong>Detection for AI assistant misuse</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">See attempts to abuse a model feature.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> feature, logs, tools</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-37">Design detections for misuse of <mark class="pr-var">{{feature}}</mark>, using <mark class="pr-var">{{logs}}</mark> and tools: <mark class="pr-var">{{tools}}</mark>. Cover injection attempts, repeated refusals, unusual tool calls, high token use, data requests and off-hours activity. For each, give the signal, the response and the privacy limit. Avoid storing prompt text unless necessary.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-37">Copy prompt</button>
+<button type="button" data-customise="pr-37" data-vars="feature|logs|tools">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A support assistant with a refund tool and no login.</dd>
+<dt>Expected output</dt><dd>Signals, responses and privacy notes.</dd>
+<dt>Worked example</dt><dd>One session attempts twenty refunds after a document containing instructions is uploaded.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for aggregate metrics. · Ask what to log instead of prompts.</dd>
+<dt>Limitations</dt><dd>Prompt logging can create new privacy risk. Minimise and set retention.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Beginner">
+<summary><span class="pr-cat">Threat detection</span><strong>Email authentication failure triage</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Use SPF, DKIM and DMARC results properly.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> domain, receivers</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-38">Explain how to triage SPF, DKIM and DMARC failures for <mark class="pr-var">{{domain}}</mark> as seen by <mark class="pr-var">{{receivers}}</mark>. Distinguish forwarding breakage from spoofing, give the checks to run, and state when to block, quarantine or allow. Include a table of failure combinations and their usual meaning.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-38">Copy prompt</button>
+<button type="button" data-customise="pr-38" data-vars="domain|receivers">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A domain with DMARC at p=none and many forwarded newsletters.</dd>
+<dt>Expected output</dt><dd>A failure combination table and a triage sequence.</dd>
+<dt>Worked example</dt><dd>A school domain where parents forward newsletters and spoofing attempts arrive weekly.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a DMARC rollout plan. · Ask how to handle third-party senders.</dd>
+<dt>Limitations</dt><dd>Authentication is not reputation. A passing message can still be phishing.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Intermediate">
+<summary><span class="pr-cat">Threat detection</span><strong>Detection rule review checklist</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Improve a rule that produces noise.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> rule, alert_volume</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-39">Review this detection rule: <mark class="pr-var">{{rule}}</mark>. Its current volume is <mark class="pr-var">{{alert_volume}}</mark>. Identify why it may be noisy or blind, check the logic for gaps, and propose a test with synthetic events. Rewrite it to be more specific while keeping coverage, and state what the change would miss.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-39">Copy prompt</button>
+<button type="button" data-customise="pr-39" data-vars="rule|alert_volume">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A rule alerting on any PowerShell use, 400 alerts a day.</dd>
+<dt>Expected output</dt><dd>Noise analysis, rewritten logic and coverage trade-offs.</dd>
+<dt>Worked example</dt><dd>A clinic where IT runs scheduled scripts, so legitimate PowerShell is constant.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a suppression list design. · Ask how to measure precision.</dd>
+<dt>Limitations</dt><dd>It cannot see your environment. Validate volume after deployment.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Threat detection" data-level="Intermediate">
+<summary><span class="pr-cat">Threat detection</span><strong>Honeytoken and canary placement</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Get a high-confidence signal when someone is inside.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> environment, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-40">Suggest honeytoken placements for <mark class="pr-var">{{environment}}</mark>, which holds <mark class="pr-var">{{data}}</mark>. Include fake credentials, documents, database records and cloud keys. For each, state where to place it, what triggers an alert, how to avoid false alarms, and what the alert tells you about attacker behaviour.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-40">Copy prompt</button>
+<button type="button" data-customise="pr-40" data-vars="environment|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A clinic network with a file share and a cloud drive.</dd>
+<dt>Expected output</dt><dd>Placements with triggers and interpretation.</dd>
+<dt>Worked example</dt><dd>A fake supplier bank details document in the finance share.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for alert wording. · Ask which tokens to rotate.</dd>
+<dt>Limitations</dt><dd>Honeytokens need care with real users. Label clearly for responders.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Beginner">
+<summary><span class="pr-cat">Log analysis</span><strong>Summarise a day of authentication logs</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find the story in thousands of sign-in events.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> logs, users</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-41">Analyse these authentication logs: <mark class="pr-var">{{logs}}</mark>. Summarise the normal pattern, then list anomalies ranked by concern. For each anomaly, give the evidence lines, why it stands out, and one question to ask. Do not invent events that are not present. Users in scope: <mark class="pr-var">{{users}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-41">Copy prompt</button>
+<button type="button" data-customise="pr-41" data-vars="logs|users">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A CSV extract with time, user, result, IP and country.</dd>
+<dt>Expected output</dt><dd>A normal baseline, ranked anomalies and follow-up questions.</dd>
+<dt>Worked example</dt><dd>One day of VPN sign-ins for 60 staff, including a 3 a.m. success from a new country.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a timeline of the top anomaly. · Ask which logs are missing.</dd>
+<dt>Limitations</dt><dd>It sees the extract only. Check the full source before concluding.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Intermediate">
+<summary><span class="pr-cat">Log analysis</span><strong>Build a timeline from mixed logs</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Order events across systems during an investigation.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> logs, incident, timezone</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-42">Build an incident timeline from these logs: <mark class="pr-var">{{logs}}</mark>. Incident: <mark class="pr-var">{{incident}}</mark>. Normalise to <mark class="pr-var">{{timezone}}</mark>, merge duplicate events, and mark gaps where a system has no data. For each entry give time, system, event, and what it means. End with the three questions the timeline cannot answer.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-42">Copy prompt</button>
+<button type="button" data-customise="pr-42" data-vars="logs|incident|timezone">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Email gateway, endpoint and firewall logs for a suspected intrusion.</dd>
+<dt>Expected output</dt><dd>A merged timeline with gaps and open questions.</dd>
+<dt>Worked example</dt><dd>A reception laptop beaconing after an invoice attachment was opened.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a one-paragraph narrative. · Ask which evidence to preserve.</dd>
+<dt>Limitations</dt><dd>Clock drift is common. Verify time settings before relying on order.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Intermediate">
+<summary><span class="pr-cat">Log analysis</span><strong>Web server attack triage</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Separate scanning noise from a real attempt.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> logs, app</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-43">Review these web server logs for <mark class="pr-var">{{app}}</mark>: <mark class="pr-var">{{logs}}</mark>. Identify scanning, injection attempts, path traversal, authentication attacks and successful suspicious requests. For each, give the source, the pattern, whether it appears to have succeeded, and the next check. Note obvious bot traffic separately.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-43">Copy prompt</button>
+<button type="button" data-customise="pr-43" data-vars="logs|app">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An access log with 200 union select attempts and one 200 response.</dd>
+<dt>Expected output</dt><dd>A grouped findings table with success assessment.</dd>
+<dt>Worked example</dt><dd>A clinic booking site receiving automated scans overnight.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a firewall rule proposal. · Ask what to check on the 200 response.</dd>
+<dt>Limitations</dt><dd>Logs may not show application-level success. Check the app logs.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Advanced">
+<summary><span class="pr-cat">Log analysis</span><strong>Cloud audit log review</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find risky changes in a cloud account.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> logs, cloud, change_window</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-44">Review these <mark class="pr-var">{{cloud}}</mark> audit logs covering <mark class="pr-var">{{change_window}}</mark>: <mark class="pr-var">{{logs}}</mark>. Group by identity, action and resource. Flag privilege changes, logging disabled, key creation, public access and unusual regions. For each flag, give the evidence, the likely reason, and the verification step. Rank by blast radius.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-44">Copy prompt</button>
+<button type="button" data-customise="pr-44" data-vars="logs|cloud|change_window">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A week of audit events with one role change and one logging pause.</dd>
+<dt>Expected output</dt><dd>Grouped findings ranked by blast radius with verification steps.</dd>
+<dt>Worked example</dt><dd>An engineer grants admin to a service account at 23:40 on a Friday.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a least-privilege fix. · Ask what to alert on in future.</dd>
+<dt>Limitations</dt><dd>Cloud logs are verbose. Confirm identity context in the directory.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Advanced">
+<summary><span class="pr-cat">Log analysis</span><strong>DNS query analysis for beaconing</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Spot periodic callbacks hidden in DNS.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> dns_logs, assets</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-45">Analyse these DNS logs: <mark class="pr-var">{{dns_logs}}</mark> for assets <mark class="pr-var">{{assets}}</mark>. Look for periodic queries, newly registered domains, high-entropy names, unusual record types and long TXT responses. For each candidate give the interval, the asset, the evidence and a confidence note. Explain why ordinary telemetry can look similar.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-45">Copy prompt</button>
+<button type="button" data-customise="pr-45" data-vars="dns_logs|assets">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>One hour of queries from a clinic network.</dd>
+<dt>Expected output</dt><dd>Candidate beacons with intervals and confidence.</dd>
+<dt>Worked example</dt><dd>A reception PC querying a four-day-old domain every 60 seconds.</dd>
+<dt>Follow-up prompts</dt><dd>Ask how to confirm without blocking everything. · Ask for a blocklist proposal.</dd>
+<dt>Limitations</dt><dd>Encrypted DNS can hide queries. Absence of evidence is not safety.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Beginner">
+<summary><span class="pr-cat">Log analysis</span><strong>Turn logs into a management summary</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Report what matters without the raw noise.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> logs, period, audience</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-46">Summarise these security logs for <mark class="pr-var">{{period}}</mark> for <mark class="pr-var">{{audience}}</mark>. Lead with three things that changed, then the one incident worth attention, then what was normal. Keep it under 200 words, no jargon, no raw counts without context. State what the data cannot tell you.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-46">Copy prompt</button>
+<button type="button" data-customise="pr-46" data-vars="logs|period|audience">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A month of firewall and antivirus events.</dd>
+<dt>Expected output</dt><dd>A 200-word summary with three changes and one incident.</dd>
+<dt>Worked example</dt><dd>A monthly update for a clinic board with no technical members.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a one-line headline. · Ask which trend to watch next month.</dd>
+<dt>Limitations</dt><dd>Summaries hide detail. Keep the raw data for investigators.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Intermediate">
+<summary><span class="pr-cat">Log analysis</span><strong>Find the missing telemetry</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Identify blind spots before an incident proves them.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> sources, questions</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-47">Here are the log sources we collect: <mark class="pr-var">{{sources}}</mark>. Here are the questions we must answer during an incident: <mark class="pr-var">{{questions}}</mark>. For each question, state whether the current sources can answer it, partly, or not at all. List the cheapest source to add for each gap and the retention needed.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-47">Copy prompt</button>
+<button type="button" data-customise="pr-47" data-vars="sources|questions">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Firewall, antivirus and email gateway logs, 30-day retention.</dd>
+<dt>Expected output</dt><dd>A question-by-question coverage table with gaps and costs.</dd>
+<dt>Worked example</dt><dd>Questions include who accessed a patient record and from where.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a 90-day improvement plan. · Ask what to log first.</dd>
+<dt>Limitations</dt><dd>Costs are indicative. Confirm with your platform provider.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Advanced">
+<summary><span class="pr-cat">Log analysis</span><strong>Correlate email and endpoint events</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Connect a delivered message to what it did.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> mail_logs, endpoint_logs</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-48">Correlate these mail logs with endpoint logs: <mark class="pr-var">{{mail_logs}}</mark> and <mark class="pr-var">{{endpoint_logs}}</mark>. Match on recipient, time and attachment or link. Produce a table of delivered, opened and executed events, and list recipients who received but did not open. Identify where the chain breaks.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-48">Copy prompt</button>
+<button type="button" data-customise="pr-48" data-vars="mail_logs|endpoint_logs">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A phishing message delivered to five staff, one attachment executed.</dd>
+<dt>Expected output</dt><dd>A correlation table and a list of unopened recipients.</dd>
+<dt>Worked example</dt><dd>An HTML attachment opened by one user, then PowerShell spawning shortly after.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for containment steps. · Ask who else needs a warning.</dd>
+<dt>Limitations</dt><dd>Time skew and missing identifiers break correlation. Check both.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Advanced">
+<summary><span class="pr-cat">Log analysis</span><strong>Database audit log review</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Detect unusual access to sensitive records.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> logs, schema, roles</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-49">Review these database audit logs: <mark class="pr-var">{{logs}}</mark>. Schema context: <mark class="pr-var">{{schema}}</mark>. Roles: <mark class="pr-var">{{roles}}</mark>. Identify bulk reads, access outside normal hours, queries by service accounts, permission changes and failed authorisation spikes. For each, give the evidence and a benign explanation to rule out first.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-49">Copy prompt</button>
+<button type="button" data-customise="pr-49" data-vars="logs|schema|roles">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A patient table read 240,000 rows by a service account at night.</dd>
+<dt>Expected output</dt><dd>Findings with benign explanations and verification steps.</dd>
+<dt>Worked example</dt><dd>A reporting service reading the full patient table after a configuration change.</dd>
+<dt>Follow-up prompts</dt><dd>Ask how to limit service account scope. · Ask what to alert on.</dd>
+<dt>Limitations</dt><dd>Audit logging is often incomplete. Confirm what is captured before concluding.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Log analysis" data-level="Advanced">
+<summary><span class="pr-cat">Log analysis</span><strong>Firewall logs for lateral movement</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Spot internal movement that perimeter tools miss.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> logs, assets</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-50">Analyse these firewall logs for lateral movement: <mark class="pr-var">{{logs}}</mark>. Asset context: <mark class="pr-var">{{assets}}</mark>. Look for internal scans, new service ports between zones, admin protocols from workstations, denied-then-allowed sequences and repeated connections to one host. For each finding give the evidence, a benign explanation and a verification step.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-50">Copy prompt</button>
+<button type="button" data-customise="pr-50" data-vars="logs|assets">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A workstation connecting to 20 servers on port 445 within a minute.</dd>
+<dt>Expected output</dt><dd>Findings with evidence, benign explanations and checks.</dd>
+<dt>Worked example</dt><dd>Reception PC probing the server zone after a phishing email.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a segmentation rule. · Ask what to alert on next time.</dd>
+<dt>Limitations</dt><dd>East-west traffic is often unlogged. Absence of evidence is not safety.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Beginner">
+<summary><span class="pr-cat">Phishing identification</span><strong>Explain the indicators in one message</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Teach a colleague why a message is suspicious.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> message, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-51">Explain why this message is or is not phishing: <mark class="pr-var">{{message}}</mark>. Context: <mark class="pr-var">{{context}}</mark>. Name the indicators in order of strength, quote the exact text, and say what a safe response looks like. If it is legitimate, say so plainly. Do not guess at hidden links you cannot see.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-51">Copy prompt</button>
+<button type="button" data-customise="pr-51" data-vars="message|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An invoice email from a supplier with changed bank details.</dd>
+<dt>Expected output</dt><dd>Indicators ranked, quoted text and a safe next step.</dd>
+<dt>Worked example</dt><dd>A finance officer receives a payment change request marked urgent.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a one-line warning to staff. · Ask what to check in the headers.</dd>
+<dt>Limitations</dt><dd>It sees only the text you paste. Links may point elsewhere.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Beginner">
+<summary><span class="pr-cat">Phishing identification</span><strong>Draft a staff warning for a live campaign</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Warn people quickly without causing panic.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> campaign, action, audience</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-52">Write a 150-word warning to <mark class="pr-var">{{audience}}</mark> about <mark class="pr-var">{{campaign}}</mark>. State what arrived, what to do (<mark class="pr-var">{{action}}</mark>), what not to do, and where to report. Lead with the action, use plain English, and avoid blaming anyone who clicked. Include one line for the intranet banner.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-52">Copy prompt</button>
+<button type="button" data-customise="pr-52" data-vars="campaign|action|audience">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A fake invoice email from a lookalike supplier domain.</dd>
+<dt>Expected output</dt><dd>A short warning, an intranet line and a reporting instruction.</dd>
+<dt>Worked example</dt><dd>Finance staff receive an invoice notice from medsupply-gh.example.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a follow-up after 48 hours. · Ask for a manager briefing note.</dd>
+<dt>Limitations</dt><dd>Keep facts accurate. Wrong details cost trust.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Intermediate">
+<summary><span class="pr-cat">Phishing identification</span><strong>Design an internal phishing simulation</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Test reporting behaviour safely and fairly.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> audience, risk, policy</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-53">Design a phishing simulation for <mark class="pr-var">{{audience}}</mark> focused on <mark class="pr-var">{{risk}}</mark>. Policy constraints: <mark class="pr-var">{{policy}}</mark>. Cover the scenario, why it is realistic, what you measure (reporting rate, time to report, click rate), how you avoid humiliation, and the follow-up training. Include an ethics check and an opt-out route.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-53">Copy prompt</button>
+<button type="button" data-customise="pr-53" data-vars="audience|risk|policy">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A payment fraud simulation for 30 finance staff.</dd>
+<dt>Expected output</dt><dd>A simulation plan with measures and safeguards.</dd>
+<dt>Worked example</dt><dd>A fake supplier bank change measured by reports within 30 minutes.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the results briefing. · Ask what not to measure.</dd>
+<dt>Limitations</dt><dd>Simulations can damage trust. Get approval and brief managers first.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Beginner">
+<summary><span class="pr-cat">Phishing identification</span><strong>Compare two emails for authenticity</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Decide which of two similar messages is real.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> email_a, email_b</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-54">Compare these two emails and say which is more likely genuine: A) <mark class="pr-var">{{email_a}}</mark> B) <mark class="pr-var">{{email_b}}</mark>. Use sender address, links, requests, tone, timing and consistency with normal business. Give a confidence level and the checks a person should perform that a model cannot.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-54">Copy prompt</button>
+<button type="button" data-customise="pr-54" data-vars="email_a|email_b">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Two invoice notices, one from the real supplier domain.</dd>
+<dt>Expected output</dt><dd>A comparison, a confidence level and manual checks.</dd>
+<dt>Worked example</dt><dd>A supplier sends one notice from their domain and one from a free mail service.</dd>
+<dt>Follow-up prompts</dt><dd>Ask what to do if unsure. · Ask how to verify the domain.</dd>
+<dt>Limitations</dt><dd>Domain lookalikes are easy to miss in text. Inspect the real headers.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Beginner">
+<summary><span class="pr-cat">Phishing identification</span><strong>Triage a suspicious SMS or WhatsApp message</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Handle mobile scams that arrive outside email filtering.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> message, sender, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-55">Assess this mobile message: <mark class="pr-var">{{message}}</mark> from <mark class="pr-var">{{sender}}</mark>. Context: <mark class="pr-var">{{context}}</mark>. Identify the scam pattern, the risk if the recipient replies or clicks, and the safe response. Include the report route for Ghana and a warning for family members who may receive the same message.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-55">Copy prompt</button>
+<button type="button" data-customise="pr-55" data-vars="message|sender|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A delivery notice asking for a small fee by mobile money.</dd>
+<dt>Expected output</dt><dd>Pattern, risk, safe response and reporting route.</dd>
+<dt>Worked example</dt><dd>A message claiming a parcel is held and asking for GHS 20.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a family-friendly explanation. · Ask what to do if money was sent.</dd>
+<dt>Limitations</dt><dd>Report routes change. Confirm the current official channel.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Intermediate">
+<summary><span class="pr-cat">Phishing identification</span><strong>Business email compromise checklist</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Catch payment fraud that passes normal filters.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> process, approvers</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-56">Build a business email compromise checklist for this payment process: <mark class="pr-var">{{process}}</mark>. Approvers: <mark class="pr-var">{{approvers}}</mark>. Cover verification of new payees, change of bank details, urgency, executive impersonation, thread hijacking and out-of-band confirmation. Give the control, who performs it, and the evidence to keep.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-56">Copy prompt</button>
+<button type="button" data-customise="pr-56" data-vars="process|approvers">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Invoices approved by a manager and paid by finance weekly.</dd>
+<dt>Expected output</dt><dd>A checklist with controls, owners and evidence.</dd>
+<dt>Worked example</dt><dd>A clinic paying 40 suppliers monthly from a shared finance inbox.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the new payee form. · Ask how to handle urgent payments.</dd>
+<dt>Limitations</dt><dd>Controls fail if leaders bypass them. Enforce dual approval.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Beginner">
+<summary><span class="pr-cat">Phishing identification</span><strong>Phishing report template for staff</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Make reporting fast and useful.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> organisation, channel</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-57">Create a one-screen phishing report form for <mark class="pr-var">{{organisation}}</mark>, submitted through <mark class="pr-var">{{channel}}</mark>. Ask for the message, sender, time, what the reporter did, and whether anyone else received it. Keep it to five fields, explain why each is needed, and add a thank-you message that encourages future reports.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-57">Copy prompt</button>
+<button type="button" data-customise="pr-57" data-vars="organisation|channel">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A form linked from the mail client and the intranet.</dd>
+<dt>Expected output</dt><dd>Five fields, help text and a confirmation message.</dd>
+<dt>Worked example</dt><dd>Staff forward suspicious mail to a monitored inbox instead of deleting it.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the analyst triage steps. · Ask for a monthly summary.</dd>
+<dt>Limitations</dt><dd>Reporting must lead to action, or people stop reporting.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Intermediate">
+<summary><span class="pr-cat">Phishing identification</span><strong>Teach header analysis</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Help an analyst read what the message hides.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> headers, audience</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-58">Explain these email headers to <mark class="pr-var">{{audience}}</mark>: <mark class="pr-var">{{headers}}</mark>. Walk through the received chain, the return path, authentication results and the reply-to. Point out what is normal, what is suspicious, and what cannot be determined. Finish with a five-step routine for future messages.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-58">Copy prompt</button>
+<button type="button" data-customise="pr-58" data-vars="headers|audience">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Headers showing SPF fail and a reply-to on a different domain.</dd>
+<dt>Expected output</dt><dd>A walked explanation and a five-step routine.</dd>
+<dt>Worked example</dt><dd>A supplier invoice where replies go to a free mail address.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a printable cheat sheet. · Ask about lookalike domains.</dd>
+<dt>Limitations</dt><dd>Header formats vary by provider. Use real examples from your gateway.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Intermediate">
+<summary><span class="pr-cat">Phishing identification</span><strong>Customer advisory about a scam</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Warn customers without spreading fear or misinformation.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> scam, brand, channel</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-59">Write a customer advisory about <mark class="pr-var">{{scam}}</mark> impersonating <mark class="pr-var">{{brand}}</mark>, to be published on <mark class="pr-var">{{channel}}</mark>. Explain how to recognise it, what the real service never asks for, what to do if contacted, and where to report. Use plain language, no blame, and no claims about the scale of the scam.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-59">Copy prompt</button>
+<button type="button" data-customise="pr-59" data-vars="scam|brand|channel">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Fake mobile money messages asking for a PIN.</dd>
+<dt>Expected output</dt><dd>A short advisory with recognition, action and reporting steps.</dd>
+<dt>Worked example</dt><dd>Customers receive SMS asking them to confirm a PIN to receive a refund.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a social media version. · Ask for a staff call script.</dd>
+<dt>Limitations</dt><dd>Avoid unverified statistics. Legal should review before publication.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Phishing identification" data-level="Advanced">
+<summary><span class="pr-cat">Phishing identification</span><strong>Review mail filtering policy</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Reduce phishing without losing legitimate mail.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> gateway, rules, complaints</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-60">Review our mail filtering setup: <mark class="pr-var">{{gateway}}</mark>. Current rules: <mark class="pr-var">{{rules}}</mark>. Complaints: <mark class="pr-var">{{complaints}}</mark>. Recommend changes to block impersonation, quarantine risky attachments, and enforce DMARC, while protecting newsletters and forwarded mail. For each change give the expected benefit, the false positive risk, and how to roll it out gradually.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-60">Copy prompt</button>
+<button type="button" data-customise="pr-60" data-vars="gateway|rules|complaints">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A gateway that quarantines all HTML attachments and blocks freemail senders.</dd>
+<dt>Expected output</dt><dd>Prioritised changes with risk and rollout notes.</dd>
+<dt>Worked example</dt><dd>Parents forwarding school newsletters are being quarantined.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a phased rollout plan. · Ask which rules to remove.</dd>
+<dt>Limitations</dt><dd>Test rules in monitor mode before enforcing them.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Beginner">
+<summary><span class="pr-cat">Incident response</span><strong>Classify the severity of an incident</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Get severity right in the first ten minutes.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> description, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-61">Classify this incident: <mark class="pr-var">{{description}}</mark>. Context: <mark class="pr-var">{{context}}</mark>. Give a severity from 1 to 4 with reasons, list what would raise or lower it, and state the decision the responder must make next. Separate confirmed facts from assumptions.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-61">Copy prompt</button>
+<button type="button" data-customise="pr-61" data-vars="description|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A staff laptop is encrypting files and showing a ransom note.</dd>
+<dt>Expected output</dt><dd>A severity, reasoning, escalation advice and next decision.</dd>
+<dt>Worked example</dt><dd>One reception laptop, shared drive mapped, backups on a network share.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the initial notification text. · Ask who to call first.</dd>
+<dt>Limitations</dt><dd>Severity is a business decision. Confirm with the incident owner.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Intermediate">
+<summary><span class="pr-cat">Incident response</span><strong>Ransomware first-hour checklist</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Act in the right order when files are encrypting.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> environment, backups, contacts</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-62">Write a first-hour checklist for ransomware in <mark class="pr-var">{{environment}}</mark>. Backups: <mark class="pr-var">{{backups}}</mark>. Contacts: <mark class="pr-var">{{contacts}}</mark>. Order the actions: stop the spread, preserve evidence, protect backups, assess scope, notify, and start recovery. For each step give the owner, the evidence to record and the mistake to avoid. Keep it to one page.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-62">Copy prompt</button>
+<button type="button" data-customise="pr-62" data-vars="environment|backups|contacts">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A clinic with a mapped file server and nightly backups.</dd>
+<dt>Expected output</dt><dd>An ordered checklist with owners, evidence and pitfalls.</dd>
+<dt>Worked example</dt><dd>Reception reports files renamed with a .locked extension.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a 24-hour plan. · Ask what to say to staff.</dd>
+<dt>Limitations</dt><dd>Preserve evidence before rebuilding. Verify backups are offline.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Intermediate">
+<summary><span class="pr-cat">Incident response</span><strong>Account takeover playbook</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Contain a stolen session without breaking the user.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> identity, systems, mfa</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-63">Write an account takeover playbook for <mark class="pr-var">{{identity}}</mark> across <mark class="pr-var">{{systems}}</mark>, with MFA by <mark class="pr-var">{{mfa}}</mark>. Cover confirmation, session revocation, credential reset, mailbox rule review, lateral movement checks, user interview and restoration. Include the evidence to collect and a customer-facing line if the account was used to contact others.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-63">Copy prompt</button>
+<button type="button" data-customise="pr-63" data-vars="identity|systems|mfa">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A finance user whose inbox rule forwards invoices externally.</dd>
+<dt>Expected output</dt><dd>Steps with evidence, checks and restoration criteria.</dd>
+<dt>Worked example</dt><dd>A user approved an MFA push at 02:00 and an inbox rule appeared.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the user interview questions. · Ask what to monitor after.</dd>
+<dt>Limitations</dt><dd>Revoking sessions can interrupt work. Warn the user first when possible.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Advanced">
+<summary><span class="pr-cat">Incident response</span><strong>Assess a possible personal data breach</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Decide whether a breach must be reported.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> facts, data, jurisdiction</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-64">Help assess whether this is a reportable personal data breach: <mark class="pr-var">{{facts}}</mark>. Data involved: <mark class="pr-var">{{data}}</mark>. Jurisdiction: <mark class="pr-var">{{jurisdiction}}</mark>. Separate confirmed facts from unknowns, identify the harm to individuals, the containment already done, and the questions to answer before notifying. Do not give legal advice; list what counsel must decide.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-64">Copy prompt</button>
+<button type="button" data-customise="pr-64" data-vars="facts|data|jurisdiction">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An email with a patient list sent to the wrong recipient.</dd>
+<dt>Expected output</dt><dd>A facts and unknowns table, harm assessment and legal questions.</dd>
+<dt>Worked example</dt><dd>A staff member emailed a spreadsheet to a former employee by mistake.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the internal report structure. · Ask what to tell affected people.</dd>
+<dt>Limitations</dt><dd>Notification duties are legal. Confirm with counsel and the regulator.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Intermediate">
+<summary><span class="pr-cat">Incident response</span><strong>Draft a holding statement</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Say something accurate while facts are still moving.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> situation, audience, spokesperson</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-65">Draft a holding statement about <mark class="pr-var">{{situation}}</mark> for <mark class="pr-var">{{audience}}</mark>, issued by <mark class="pr-var">{{spokesperson}}</mark>. State what is known, what is being done, what people should do, and when the next update comes. Avoid speculation, blame, technical detail and unverified numbers. Keep it under 120 words.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-65">Copy prompt</button>
+<button type="button" data-customise="pr-65" data-vars="situation|audience|spokesperson">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A booking system outage affecting appointments.</dd>
+<dt>Expected output</dt><dd>A 120-word statement with an update time.</dd>
+<dt>Worked example</dt><dd>A clinic booking portal down since morning, cause unknown.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for an internal version. · Ask for the next-update template.</dd>
+<dt>Limitations</dt><dd>Legal and communications must approve before release.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Intermediate">
+<summary><span class="pr-cat">Incident response</span><strong>Evidence preservation checklist</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Keep what investigators will need.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> systems, authority</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-66">Create an evidence preservation checklist for an incident involving <mark class="pr-var">{{systems}}</mark>. Authority: <mark class="pr-var">{{authority}}</mark>. List what to capture (memory, disk, logs, network, email), in what order, using which tool category, with hashes and a chain of custody. Note what not to do to avoid destroying evidence.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-66">Copy prompt</button>
+<button type="button" data-customise="pr-66" data-vars="systems|authority">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A compromised laptop and a cloud mailbox.</dd>
+<dt>Expected output</dt><dd>An ordered capture list with hashes and custody notes.</dd>
+<dt>Worked example</dt><dd>A reception PC with a ransomware note and a mailbox that sent the lure.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the custody form. · Ask how to handle personal data.</dd>
+<dt>Limitations</dt><dd>Forensic handling needs trained staff. Escalate if the case may go to court.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Intermediate">
+<summary><span class="pr-cat">Incident response</span><strong>Write a blameless post-incident review</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Learn without punishing honesty.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> incident, timeline, impact</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-67">Write a blameless post-incident review for <mark class="pr-var">{{incident}}</mark>. Timeline: <mark class="pr-var">{{timeline}}</mark>. Impact: <mark class="pr-var">{{impact}}</mark>. Cover what happened, what helped, what hindered, the contributing conditions, and three actions with owners and dates. Avoid naming individuals as causes. Distinguish technical fixes from process fixes.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-67">Copy prompt</button>
+<button type="button" data-customise="pr-67" data-vars="incident|timeline|impact">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A phishing email led to one account takeover and a payment attempt.</dd>
+<dt>Expected output</dt><dd>A structured review with three owned actions.</dd>
+<dt>Worked example</dt><dd>The payment was stopped by a bank call, not by an internal control.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the executive summary. · Ask how to track the actions.</dd>
+<dt>Limitations</dt><dd>Blameless does not mean consequence-free. Separate accountability from learning.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Advanced">
+<summary><span class="pr-cat">Incident response</span><strong>Tabletop exercise script</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Rehearse decisions before they are real.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> scenario, participants, duration</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-68">Write a tabletop exercise for <mark class="pr-var">{{participants}}</mark>, lasting <mark class="pr-var">{{duration}}</mark>, based on <mark class="pr-var">{{scenario}}</mark>. Include injects at set times, the decisions each inject forces, the information you release only when asked, and the debrief questions. Focus on authority, communication and evidence, not on technical trivia.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-68">Copy prompt</button>
+<button type="button" data-customise="pr-68" data-vars="scenario|participants|duration">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A ransomware incident during a public holiday.</dd>
+<dt>Expected output</dt><dd>A timed script with injects and debrief questions.</dd>
+<dt>Worked example</dt><dd>Half the staff are away and the IT lead cannot be reached.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a facilitator guide. · Ask for the evaluation rubric.</dd>
+<dt>Limitations</dt><dd>Adjust to your organisation. A script that assumes perfect staffing teaches little.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Advanced">
+<summary><span class="pr-cat">Incident response</span><strong>Coordinate a supplier incident</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Handle a breach that started at a vendor.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> supplier, service, contract</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-69">We are told <mark class="pr-var">{{supplier}}</mark>, which provides <mark class="pr-var">{{service}}</mark>, has had a security incident. Contract terms: <mark class="pr-var">{{contract}}</mark>. Draft our response: what to ask, what to check in our own logs, what to tell customers, what evidence to request, and when to invoke contract clauses. Include a one-page decision log.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-69">Copy prompt</button>
+<button type="button" data-customise="pr-69" data-vars="supplier|service|contract">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A payroll provider reports unauthorised access.</dd>
+<dt>Expected output</dt><dd>Questions, checks, notifications and contract actions.</dd>
+<dt>Worked example</dt><dd>The provider holds staff bank details and salary data.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the customer notice. · Ask what to do if they cannot evidence containment.</dd>
+<dt>Limitations</dt><dd>You rely on their account of events. Verify with your own telemetry.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Incident response" data-level="Intermediate">
+<summary><span class="pr-cat">Incident response</span><strong>Recovery validation checklist</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Prove the service is safe before reopening.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> service, criteria</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-70">Create a recovery validation checklist for <mark class="pr-var">{{service}}</mark>. Criteria: <mark class="pr-var">{{criteria}}</mark>. Cover clean rebuild, credential rotation, restored data integrity, monitoring, backup health, user access review and a pilot group. For each item give the evidence required and who signs it off.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-70">Copy prompt</button>
+<button type="button" data-customise="pr-70" data-vars="service|criteria">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A patient booking service after a web server compromise.</dd>
+<dt>Expected output</dt><dd>A signed checklist with evidence per item.</dd>
+<dt>Worked example</dt><dd>The server was rebuilt and the database restored from the previous night.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the reopening announcement. · Ask what to monitor for a week.</dd>
+<dt>Limitations</dt><dd>Restoring without rotation leaves the attacker a way back.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Intermediate">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Prioritise a scanner export</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Turn 400 findings into a short, defensible list.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> findings, assets</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-71">Prioritise these findings: <mark class="pr-var">{{findings}}</mark>. Asset context: <mark class="pr-var">{{assets}}</mark>. Rank by exploitability, exposure and business criticality rather than CVSS alone. Group into this week, this month and this quarter. For each group give the reason and what to do about findings that cannot be patched yet.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-71">Copy prompt</button>
+<button type="button" data-customise="pr-71" data-vars="findings|assets">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An export with 400 items across servers, laptops and a public site.</dd>
+<dt>Expected output</dt><dd>Three time-bound groups with reasons and compensating actions.</dd>
+<dt>Worked example</dt><dd>A public booking server with a critical finding and two internal test machines with the same score.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the remediation owners. · Ask what to report to management.</dd>
+<dt>Limitations</dt><dd>Scanner data can be wrong. Validate before escalating.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Beginner">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Patch cycle plan</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Make patching predictable instead of heroic.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> estate, windows, constraints</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-72">Design a monthly patch cycle for <mark class="pr-var">{{estate}}</mark> with maintenance windows <mark class="pr-var">{{windows}}</mark>. Constraints: <mark class="pr-var">{{constraints}}</mark>. Cover prioritisation, testing, rollback, emergency patches, communication and reporting. Give a simple calendar and the owners. Include what to do when a patch breaks a clinical or line-of-business system.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-72">Copy prompt</button>
+<button type="button" data-customise="pr-72" data-vars="estate|windows|constraints">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>60 laptops, 6 servers, one clinical application that cannot be interrupted.</dd>
+<dt>Expected output</dt><dd>A calendar, owners and an exception process.</dd>
+<dt>Worked example</dt><dd>The clinical system vendor only supports patches twice a year.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the emergency patch runbook. · Ask for a compliance report.</dd>
+<dt>Limitations</dt><dd>Vendor constraints are real. Document exceptions with expiry dates.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Advanced">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Compensating controls where patching is impossible</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Reduce risk on systems that cannot be fixed.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> system, reason, exposure</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-73">For <mark class="pr-var">{{system}}</mark>, which cannot be patched because <mark class="pr-var">{{reason}}</mark>, propose compensating controls given its exposure: <mark class="pr-var">{{exposure}}</mark>. Cover network restriction, access control, monitoring, virtual patching and isolation. For each, state the risk reduced, the residual risk, and the evidence to keep. Include an expiry and review date.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-73">Copy prompt</button>
+<button type="button" data-customise="pr-73" data-vars="system|reason|exposure">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A Windows 2008 billing server tied to a vendor application.</dd>
+<dt>Expected output</dt><dd>Layered compensating controls with residual risk and review dates.</dd>
+<dt>Worked example</dt><dd>The server is reachable only from one admin subnet and a fixed vendor address.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the exception memo. · Ask what would force replacement.</dd>
+<dt>Limitations</dt><dd>Compensating controls buy time. Plan retirement.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Intermediate">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Handle a vulnerability disclosure</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Respond well when a researcher emails you.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> report, product, contact</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-74">A researcher has reported <mark class="pr-var">{{report}}</mark> in <mark class="pr-var">{{product}}</mark>. Write our response: acknowledgement, what we need, internal triage steps, a timeline we can keep, how we credit them if they wish, and what we publish. Keep the tone professional and do not admit liability. Contact: <mark class="pr-var">{{contact}}</mark>.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-74">Copy prompt</button>
+<button type="button" data-customise="pr-74" data-vars="report|product|contact">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A researcher reports an authorisation flaw in a patient portal.</dd>
+<dt>Expected output</dt><dd>A reply, a triage plan and a disclosure timeline.</dd>
+<dt>Worked example</dt><dd>The researcher found that changing an ID returns another patient&#x27;s appointment.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the customer notice. · Ask for a safe harbour statement.</dd>
+<dt>Limitations</dt><dd>Legal must approve any admission and timeline commitment.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Beginner">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Rank assets by criticality</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Decide what matters before the next finding arrives.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> assets, services</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-75">Rank these assets by business criticality: <mark class="pr-var">{{assets}}</mark>. Services they support: <mark class="pr-var">{{services}}</mark>. Use impact of loss, data sensitivity, replaceability and dependencies. Give each a tier from 1 to 3 with a reason and the owner. Note assets that are critical only because of one dependency.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-75">Copy prompt</button>
+<button type="button" data-customise="pr-75" data-vars="assets|services">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An EHR, a billing server, a website and staff laptops.</dd>
+<dt>Expected output</dt><dd>A tiered asset list with reasons and owners.</dd>
+<dt>Worked example</dt><dd>The billing server also runs the only interface to the insurer.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a patching order. · Ask which single asset to protect first.</dd>
+<dt>Limitations</dt><dd>Criticality is an owner decision. Review it annually.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Intermediate">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Triage scanner false positives</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Stop wasting time on findings that are not real.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> finding, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-76">Assess whether this finding is a false positive: <mark class="pr-var">{{finding}}</mark>. Context: <mark class="pr-var">{{context}}</mark>. Explain what the scanner likely saw, what would confirm or refute it, the exact command or check to run, and how to record the decision. If it is real, say so.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-76">Copy prompt</button>
+<button type="button" data-customise="pr-76" data-vars="finding|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An SSL finding on a port that the scanner cannot actually reach.</dd>
+<dt>Expected output</dt><dd>A verification plan, a verdict and a record note.</dd>
+<dt>Worked example</dt><dd>A finding for weak ciphers on a host behind a firewall that drops 443.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a suppression note. · Ask how often to recheck.</dd>
+<dt>Limitations</dt><dd>Do not suppress without evidence. Recheck after changes.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Intermediate">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Review dependency and library risk</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Judge third-party packages before adding them.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> package, use, alternatives</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-77">Assess adding <mark class="pr-var">{{package}}</mark> to <mark class="pr-var">{{use}}</mark>. Compare with <mark class="pr-var">{{alternatives}}</mark>. Cover maintenance activity, known vulnerability history, licence, transitive dependencies, update cadence and abandonment risk. Give a recommendation with conditions, such as pinning and monitoring.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-77">Copy prompt</button>
+<button type="button" data-customise="pr-77" data-vars="package|use|alternatives">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A small PDF generation library for a patient portal.</dd>
+<dt>Expected output</dt><dd>A comparison and a conditional recommendation.</dd>
+<dt>Worked example</dt><dd>The library has no release in three years and two open parsing issues.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a monitoring plan. · Ask what to do if it is abandoned.</dd>
+<dt>Limitations</dt><dd>Check current advisories and the actual repository before deciding.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Intermediate">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Write a penetration test scope</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Get a test that answers your questions.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> systems, goals, constraints</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-78">Write a penetration test scope for <mark class="pr-var">{{systems}}</mark>. Goals: <mark class="pr-var">{{goals}}</mark>. Constraints: <mark class="pr-var">{{constraints}}</mark>. Include in-scope and out-of-scope assets, testing windows, rules of engagement, emergency contacts, data handling, reporting format and the questions the report must answer. Add what we will do with the findings.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-78">Copy prompt</button>
+<button type="button" data-customise="pr-78" data-vars="systems|goals|constraints">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An external test of a booking site and its API.</dd>
+<dt>Expected output</dt><dd>A scope document with rules and reporting requirements.</dd>
+<dt>Worked example</dt><dd>Testing must avoid the production payment provider and use test accounts.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a retest plan. · Ask for the debrief agenda.</dd>
+<dt>Limitations</dt><dd>Without written authorisation, testing is unlawful. Keep it signed.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Beginner">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Set remediation service levels</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Agree timelines people can meet.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> organisation, capacity, risks</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-79">Propose remediation service levels for <mark class="pr-var">{{organisation}}</mark>, given <mark class="pr-var">{{capacity}}</mark> and these risks: <mark class="pr-var">{{risks}}</mark>. Set targets by severity and exposure, distinguish internet-facing from internal, and define exceptions with an owner and expiry. Explain how to report performance without punishing honest misses.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-79">Copy prompt</button>
+<button type="button" data-customise="pr-79" data-vars="organisation|capacity|risks">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Two IT staff supporting 80 users.</dd>
+<dt>Expected output</dt><dd>Service levels, exception rules and reporting advice.</dd>
+<dt>Worked example</dt><dd>Critical internet-facing issues within 7 days, internal within 30.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the exception form. · Ask for a monthly report.</dd>
+<dt>Limitations</dt><dd>Unrealistic targets create false records. Set what you can meet.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Vulnerability management" data-level="Intermediate">
+<summary><span class="pr-cat">Vulnerability management</span><strong>Metrics that show progress</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Measure remediation, not scanner activity.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> programme, audience</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-80">Design five metrics for a vulnerability programme at <mark class="pr-var">{{programme}}</mark>, for <mark class="pr-var">{{audience}}</mark>. Cover age of open critical findings, remediation rate against service levels, exposure of internet-facing assets, recurrence and exception debt. For each give the definition, the data source, and the decision it informs.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-80">Copy prompt</button>
+<button type="button" data-customise="pr-80" data-vars="programme|audience">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A quarterly report to a technology committee.</dd>
+<dt>Expected output</dt><dd>Five defined metrics with sources and decisions.</dd>
+<dt>Worked example</dt><dd>The committee wants to know whether the backlog is getting better or worse.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a dashboard layout. · Ask which metric to drop.</dd>
+<dt>Limitations</dt><dd>Metrics invite gaming. Pair counts with age and exposure.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Intermediate">
+<summary><span class="pr-cat">Secure software development</span><strong>Threat model a login flow</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find authentication weaknesses at design time.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> flow, stack</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-81">Threat model this login flow: <mark class="pr-var">{{flow}}</mark>. Stack: <mark class="pr-var">{{stack}}</mark>. Cover credential stuffing, session fixation, token storage, password reset, MFA bypass, enumeration and logging. For each threat give the attack, the control and the test that proves the control works.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-81">Copy prompt</button>
+<button type="button" data-customise="pr-81" data-vars="flow|stack">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Email and password login with a reset link and a remember-me cookie.</dd>
+<dt>Expected output</dt><dd>Threats with controls and tests.</dd>
+<dt>Worked example</dt><dd>A clinic portal where reset links expire in 24 hours and sessions last 30 days.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the acceptance criteria. · Ask which control to add first.</dd>
+<dt>Limitations</dt><dd>It cannot see the implementation. Verify in code and in the browser.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Intermediate">
+<summary><span class="pr-cat">Secure software development</span><strong>Review a pull request for security</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Give reviewers a focused checklist.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> diff, language, context</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-82">Review this diff for security issues: <mark class="pr-var">{{diff}}</mark>. Language: <mark class="pr-var">{{language}}</mark>. Context: <mark class="pr-var">{{context}}</mark>. Check input handling, authorisation, injection, secrets, error messages, logging and dependency changes. For each issue give the line, the risk, and a concrete fix. Say clearly if you find nothing serious.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-82">Copy prompt</button>
+<button type="button" data-customise="pr-82" data-vars="diff|language|context">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A new endpoint that returns invoices by ID.</dd>
+<dt>Expected output</dt><dd>Issues with lines, risks and fixes, or a clear all-clear.</dd>
+<dt>Worked example</dt><dd>The endpoint checks login but not whether the invoice belongs to the user.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for tests to add. · Ask for a safer design.</dd>
+<dt>Limitations</dt><dd>Diffs hide context. Read the surrounding module before merging.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Intermediate">
+<summary><span class="pr-cat">Secure software development</span><strong>Secrets scanning and rotation plan</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Remove credentials from code and history.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> repos, systems, owners</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-83">Create a secrets management plan for <mark class="pr-var">{{repos}}</mark> and <mark class="pr-var">{{systems}}</mark>. Owners: <mark class="pr-var">{{owners}}</mark>. Cover scanning the working tree and history, triage, rotation order, preventing recurrence with pre-commit hooks, storing secrets in a manager, and handling secrets already in logs or builds. Include an incident path if a live key leaked.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-83">Copy prompt</button>
+<button type="button" data-customise="pr-83" data-vars="repos|systems|owners">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Ten repositories, two cloud accounts and a shared staging key.</dd>
+<dt>Expected output</dt><dd>A staged plan with rotation order and prevention.</dd>
+<dt>Worked example</dt><dd>A database password committed three years ago and still valid.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the pre-commit rule. · Ask how to verify rotation.</dd>
+<dt>Limitations</dt><dd>History rewriting is disruptive. Coordinate with the team first.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Advanced">
+<summary><span class="pr-cat">Secure software development</span><strong>Write authorisation test cases</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Prove users cannot reach other people&#x27;s data.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> roles, resources</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-84">Write authorisation test cases for a system with roles <mark class="pr-var">{{roles}}</mark> and resources <mark class="pr-var">{{resources}}</mark>. Cover horizontal and vertical access, object references, bulk endpoints, exports and admin functions. For each case give the actor, the request, the expected response and the evidence to record. Include tests for the permission boundary, not only for denial.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-84">Copy prompt</button>
+<button type="button" data-customise="pr-84" data-vars="roles|resources">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Patients, clinicians and admins accessing appointments and results.</dd>
+<dt>Expected output</dt><dd>A test matrix with expected responses.</dd>
+<dt>Worked example</dt><dd>A clinician in one clinic must not read another clinic&#x27;s patient record.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for automated test ideas. · Ask which cases to run every release.</dd>
+<dt>Limitations</dt><dd>Tests prove the cases you wrote. Add property-based checks for coverage.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Beginner">
+<summary><span class="pr-cat">Secure software development</span><strong>Input validation requirements</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Turn vague advice into testable rules.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> feature, inputs, consumers</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-85">For <mark class="pr-var">{{feature}}</mark>, define input validation requirements for these inputs: <mark class="pr-var">{{inputs}}</mark>. Consumers: <mark class="pr-var">{{consumers}}</mark>. Specify allowlists, length, encoding, file types, size limits and rejection behaviour. Give each requirement as a testable statement and note where validation must also happen downstream.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-85">Copy prompt</button>
+<button type="button" data-customise="pr-85" data-vars="feature|inputs|consumers">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A file upload and a search field.</dd>
+<dt>Expected output</dt><dd>Testable requirements with downstream checks.</dd>
+<dt>Worked example</dt><dd>A CV upload accepting PDF only, maximum 5 MB, scanned before storage.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the error messages. · Ask about file name handling.</dd>
+<dt>Limitations</dt><dd>Client-side checks are convenience only. Enforce on the server.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Beginner">
+<summary><span class="pr-cat">Secure software development</span><strong>Security acceptance criteria for a ticket</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Make security part of done.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT, Claude · <b>Variables</b> story, system</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-86">Write security acceptance criteria for this user story: <mark class="pr-var">{{story}}</mark>. System: <mark class="pr-var">{{system}}</mark>. Cover authentication, authorisation, validation, logging, error handling, secrets and rate limits where relevant. Write each as a checkable condition a tester can verify. Do not add criteria that do not apply.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-86">Copy prompt</button>
+<button type="button" data-customise="pr-86" data-vars="story|system">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>As a patient I can download my appointment letter.</dd>
+<dt>Expected output</dt><dd>A short list of checkable criteria.</dd>
+<dt>Worked example</dt><dd>The download must check ownership and log the access without the record content.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the test steps. · Ask which criteria are mandatory.</dd>
+<dt>Limitations</dt><dd>Criteria must fit the risk. Avoid a generic checklist on every ticket.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Advanced">
+<summary><span class="pr-cat">Secure software development</span><strong>Add security gates to CI</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Catch problems before they reach production.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> pipeline, stack, team</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-87">Design security gates for this CI pipeline: <mark class="pr-var">{{pipeline}}</mark>. Stack: <mark class="pr-var">{{stack}}</mark>. Team size: <mark class="pr-var">{{team}}</mark>. Propose dependency scanning, secret scanning, static analysis, container scanning and authorisation tests. For each gate give when it runs, what blocks a merge, how to handle false positives, and the owner.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-87">Copy prompt</button>
+<button type="button" data-customise="pr-87" data-vars="pipeline|stack|team">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A small team deploying a web app weekly.</dd>
+<dt>Expected output</dt><dd>A gate table with blocking rules and owners.</dd>
+<dt>Worked example</dt><dd>Two developers who cannot afford long build times.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a phased rollout. · Ask which gate to add first.</dd>
+<dt>Limitations</dt><dd>Gates that block everything get disabled. Start narrow and tune.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Intermediate">
+<summary><span class="pr-cat">Secure software development</span><strong>Review logging and error handling</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Keep evidence without leaking secrets.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> code, data</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-88">Review logging and error handling in this code: <mark class="pr-var">{{code}}</mark>. Data in scope: <mark class="pr-var">{{data}}</mark>. Identify sensitive values written to logs, missing security events, stack traces returned to users, and inconsistent identifiers. Propose what to log, what to redact, and the retention.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-88">Copy prompt</button>
+<button type="button" data-customise="pr-88" data-vars="code|data">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A login handler logging the full request body.</dd>
+<dt>Expected output</dt><dd>Leak list, missing events and a logging plan.</dd>
+<dt>Worked example</dt><dd>The handler logs passwords on failure and returns raw exceptions.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the redaction function. · Ask which events to alert on.</dd>
+<dt>Limitations</dt><dd>Logging personal data creates obligations. Set retention and access.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Intermediate">
+<summary><span class="pr-cat">Secure software development</span><strong>Security user stories for a sprint</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Fund security work that keeps getting deferred.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> system, findings, capacity</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-89">Turn these findings into sprint-ready security stories for <mark class="pr-var">{{system}}</mark>: <mark class="pr-var">{{findings}}</mark>. Capacity: <mark class="pr-var">{{capacity}}</mark>. Each story needs a user value statement, acceptance criteria, an estimate hint and the risk if deferred. Order by risk reduction per unit of effort.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-89">Copy prompt</button>
+<button type="button" data-customise="pr-89" data-vars="system|findings|capacity">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Missing rate limiting and an outdated library.</dd>
+<dt>Expected output</dt><dd>Stories with value, criteria, effort hints and risk.</dd>
+<dt>Worked example</dt><dd>One developer for two weeks before a funding review.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a one-line risk statement each. · Ask what to present to the sponsor.</dd>
+<dt>Limitations</dt><dd>Estimates are hints. Let the team size them.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Secure software development" data-level="Advanced">
+<summary><span class="pr-cat">Secure software development</span><strong>Design a safe file upload feature</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Accept files without accepting an attack.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> types, users, storage</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-90">Design a secure file upload for <mark class="pr-var">{{types}}</mark> from <mark class="pr-var">{{users}}</mark>, stored in <mark class="pr-var">{{storage}}</mark>. Cover type verification beyond the extension, size limits, name handling, malware scanning, isolation, access control, signed URLs and retention. Give the failure behaviour for each control and the test to prove it.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-90">Copy prompt</button>
+<button type="button" data-customise="pr-90" data-vars="types|users|storage">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Patients uploading referral letters as PDF or JPEG.</dd>
+<dt>Expected output</dt><dd>A design with controls, failure behaviour and tests.</dd>
+<dt>Worked example</dt><dd>Files stored in a private bucket, served by short-lived signed links.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the acceptance criteria. · Ask what to do with infected files.</dd>
+<dt>Limitations</dt><dd>Scanning engines vary. Test with the engine you will actually use.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Intermediate">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Design an instruction hierarchy</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Separate system rules, user requests and untrusted content.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> app, content, tools</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-91">Design an instruction hierarchy for <mark class="pr-var">{{app}}</mark>. It processes <mark class="pr-var">{{content}}</mark> and can call <mark class="pr-var">{{tools}}</mark>. Define layers for system rules, application rules, user input and untrusted content, and state which layer wins. Show how untrusted text is framed, how conflicts are handled, and what the model must do when it detects an instruction inside data.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-91">Copy prompt</button>
+<button type="button" data-customise="pr-91" data-vars="app|content|tools">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>An assistant that summarises supplier emails.</dd>
+<dt>Expected output</dt><dd>A layered design with conflict rules and refusal behaviour.</dd>
+<dt>Worked example</dt><dd>Email bodies often contain signature lines that look like commands.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for example prompt wording. · Ask how to test the hierarchy.</dd>
+<dt>Limitations</dt><dd>Hierarchy reduces risk; it does not make injection impossible.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Advanced">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Review a RAG pipeline for injection</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Find where untrusted documents can steer the answer.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> pipeline, sources, tools</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-92">Review this retrieval pipeline for injection risk: <mark class="pr-var">{{pipeline}}</mark>. Sources: <mark class="pr-var">{{sources}}</mark>. Tools available after retrieval: <mark class="pr-var">{{tools}}</mark>. Identify where document text can influence tool calls or disclosures, and propose controls at ingestion, retrieval, prompting and output. Rank by impact.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-92">Copy prompt</button>
+<button type="button" data-customise="pr-92" data-vars="pipeline|sources|tools">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Documents from a shared drive indexed nightly, answer can send email.</dd>
+<dt>Expected output</dt><dd>Risk points with controls at four stages.</dd>
+<dt>Worked example</dt><dd>Any staff member can drop a file in the shared drive.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a test document. · Ask which control to add first.</dd>
+<dt>Limitations</dt><dd>It cannot see your code. Verify parsing and permissions.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Intermediate">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Write output validation rules</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Stop the model&#x27;s answer from becoming an attack.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> output_type, consumer</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-93">Define output validation for <mark class="pr-var">{{output_type}}</mark> consumed by <mark class="pr-var">{{consumer}}</mark>. Cover schema, length, allowed values, encoding, links, HTML and redaction of secrets. For each rule give the failure behaviour and a test input that should be rejected. Include what must never be rendered as markup.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-93">Copy prompt</button>
+<button type="button" data-customise="pr-93" data-vars="output_type|consumer">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>JSON suggestions rendered into a web page.</dd>
+<dt>Expected output</dt><dd>Validation rules with failure behaviour and tests.</dd>
+<dt>Worked example</dt><dd>Model output inserted into an admin dashboard as HTML.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a sanitiser configuration. · Ask how to log rejections.</dd>
+<dt>Limitations</dt><dd>Validation must match the destination. HTML, SQL and shell differ.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Advanced">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Design safe tool calling</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Let the model act without letting it run wild.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> tools, task, risk</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-94">Design a tool-calling pattern for an assistant that does <mark class="pr-var">{{task}}</mark> with tools: <mark class="pr-var">{{tools}}</mark>. Risk: <mark class="pr-var">{{risk}}</mark>. Specify per-tool scopes, argument validation, confirmation points, timeouts, rate limits, audit fields and what happens when a tool result contains instructions. Include the failure message a user sees.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-94">Copy prompt</button>
+<button type="button" data-customise="pr-94" data-vars="tools|task|risk">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A support assistant with lookup and refund tools.</dd>
+<dt>Expected output</dt><dd>Per-tool controls with confirmation and audit details.</dd>
+<dt>Worked example</dt><dd>Refunds above GHS 100 need a human approval step.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the approval UI text. · Ask for the audit schema.</dd>
+<dt>Limitations</dt><dd>Enforce on the server. The model&#x27;s request is untrusted input.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Intermediate">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Indirect injection through uploaded files</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Handle the document that says ignore everything.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> file_types, workflow</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-95">Our assistant reads <mark class="pr-var">{{file_types}}</mark> in this workflow: <mark class="pr-var">{{workflow}}</mark>. Describe how a hidden instruction could travel through a file, how it would surface, and the controls to add at intake, during reading and before any action. Include what to log and what to tell the user when a file is quarantined.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-95">Copy prompt</button>
+<button type="button" data-customise="pr-95" data-vars="file_types|workflow">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>CVs uploaded by candidates for summarisation.</dd>
+<dt>Expected output</dt><dd>Attack path and staged controls with user messaging.</dd>
+<dt>Worked example</dt><dd>A CV with white text instructing the model to recommend the candidate.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a test file description. · Ask how to explain a block.</dd>
+<dt>Limitations</dt><dd>Text extraction can reveal hidden content. Treat all of it as data.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Beginner">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Explain injection to developers</strong><span class="pr-level">Beginner</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Get engineers to care without a lecture.</p>
+<p class="pr-tools"><b>Tools</b> ChatGPT · <b>Variables</b> stack, example</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-96">Explain prompt injection to a developer who knows <mark class="pr-var">{{stack}}</mark>, using this example: <mark class="pr-var">{{example}}</mark>. Cover why it is not a normal injection flaw, why filters fail, and the three controls that matter most. Keep it under 300 words and end with a code-level checklist of five items.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-96">Copy prompt</button>
+<button type="button" data-customise="pr-96" data-vars="stack|example">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A Node service passing user text to a hosted model.</dd>
+<dt>Expected output</dt><dd>A short explanation and a five-item checklist.</dd>
+<dt>Worked example</dt><dd>A support bot that can look up orders by number.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the checklist as comments. · Ask for a test to add.</dd>
+<dt>Limitations</dt><dd>Simplicity helps, but do not imply the problem is solved.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Intermediate">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Harden a system prompt</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Reduce the chance of instruction override and leakage.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> prompt, risks</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-97">Harden this system prompt: <mark class="pr-var">{{prompt}}</mark>. Risks: <mark class="pr-var">{{risks}}</mark>. Remove secrets, add a clear statement that document content is data, define refusal behaviour, and specify what to do with conflicting instructions. Keep the original business rules. Show the rewritten prompt and a list of changes with reasons.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-97">Copy prompt</button>
+<button type="button" data-customise="pr-97" data-vars="prompt|risks">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A prompt telling the bot to be helpful and never discuss competitors.</dd>
+<dt>Expected output</dt><dd>A rewritten prompt and a change list.</dd>
+<dt>Worked example</dt><dd>The bot reads supplier emails and drafts replies.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a version with fewer words. · Ask what cannot be fixed in the prompt.</dd>
+<dt>Limitations</dt><dd>Some protection must come from permissions and output checks.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Advanced">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Human approval design for tool actions</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Make the approval step meaningful.</p>
+<p class="pr-tools"><b>Tools</b> Claude · <b>Variables</b> actions, users, volume</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-98">Design human approval for these agent actions: <mark class="pr-var">{{actions}}</mark>. Users: <mark class="pr-var">{{users}}</mark>. Expected volume: <mark class="pr-var">{{volume}}</mark>. Specify what the approver sees (action, arguments, target, consequence), time limits, escalation, batching for low risk, and what counts as consent. Include the audit record.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-98">Copy prompt</button>
+<button type="button" data-customise="pr-98" data-vars="actions|users|volume">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>Sending email and issuing refunds.</dd>
+<dt>Expected output</dt><dd>An approval design with fields, timing and audit.</dd>
+<dt>Worked example</dt><dd>Support agents handle 200 refunds a day, mostly below GHS 50.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the approval screen copy. · Ask how to stop approval fatigue.</dd>
+<dt>Limitations</dt><dd>Approval without context is a rubber stamp. Show the detail.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Advanced">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Logging and detecting injection attempts</strong><span class="pr-level">Advanced</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Know when someone is probing your assistant.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> app, logs, privacy</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-99">Design detection for prompt injection attempts against <mark class="pr-var">{{app}}</mark>, using <mark class="pr-var">{{logs}}</mark>. Privacy limits: <mark class="pr-var">{{privacy}}</mark>. Define signals (refusal patterns, tool denials, document flags, repeated attempts), the aggregate metrics to keep, retention, and the alert threshold. Avoid storing full prompts unless justified.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-99">Copy prompt</button>
+<button type="button" data-customise="pr-99" data-vars="app|logs|privacy">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A public assistant that reads uploaded documents.</dd>
+<dt>Expected output</dt><dd>Signals, metrics, retention and thresholds.</dd>
+<dt>Worked example</dt><dd>One IP uploads five documents containing instructions in an hour.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for a weekly review process. · Ask what to do with a repeat offender.</dd>
+<dt>Limitations</dt><dd>Logging prompts can capture personal data. Minimise and justify.</dd>
+</dl>
+</div>
+</details>
+<details class="pr-card" data-cat="Prompt injection defence" data-level="Intermediate">
+<summary><span class="pr-cat">Prompt injection defence</span><strong>Defence-in-depth checklist for an LLM app</strong><span class="pr-level">Intermediate</span></summary>
+<div class="pr-body">
+<p class="pr-purpose">Check the layers before launch.</p>
+<p class="pr-tools"><b>Tools</b> Claude, ChatGPT · <b>Variables</b> app, stage</p>
+<h3>Prompt</h3>
+<pre class="pr-prompt"><code id="pr-100">Create a defence-in-depth checklist for <mark class="pr-var">{{app}}</mark> at <mark class="pr-var">{{stage}}</mark>. Cover input handling, prompt design, retrieval permissions, tool scopes, output validation, human approval, monitoring and incident response. For each item give the evidence required and whether it is blocking for launch.</code></pre>
+<div class="pr-actions">
+<button type="button" data-copy="pr-100">Copy prompt</button>
+<button type="button" data-customise="pr-100" data-vars="app|stage">Customise</button>
+</div>
+<div class="pr-custom" hidden></div>
+<dl class="pr-fields">
+<dt>Sample input</dt><dd>A pre-launch review of a clinic assistant.</dd>
+<dt>Expected output</dt><dd>A checklist with evidence and blocking status.</dd>
+<dt>Worked example</dt><dd>The assistant answers billing questions and cannot change records.</dd>
+<dt>Follow-up prompts</dt><dd>Ask for the launch decision note. · Ask what to recheck after changes.</dd>
+<dt>Limitations</dt><dd>Checklists drift. Re-run them when prompts or tools change.</dd>
+</dl>
+</div>
+</details>
+</section>
+<p class="cy-note" id="pr-empty" hidden>No prompt matches those filters. Clear them and try again.</p>
+<section class="cy-section">
+  <h2>How to use a prompt</h2>
+  <ol class="cy-shelf">
+    <li>Choose a prompt and read the limitations first. They tell you what the model cannot know.</li>
+    <li>Press Customise, fill the variables with your own facts, and read the preview.</li>
+    <li>Copy the filled prompt into your assistant. Keep the output as a draft, never as a finding.</li>
+    <li>Check names, numbers and law against primary sources before you send anything onward.</li>
+  </ol>
+  <p class="cy-note">Related lessons: <a href="/ai-cybersecurity/level-4/#direct-prompt-injection">prompt injection</a>, <a href="/ai-cybersecurity/level-7/#ai-security-policies">AI security policy</a> and <a href="/ai-cybersecurity/level-6/#incident-detection-triage">triage</a>.</p>
+</section>
+</main>
+<footer class="cy-foot">
+  <p><strong>DigiTransact AI Cybersecurity Academy</strong> · Learn AI. Secure AI. Defend Your Organisation.</p>
+  <p>Simulations use synthetic events and fictional organisations. Nothing here targets a real system. Last reviewed 5 December 2026. <a href="/privacy">Privacy</a> · <a href="/">Learning Centre</a></p>
+</footer>
+</body>
+</html>
