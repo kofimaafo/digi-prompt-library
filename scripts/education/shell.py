@@ -59,6 +59,7 @@ NAV = [
     ("Local AI", "/local-ai/"),
     ("Country packs", "/country-packs/"),
     ("Micro-courses", "/micro-courses/"),
+    ("Engineering", "/engineering/"),
     ("Answers", "/answers/learn-ai/"),
 ]
 

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why retrieval, and when it fails | RAG academy | DigiTransact AI</title>
+<meta name="description" content="Hallucination, grounding and the cases where retrieval is the wrong tool.">
+<link rel="canonical" href="https://digitransact.net/engineering/rag/why-rag/">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DigiTransact AI Education Centre">
+<meta property="og:title" content="Why retrieval, and when it fails | RAG academy | DigiTransact AI">
+<meta property="og:description" content="Hallucination, grounding and the cases where retrieval is the wrong tool.">
+<meta property="og:url" content="https://digitransact.net/engineering/rag/why-rag/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/vibe-coding/academy.css">
+<link rel="stylesheet" href="/ai-cybersecurity/cyber.css">
+<link rel="stylesheet" href="/education/edu.css">
+<script defer src="/ai-cybersecurity/cyber.js"></script>
+
+
+</head>
+<body>
+<a class="vc-skip" href="#main">Skip to main content</a>
+<header class="vc-bar cy-bar">
+  <a href="/">DigiTransact AI Learning Centre</a>
+  <nav aria-label="Education Centre"><a href="/local-ai/">Local AI</a><a href="/country-packs/">Country packs</a><a href="/micro-courses/">Micro-courses</a><a href="/engineering/" aria-current="page">Engineering</a><a href="/answers/learn-ai/">Answers</a><a href="/ai-cybersecurity/">Cyber academy</a></nav>
+  <button type="button" class="cy-toggle" data-theme-toggle aria-label="Colour mode: switch theme"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span>Colour mode</span></button>
+</header>
+<main id="main" class="cy-wrap">
+<section class="cy-hero"><p class="cy-kicker">Module 1 of 4</p><h1>Why retrieval, and when it fails</h1>
+<p class="cy-deck">Hallucination, grounding and the cases where retrieval is the wrong tool.</p></section>
+
+<section class="cy-section">
+<ul class="cy-strip"><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg><div><b>Four lessons</b><span>About 15 minutes</span></div></li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg><div><b>Pipeline stage</b><span>One part of the chain</span></div></li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><b>Self-checked</b><span>Answers are in the text</span></div></li></ul>
+<article class="edu-lesson" id="l1">
+<p class="cy-kicker">Lesson 1</p><h3>The problem RAG addresses</h3><p>A model answers from what it learned during training plus what is in the prompt. If your policy changed last month, it is not in the weights.</p><p>Retrieval puts approved text into the prompt at question time, so the answer can be grounded in a document you control.</p><ul class="edu-points"><li>Grounding means the answer can be traced to a source.</li><li>Retrieval does not change the model's judgement.</li><li>Freshness comes from your index, not from the model.</li></ul><p class="edu-check"><strong>Check yourself.</strong> Why can a model not know this month's policy?</p></article><article class="edu-lesson" id="l2">
+<p class="cy-kicker">Lesson 2</p><h3>When retrieval helps</h3><p>Retrieval helps when answers live in a bounded corpus: policies, manuals, contracts, product documentation, case files.</p><p>It helps most when the user needs a citation and when the corpus changes more often than the model.</p><ul class="edu-points"><li>A defined corpus beats the open web.</li><li>Citations build trust.</li><li>Access control must travel with the chunks.</li></ul><p class="edu-check"><strong>Check yourself.</strong> What makes a corpus a good fit for retrieval?</p></article><article class="edu-lesson" id="l3">
+<p class="cy-kicker">Lesson 3</p><h3>When retrieval is the wrong tool</h3><p>If the task needs arithmetic over transactions, use a query, not a language model. If the answer must be exact, use a rules engine.</p><p>Retrieval also fails when the corpus is contradictory, unowned or full of scans nobody can read.</p><ul class="edu-points"><li>Do not use RAG for calculations.</li><li>Contradictory documents produce contradictory answers.</li><li>Unreadable scans are a data problem first.</li></ul><p class="edu-check"><strong>Check yourself.</strong> Name a task that should not be solved with retrieval.</p></article><article class="edu-lesson" id="l4">
+<p class="cy-kicker">Lesson 4</p><h3>The pipeline in one picture</h3><p>Ingest, clean, chunk, embed, index, retrieve, rerank, build context, answer, cite, evaluate.</p><p>Each stage has an owner and a failure mode. Most bad answers come from ingestion and chunking, not from the model.</p><ul class="edu-points"><li>Garbage in, confident garbage out.</li><li>Evaluate each stage separately.</li><li>Log the sources used for every answer.</li></ul><p class="edu-check"><strong>Check yourself.</strong> Which stage usually causes a bad citation?</p></article>
+<div class="cy-actions"><a class="cy-btn cy-btn-primary" href="/engineering/rag/ingestion/">Ingestion and chunking →</a><a class="cy-btn" href="/engineering/rag/">All modules</a></div>
+</section>
+</main>
+<footer class="cy-foot">
+  <p><strong>Why retrieval, and when it fails</strong> · DigiTransact AI Education Centre</p>
+  <p>Free to read, no registration. Progress is stored in your browser only. Last reviewed 5 December 2026. <a href="/privacy">Privacy</a> · <a href="/">Learning Centre</a></p>
+</footer>
+</body>
+</html>

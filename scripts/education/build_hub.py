@@ -27,9 +27,9 @@ STATUS = [
     ("Visual and video production academy", "Not started", "Next phase"),
     ("Voice, music and audio localisation academy", "Not started", "Next phase"),
     ("Industry paths: agribusiness, banking, supply chain, media, executive", "Not started", "Next phase"),
-    ("MCP, RAG and AI evaluation academies", "Not started", "Next phase"),
+    ("MCP, RAG and AI evaluation academies", "Built", "3 academies, 12 modules, 3 tools"),
     ("Prompt library expansion (600 prompts)", "Not started", "Existing library remains at 200"),
-    ("Visual studio, MCP builder, RAG playground, evaluation playground", "Not started", "Next phase"),
+    ("Visual and audio studios, portfolio, advisor", "Not started", "MCP, RAG and evaluation tools are built"),
     ("Learning path advisor, portfolio builder, certificate verification", "Not started", "Next phase"),
     ("Course administration and freshness engine", "Not started", "Needs a backend decision"),
     ("WhatsApp delivery", "Not started", "Needs approved templates and consent"),
@@ -55,7 +55,7 @@ body = f"""
 <ul class="edu-points">
 <li><b>Media academies.</b> Visual and audio courses need verified platform facts and example outputs, not screenshots of tools that change monthly.</li>
 <li><b>Industry paths.</b> Each needs a subject specialist to review the sector content before it carries a professional label.</li>
-<li><b>Technical academies.</b> MCP, RAG and evaluation can reuse the Local AI pattern: a course, a sandbox and a generator.</li>
+<li><b>Visual and audio production.</b> These need verified platform facts and example outputs before they can be labelled as courses.</li>
 <li><b>Administration.</b> Course states and a freshness register need a database and authentication. That is a platform decision, not a page.</li>
 <li><b>WhatsApp delivery.</b> Needs an approved Business account, templates and a consent record before a single message is sent.</li>
 </ul>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retrieval and ranking | RAG academy | DigiTransact AI</title>
+<meta name="description" content="Embeddings, hybrid search, reranking and permissions.">
+<link rel="canonical" href="https://digitransact.net/engineering/rag/retrieval/">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DigiTransact AI Education Centre">
+<meta property="og:title" content="Retrieval and ranking | RAG academy | DigiTransact AI">
+<meta property="og:description" content="Embeddings, hybrid search, reranking and permissions.">
+<meta property="og:url" content="https://digitransact.net/engineering/rag/retrieval/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/vibe-coding/academy.css">
+<link rel="stylesheet" href="/ai-cybersecurity/cyber.css">
+<link rel="stylesheet" href="/education/edu.css">
+<script defer src="/ai-cybersecurity/cyber.js"></script>
+
+
+</head>
+<body>
+<a class="vc-skip" href="#main">Skip to main content</a>
+<header class="vc-bar cy-bar">
+  <a href="/">DigiTransact AI Learning Centre</a>
+  <nav aria-label="Education Centre"><a href="/local-ai/">Local AI</a><a href="/country-packs/">Country packs</a><a href="/micro-courses/">Micro-courses</a><a href="/engineering/" aria-current="page">Engineering</a><a href="/answers/learn-ai/">Answers</a><a href="/ai-cybersecurity/">Cyber academy</a></nav>
+  <button type="button" class="cy-toggle" data-theme-toggle aria-label="Colour mode: switch theme"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span>Colour mode</span></button>
+</header>
+<main id="main" class="cy-wrap">
+<section class="cy-hero"><p class="cy-kicker">Module 3 of 4</p><h1>Retrieval and ranking</h1>
+<p class="cy-deck">Embeddings, hybrid search, reranking and permissions.</p></section>
+
+<section class="cy-section">
+<ul class="cy-strip"><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg><div><b>Four lessons</b><span>About 15 minutes</span></div></li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg><div><b>Pipeline stage</b><span>One part of the chain</span></div></li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><b>Self-checked</b><span>Answers are in the text</span></div></li></ul>
+<article class="edu-lesson" id="l1">
+<p class="cy-kicker">Lesson 1</p><h3>Embeddings and vector search</h3><p>An embedding turns text into a vector so similar meanings sit near each other. Vector search finds passages that are close to the question.</p><p>It handles paraphrase well and exact identifiers badly.</p><ul class="edu-points"><li>Good for meaning, weak for codes and names.</li><li>Embedding models must match the index.</li><li>Re-embed when you change the model.</li></ul><p class="edu-check"><strong>Check yourself.</strong> Which query does keyword search handle better than vectors?</p></article><article class="edu-lesson" id="l2">
+<p class="cy-kicker">Lesson 2</p><h3>Keyword and hybrid search</h3><p>Keyword search matches exact terms, codes and names. Hybrid combines both scores and often beats either alone.</p><p>For policy documents full of clause numbers, hybrid is usually the safest default.</p><ul class="edu-points"><li>Combine lexical and semantic scores.</li><li>Weight them and test.</li><li>Keep exact-match paths for identifiers.</li></ul><p class="edu-check"><strong>Check yourself.</strong> Why do clause numbers need keyword matching?</p></article><article class="edu-lesson" id="l3">
+<p class="cy-kicker">Lesson 3</p><h3>Reranking</h3><p>A reranker reads the question and each candidate passage and scores relevance more carefully. It is slower than retrieval but improves the top few results.</p><p>Retrieve broadly, rerank narrowly, then send only the best passages to the model.</p><ul class="edu-points"><li>Retrieve 20, rerank to 5.</li><li>Reranking costs latency.</li><li>Measure the gain before adding it.</li></ul><p class="edu-check"><strong>Check yourself.</strong> What does reranking trade away for accuracy?</p></article><article class="edu-lesson" id="l4">
+<p class="cy-kicker">Lesson 4</p><h3>Permissions in retrieval</h3><p>Every chunk inherits the access rules of its source. Filtering after retrieval is too late if the text has already entered the prompt.</p><p>Filter before ranking, by user group and classification.</p><ul class="edu-points"><li>Filter on the way in, not the way out.</li><li>Test with a user who should see nothing.</li><li>Log the filter applied.</li></ul><p class="edu-check"><strong>Check yourself.</strong> Why is post-retrieval filtering unsafe?</p></article>
+<div class="cy-actions"><a class="cy-btn" href="/engineering/rag/ingestion/">← Ingestion and chunking</a><a class="cy-btn cy-btn-primary" href="/engineering/rag/answers/">Answers, citations and evaluation →</a><a class="cy-btn" href="/engineering/rag/">All modules</a></div>
+</section>
+</main>
+<footer class="cy-foot">
+  <p><strong>Retrieval and ranking</strong> · DigiTransact AI Education Centre</p>
+  <p>Free to read, no registration. Progress is stored in your browser only. Last reviewed 5 December 2026. <a href="/privacy">Privacy</a> · <a href="/">Learning Centre</a></p>
+</footer>
+</body>
+</html>
